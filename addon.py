@@ -946,7 +946,7 @@ def search_actor():
 
             # Context menu
             commands = []
-            commands.append(('[COLOR orange]' + ADDON_SHORTNAME + ' - ' + L(30640, "Add as favourite") + ' [/COLOR]','RunScript(' + ADDON_NAME + ', ' + str(sys.argv[1]) + ', add_favourite, ' + s + ')'))
+            commands.append(('[COLOR orange]' + ADDON_SHORTNAME + ' - ' + L(30640, "Add as favourite") + ' [/COLOR]','RunScript(' + ADDON_NAME + ', ' + str(sys.argv[1]) + ', ctx_add_favourite, ' + s + ')'))
             commands.append((L(30643, "Show profile albums"),"Container.Update(%s?%s)" % ( sys.argv[0],  "getalbums=" + s)))
             commands.append((L(30644, "Show profile videos"),"Container.Update(%s?%s)" % ( sys.argv[0],  "getvideos=" + s)))
             li.addContextMenuItems(commands, True)
