@@ -15,6 +15,902 @@ msgstr ""
 "Language: de_DE\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#30169"
-msgid "Settings"
-msgstr "Einstellungen"
+msgctxt "#30006"
+msgid "Max number of cams per page"
+msgstr "Max. Anzahl Cams pro Seite"
+
+msgctxt "#30007"
+msgid "Ranking"
+msgstr "Rangliste"
+
+msgctxt "#30008"
+msgid "Trending"
+msgstr "Im Trend"
+
+msgctxt "#30009"
+msgid "Sort cam listing by ranking or trending"
+msgstr "Cam-Liste sortieren nach Rangliste oder Trend"
+
+msgctxt "#30010"
+msgid "Check online status (off = faster listing, less infos)"
+msgstr "Online-Status prüfen (aus = schnellere Liste, weniger Infos)"
+
+msgctxt "#30011"
+msgid "Show status icons instead of avatar for not public cams"
+msgstr "Status-Symbole statt Avatar für nicht öffentliche Cams anzeigen"
+
+msgctxt "#30012"
+msgid "Backup/Restore path (file manager sources)"
+msgstr "Pfad für Sicherung/Wiederherstellung (Dateimanager-Quellen)"
+
+msgctxt "#30013"
+msgid "Backup favourites"
+msgstr "Favoriten sichern"
+
+msgctxt "#30014"
+msgid "Restore favourites"
+msgstr "Favoriten wiederherstellen"
+
+msgctxt "#30015"
+msgid "Context menu - List restricted albums as well (just for info)"
+msgstr "Kontextmenü – auch eingeschränkte Alben auflisten (nur zur Info)"
+
+msgctxt "#30016"
+msgid "Context menu - List restricted videos as well (trailer only)"
+msgstr "Kontextmenü – auch eingeschränkte Videos auflisten (nur Trailer)"
+
+msgctxt "#30017"
+msgid "Download path for videos (file manager sources)"
+msgstr "Download-Pfad für Videos (Dateimanager-Quellen)"
+
+msgctxt "#30018"
+msgid "Default"
+msgstr "Standard"
+
+msgctxt "#30021"
+msgid "Stream player engine"
+msgstr "Stream-Player"
+
+msgctxt "#30022"
+msgid "Use variants (instead of best only quality) playlist"
+msgstr "Varianten-Playlist verwenden (statt nur beste Qualität)"
+
+msgctxt "#30023"
+msgid "Use FFmpegDirect timeshift"
+msgstr "FFmpegDirect-Timeshift verwenden"
+
+msgctxt "#30024"
+msgid "Internal HLS proxy port (default = 8099)"
+msgstr "Port des internen HLS-Proxys (Standard = 8099)"
+
+msgctxt "#30025"
+msgid "Enter the pkey here"
+msgstr "pkey hier eingeben"
+
+msgctxt "#30026"
+msgid "Playlist key selection (pkey)"
+msgstr "Playlist-Schlüsselauswahl (pkey)"
+
+msgctxt "#30027"
+msgid "Enter the decode key here"
+msgstr "Decode-Schlüssel hier eingeben"
+
+msgctxt "#30028"
+msgid "Playlist decode Key (pdkey)"
+msgstr "Playlist-Decode-Schlüssel (pdkey)"
+
+msgctxt "#30029"
+msgid "Import keys from file (pkey:pdkey)"
+msgstr "Schlüssel aus Datei importieren (pkey:pdkey)"
+
+msgctxt "#30030"
+msgid "Use external proxy instead (e.g. scp-standalone)"
+msgstr "Stattdessen externen Proxy verwenden (z. B. scp-standalone)"
+
+msgctxt "#30031"
+msgid "External proxy IP"
+msgstr "IP des externen Proxys"
+
+msgctxt "#30032"
+msgid "External proxy port (default = 8099)"
+msgstr "Port des externen Proxys (Standard = 8099)"
+
+msgctxt "#30033"
+msgid "Delete thumbnails every time you open a list"
+msgstr "Vorschaubilder bei jedem Öffnen einer Liste löschen"
+
+msgctxt "#30034"
+msgid "Request Timeout - Time to wait for a response"
+msgstr "Zeitlimit für Anfragen – Wartezeit auf eine Antwort"
+
+msgctxt "#30038"
+msgid "Choose CDN (may reduce network latency)"
+msgstr "CDN wählen (kann die Netzwerklatenz verringern)"
+
+msgctxt "#30039"
+msgid "Max parallel connections for data fetching"
+msgstr "Max. parallele Verbindungen beim Laden von Daten"
+
+msgctxt "#30040"
+msgid "Categories"
+msgstr "Kategorien"
+
+msgctxt "#30041"
+msgid "Favourites"
+msgstr "Favoriten"
+
+msgctxt "#30042"
+msgid "Profile info"
+msgstr "Profil-Info"
+
+msgctxt "#30043"
+msgid "Downloads"
+msgstr "Downloads"
+
+msgctxt "#30044"
+msgid "Stream options"
+msgstr "Stream-Optionen"
+
+msgctxt "#30045"
+msgid "Proxy"
+msgstr "Proxy"
+
+msgctxt "#30046"
+msgid "Other"
+msgstr "Sonstiges"
+
+msgctxt "#30500"
+msgid "Error"
+msgstr "Fehler"
+
+msgctxt "#30501"
+msgid "Something went wrong: {0}"
+msgstr "Etwas ist schiefgelaufen: {0}"
+
+msgctxt "#30502"
+msgid "Info"
+msgstr "Info"
+
+msgctxt "#30503"
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgctxt "#30504"
+msgid "Something went wrong."
+msgstr "Etwas ist schiefgelaufen."
+
+msgctxt "#30505"
+msgid "Could not resolve user id for {0}"
+msgstr "Benutzer-ID für {0} konnte nicht ermittelt werden"
+
+msgctxt "#30506"
+msgid "Nothing found"
+msgstr "Nichts gefunden"
+
+msgctxt "#30507"
+msgid "Username does not exist. Please try again."
+msgstr "Benutzername existiert nicht. Bitte erneut versuchen."
+
+msgctxt "#30508"
+msgid "No photos"
+msgstr "Keine Fotos"
+
+msgctxt "#30509"
+msgid "Album contains no photos to display."
+msgstr "Das Album enthält keine Fotos zum Anzeigen."
+
+msgctxt "#30510"
+msgid "Error getting album."
+msgstr "Fehler beim Laden des Albums."
+
+msgctxt "#30511"
+msgid "Error filtering cams."
+msgstr "Fehler beim Filtern der Cams."
+
+msgctxt "#30512"
+msgid "Could not retrieve data for this user. Temporarily not available or may not exist anymore."
+msgstr "Daten für diesen Benutzer konnten nicht abgerufen werden. Vorübergehend nicht verfügbar oder existiert nicht mehr."
+
+msgctxt "#30513"
+msgid "Userdata cannot be retrieved at this point! This may be temporary. Check profile on website, if it still exists."
+msgstr "Benutzerdaten können gerade nicht abgerufen werden! Das kann vorübergehend sein. Prüfe auf der Website, ob das Profil noch existiert."
+
+msgctxt "#30520"
+msgid "Categories - Girls"
+msgstr "Kategorien – Frauen"
+
+msgctxt "#30521"
+msgid "Categories - Couples"
+msgstr "Kategorien – Paare"
+
+msgctxt "#30522"
+msgid "Categories - Guys"
+msgstr "Kategorien – Männer"
+
+msgctxt "#30523"
+msgid "Categories - Trans"
+msgstr "Kategorien – Trans"
+
+msgctxt "#30524"
+msgid "Search"
+msgstr "Suche"
+
+msgctxt "#30525"
+msgid "Search Exact"
+msgstr "Exakte Suche"
+
+msgctxt "#30526"
+msgid "Tools"
+msgstr "Werkzeuge"
+
+msgctxt "#30527"
+msgid "Show girls cams only."
+msgstr "Nur Cams von Frauen anzeigen."
+
+msgctxt "#30528"
+msgid "Show couples cams only."
+msgstr "Nur Cams von Paaren anzeigen."
+
+msgctxt "#30529"
+msgid "Show guys cams only."
+msgstr "Nur Cams von Männern anzeigen."
+
+msgctxt "#30530"
+msgid "Show trans cams only."
+msgstr "Nur Trans-Cams anzeigen."
+
+msgctxt "#30531"
+msgid "Favourites list. Online status will be checked on opening the list."
+msgstr "Favoritenliste. Der Online-Status wird beim Öffnen der Liste geprüft."
+
+msgctxt "#30532"
+msgid "Search for cams. Girls only. Search for other genres with search in each category."
+msgstr "Nach Cams suchen. Nur Frauen. Andere Kategorien über die Suche in der jeweiligen Kategorie."
+
+msgctxt "#30533"
+msgid "Search for an exact username.\nA little more info about cam than normal search."
+msgstr "Nach einem exakten Benutzernamen suchen.\nEtwas mehr Infos zur Cam als bei der normalen Suche."
+
+msgctxt "#30534"
+msgid "Some tools for cleanup and favourites."
+msgstr "Werkzeuge zum Aufräumen und für Favoriten."
+
+msgctxt "#30535"
+msgid "Search for cams in girls category"
+msgstr "In der Kategorie Frauen nach Cams suchen"
+
+msgctxt "#30536"
+msgid "Search for cams in men category"
+msgstr "In der Kategorie Männer nach Cams suchen"
+
+msgctxt "#30537"
+msgid "Search for cams in couples category"
+msgstr "In der Kategorie Paare nach Cams suchen"
+
+msgctxt "#30538"
+msgid "Search for cams in trans category"
+msgstr "In der Kategorie Trans nach Cams suchen"
+
+msgctxt "#30539"
+msgid "All"
+msgstr "Alle"
+
+msgctxt "#30540"
+msgid "New cams"
+msgstr "Neue Cams"
+
+msgctxt "#30541"
+msgid "Recommended"
+msgstr "Empfohlen"
+
+msgctxt "#30542"
+msgid "VR cams"
+msgstr "VR-Cams"
+
+msgctxt "#30544"
+msgid "Young 22-34"
+msgstr "Jung 22-34"
+
+msgctxt "#30546"
+msgid "Mature"
+msgstr "Reif"
+
+msgctxt "#30547"
+msgid "Granny"
+msgstr "Oma"
+
+msgctxt "#30548"
+msgid "Arab"
+msgstr "Arabisch"
+
+msgctxt "#30549"
+msgid "Asian"
+msgstr "Asiatisch"
+
+msgctxt "#30550"
+msgid "Ebony"
+msgstr "Schwarz"
+
+msgctxt "#30551"
+msgid "Indian"
+msgstr "Indisch"
+
+msgctxt "#30553"
+msgid "White"
+msgstr "Weiß"
+
+msgctxt "#30554"
+msgid "Backup Favourites"
+msgstr "Favoriten sichern"
+
+msgctxt "#30555"
+msgid "Restore Favourites"
+msgstr "Favoriten wiederherstellen"
+
+msgctxt "#30556"
+msgid "Delete Thumbnails"
+msgstr "Vorschaubilder löschen"
+
+msgctxt "#30557"
+msgid "Update Model IDs"
+msgstr "Modell-IDs aktualisieren"
+
+msgctxt "#30558"
+msgid "Import Keys from File"
+msgstr "Schlüssel aus Datei importieren"
+
+msgctxt "#30559"
+msgid "Backup favourites (Set backup location in settings first)."
+msgstr "Favoriten sichern (vorher Sicherungsort in den Einstellungen festlegen)."
+
+msgctxt "#30560"
+msgid "Restore your favourites from backup location."
+msgstr "Favoriten aus dem Sicherungsort wiederherstellen."
+
+msgctxt "#30561"
+msgid "Delete cached stripchat related thumbnail files and database entries."
+msgstr "Zwischengespeicherte Stripchat-Vorschaubilder und Datenbankeinträge löschen."
+
+msgctxt "#30562"
+msgid "Update favourites DB (model IDs)."
+msgstr "Favoriten-Datenbank aktualisieren (Modell-IDs)."
+
+msgctxt "#30563"
+msgid "Import pkey and pdkey from a text file (format: pkey:pdkey)."
+msgstr "pkey und pdkey aus einer Textdatei importieren (Format: pkey:pdkey)."
+
+msgctxt "#30570"
+msgid "Public"
+msgstr "Öffentlich"
+
+msgctxt "#30571"
+msgid "Private Session"
+msgstr "Private Session"
+
+msgctxt "#30572"
+msgid "Peer2Peer Session"
+msgstr "Peer2Peer-Session"
+
+msgctxt "#30573"
+msgid "Private Session (VR)"
+msgstr "Private Session (VR)"
+
+msgctxt "#30574"
+msgid "Group Show"
+msgstr "Gruppenshow"
+
+msgctxt "#30575"
+msgid "Peer2Peer Session (VR)"
+msgstr "Peer2Peer-Session (VR)"
+
+msgctxt "#30576"
+msgid "Public Idle"
+msgstr "Öffentlich, inaktiv"
+
+msgctxt "#30577"
+msgid "Offline"
+msgstr "Offline"
+
+msgctxt "#30578"
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgctxt "#30579"
+msgid "User is not available"
+msgstr "Benutzer ist nicht verfügbar"
+
+msgctxt "#30580"
+msgid "Last status: {0}"
+msgstr "Letzter Status: {0}"
+
+msgctxt "#30581"
+msgid "Unknown status: {0}"
+msgstr "Unbekannter Status: {0}"
+
+msgctxt "#30582"
+msgid "User is not live at the moment"
+msgstr "Benutzer ist gerade nicht live"
+
+msgctxt "#30583"
+msgid "Account not found. It may have been deleted."
+msgstr "Konto nicht gefunden. Es wurde möglicherweise gelöscht."
+
+msgctxt "#30584"
+msgid "This account is deactivated"
+msgstr "Dieses Konto ist deaktiviert"
+
+msgctxt "#30585"
+msgid "This account is disabled"
+msgstr "Dieses Konto ist gesperrt"
+
+msgctxt "#30586"
+msgid "Status: {0}\nLast broadcast: {1}"
+msgstr "Status: {0}\nLetzte Übertragung: {1}"
+
+msgctxt "#30587"
+msgid "Status: {0}"
+msgstr "Status: {0}"
+
+msgctxt "#30600"
+msgid "Next ({0} to {1})"
+msgstr "Weiter ({0} bis {1})"
+
+msgctxt "#30601"
+msgid "Total cams: {0}"
+msgstr "Cams gesamt: {0}"
+
+msgctxt "#30602"
+msgid "Back first page"
+msgstr "Zurück zur ersten Seite"
+
+msgctxt "#30603"
+msgid "Back main menu"
+msgstr "Zurück zum Hauptmenü"
+
+msgctxt "#30604"
+msgid "No favourites available. Please add some first."
+msgstr "Keine Favoriten vorhanden. Bitte zuerst welche hinzufügen."
+
+msgctxt "#30605"
+msgid "Scanning favourites"
+msgstr "Favoriten werden geprüft"
+
+msgctxt "#30606"
+msgid "{0} from {1}"
+msgstr "{0} von {1}"
+
+msgctxt "#30607"
+msgid "Fetching user data..."
+msgstr "Benutzerdaten werden geladen ..."
+
+msgctxt "#30608"
+msgid "Checking snapshot availability..."
+msgstr "Verfügbarkeit der Vorschaubilder wird geprüft ..."
+
+msgctxt "#30609"
+msgid "Processing {0} from {1} ( {2} )"
+msgstr "Verarbeite {0} von {1} ( {2} )"
+
+msgctxt "#30610"
+msgid "Profile albums"
+msgstr "Profil-Alben"
+
+msgctxt "#30611"
+msgid "Profile videos"
+msgstr "Profil-Videos"
+
+msgctxt "#30612"
+msgid "There are no albums available for this profile"
+msgstr "Für dieses Profil sind keine Alben verfügbar"
+
+msgctxt "#30613"
+msgid "There are no free albums available for this profile"
+msgstr "Für dieses Profil sind keine kostenlosen Alben verfügbar"
+
+msgctxt "#30614"
+msgid "There are no videos available for this profile"
+msgstr "Für dieses Profil sind keine Videos verfügbar"
+
+msgctxt "#30615"
+msgid "There are no free videos available for this profile"
+msgstr "Für dieses Profil sind keine kostenlosen Videos verfügbar"
+
+msgctxt "#30616"
+msgid "Error filtering albums."
+msgstr "Fehler beim Filtern der Alben."
+
+msgctxt "#30617"
+msgid "Error filtering videos."
+msgstr "Fehler beim Filtern der Videos."
+
+msgctxt "#30618"
+msgid "Restricted video: This is just a (shorter) trailer in lower quality."
+msgstr "Eingeschränktes Video: Das ist nur ein (kürzerer) Trailer in geringerer Qualität."
+
+msgctxt "#30619"
+msgid "No cams for this search term."
+msgstr "Keine Cams für diesen Suchbegriff."
+
+msgctxt "#30620"
+msgid "Photos: {0}"
+msgstr "Fotos: {0}"
+
+msgctxt "#30621"
+msgid "Photo {0}"
+msgstr "Foto {0}"
+
+msgctxt "#30623"
+msgid "{0} (friends)"
+msgstr "{0} (Freunde)"
+
+msgctxt "#30624"
+msgid "{0} (fan club)"
+msgstr "{0} (Fanclub)"
+
+msgctxt "#30625"
+msgid "{0} (verified)"
+msgstr "{0} (verifiziert)"
+
+msgctxt "#30626"
+msgid "Duration in seconds: {0}"
+msgstr "Dauer in Sekunden: {0}"
+
+msgctxt "#30627"
+msgid "Profile Video"
+msgstr "Profil-Video"
+
+msgctxt "#30628"
+msgid "Search for exact username"
+msgstr "Nach exaktem Benutzernamen suchen"
+
+msgctxt "#30629"
+msgid "Search for username"
+msgstr "Nach Benutzernamen suchen"
+
+msgctxt "#30630"
+msgid "Topic: {0}"
+msgstr "Thema: {0}"
+
+msgctxt "#30631"
+msgid "Goal: {0}"
+msgstr "Ziel: {0}"
+
+msgctxt "#30633"
+msgid "Viewers: {0}"
+msgstr "Zuschauer: {0}"
+
+msgctxt "#30634"
+msgid "Description: {0}"
+msgstr "Beschreibung: {0}"
+
+msgctxt "#30636"
+msgid "Token price:"
+msgstr "Token-Preis:"
+
+msgctxt "#30637"
+msgid "not set"
+msgstr "nicht festgelegt"
+
+msgctxt "#30640"
+msgid "Add as favourite"
+msgstr "Als Favorit hinzufügen"
+
+msgctxt "#30641"
+msgid "Remove favourite"
+msgstr "Favorit entfernen"
+
+msgctxt "#30642"
+msgid "Refresh thumbnails"
+msgstr "Vorschaubilder aktualisieren"
+
+msgctxt "#30643"
+msgid "Show profile albums"
+msgstr "Profil-Alben anzeigen"
+
+msgctxt "#30644"
+msgid "Show profile videos"
+msgstr "Profil-Videos anzeigen"
+
+msgctxt "#30645"
+msgid "Download trailer"
+msgstr "Trailer herunterladen"
+
+msgctxt "#30646"
+msgid "Download video"
+msgstr "Video herunterladen"
+
+msgctxt "#30660"
+msgid "Deleted {0} thumbnail files and database entries"
+msgstr "{0} Vorschaubilder und Datenbankeinträge gelöscht"
+
+msgctxt "#30661"
+msgid "Update Favourites"
+msgstr "Favoriten aktualisieren"
+
+msgctxt "#30662"
+msgid "Import Keys"
+msgstr "Schlüssel importieren"
+
+msgctxt "#30663"
+msgid "Backup path is empty. Please set a valid path in settings menu under \"Favourites\" first."
+msgstr "Der Sicherungspfad ist leer. Bitte zuerst in den Einstellungen unter \"Favoriten\" einen gültigen Pfad festlegen."
+
+msgctxt "#30664"
+msgid "Do you really want to backup your favourites database?\nThis will overwrite any existing backup file."
+msgstr "Favoriten-Datenbank wirklich sichern?\nEine vorhandene Sicherung wird überschrieben."
+
+msgctxt "#30665"
+msgid "Favourites file is empty. Nothing to backup."
+msgstr "Die Favoriten-Datei ist leer. Nichts zu sichern."
+
+msgctxt "#30666"
+msgid "Restore path is empty. Please set a valid path in settings menu under \"Favourites\" first."
+msgstr "Der Wiederherstellungspfad ist leer. Bitte zuerst in den Einstellungen unter \"Favoriten\" einen gültigen Pfad festlegen."
+
+msgctxt "#30667"
+msgid "Do you really want to restore your favourites database?\nThis will overwrite your current favourites!"
+msgstr "Favoriten-Datenbank wirklich wiederherstellen?\nDeine aktuellen Favoriten werden überschrieben!"
+
+msgctxt "#30668"
+msgid "No valid file found in restore location. Make a backup first or check location."
+msgstr "Am Wiederherstellungsort wurde keine gültige Datei gefunden. Erst eine Sicherung anlegen oder den Ort prüfen."
+
+msgctxt "#30669"
+msgid "No favourites database found."
+msgstr "Keine Favoriten-Datenbank gefunden."
+
+msgctxt "#30670"
+msgid "This will query the site API for each favourite and update their model ID."
+msgstr "Für jeden Favoriten wird die API der Website abgefragt und die Modell-ID aktualisiert."
+
+msgctxt "#30671"
+msgid "Force update all entries (overwrite existing model ids)?"
+msgstr "Alle Einträge erzwingen (vorhandene Modell-IDs überschreiben)?"
+
+msgctxt "#30672"
+msgid "Fetching model IDs..."
+msgstr "Modell-IDs werden geladen ..."
+
+msgctxt "#30673"
+msgid "Updating database..."
+msgstr "Datenbank wird aktualisiert ..."
+
+msgctxt "#30674"
+msgid "An error occurred while updating favourites.\nSee log for details."
+msgstr "Beim Aktualisieren der Favoriten ist ein Fehler aufgetreten.\nDetails stehen im Log."
+
+msgctxt "#30675"
+msgid "Select Keys File (format: pkey:pdkey)"
+msgstr "Schlüsseldatei auswählen (Format: pkey:pdkey)"
+
+msgctxt "#30676"
+msgid "Error: File is empty."
+msgstr "Fehler: Die Datei ist leer."
+
+msgctxt "#30677"
+msgid "Error: Invalid format. Expected format: pkey:pdkey\nExample: Zeec...:ubah..."
+msgstr "Fehler: Ungültiges Format. Erwartet: pkey:pdkey\nBeispiel: Zeec...:ubah..."
+
+msgctxt "#30678"
+msgid "Error: Invalid format. Expected format: pkey:pdkey"
+msgstr "Fehler: Ungültiges Format. Erwartet: pkey:pdkey"
+
+msgctxt "#30679"
+msgid "Error: pkey or pdkey is empty in the file."
+msgstr "Fehler: pkey oder pdkey ist in der Datei leer."
+
+msgctxt "#30680"
+msgid "Import Keys - Success"
+msgstr "Schlüssel importieren – Erfolg"
+
+msgctxt "#30681"
+msgid "Backup of favourites to backup path successful."
+msgstr "Favoriten erfolgreich in den Sicherungspfad gesichert."
+
+msgctxt "#30682"
+msgid "Restore of favourites successful."
+msgstr "Favoriten erfolgreich wiederhergestellt."
+
+msgctxt "#30683"
+msgid "Yes, backup"
+msgstr "Ja, sichern"
+
+msgctxt "#30684"
+msgid "Yes, restore"
+msgstr "Ja, wiederherstellen"
+
+msgctxt "#30685"
+msgid "Update"
+msgstr "Aktualisieren"
+
+msgctxt "#30686"
+msgid "Force"
+msgstr "Erzwingen"
+
+msgctxt "#30687"
+msgid "Only fill empty"
+msgstr "Nur leere füllen"
+
+msgctxt "#30688"
+msgid "Error: {0} must be exactly 16 characters long.\nCurrent length: {1}"
+msgstr "Fehler: {0} muss genau 16 Zeichen lang sein.\nAktuelle Länge: {1}"
+
+msgctxt "#30689"
+msgid "Keys imported successfully!\n\npkey: {0}...\npdkey: {1}...\n\nPlease restart Kodi to reload the proxy with the new keys."
+msgstr "Schlüssel erfolgreich importiert!\n\npkey: {0}...\npdkey: {1}...\n\nBitte Kodi neu starten, damit der Proxy die neuen Schlüssel lädt."
+
+msgctxt "#30690"
+msgid "Error reading or parsing file:\n{0}"
+msgstr "Fehler beim Lesen oder Auswerten der Datei:\n{0}"
+
+msgctxt "#30691"
+msgid "Updated {0} entries. Failed: {1}."
+msgstr "{0} Einträge aktualisiert. Fehlgeschlagen: {1}."
+
+msgctxt "#30692"
+msgid "Failed entries:"
+msgstr "Fehlgeschlagene Einträge:"
+
+msgctxt "#30711"
+msgid "Download path is empty. Please set a valid path in settings menu under \"Downloads\" first."
+msgstr "Der Download-Pfad ist leer. Bitte zuerst in den Einstellungen unter \"Downloads\" einen gültigen Pfad festlegen."
+
+msgctxt "#30712"
+msgid "Downloading trailer"
+msgstr "Trailer wird heruntergeladen"
+
+msgctxt "#30713"
+msgid "Downloading video"
+msgstr "Video wird heruntergeladen"
+
+msgctxt "#30714"
+msgid "Download failed"
+msgstr "Download fehlgeschlagen"
+
+msgctxt "#30715"
+msgid "This file already exists:\n{0}\n\nOverwrite it?"
+msgstr "Diese Datei existiert bereits:\n{0}\n\nÜberschreiben?"
+
+msgctxt "#30716"
+msgid "Overwrite"
+msgstr "Überschreiben"
+
+msgctxt "#30717"
+msgid "Skip"
+msgstr "Überspringen"
+
+msgctxt "#30718"
+msgid "Skipped: {0}"
+msgstr "Übersprungen: {0}"
+
+msgctxt "#30719"
+msgid "Download finished"
+msgstr "Download abgeschlossen"
+
+msgctxt "#30720"
+msgid "Too many nested playlists"
+msgstr "Zu viele verschachtelte Playlists"
+
+msgctxt "#30721"
+msgid "Not a valid m3u8 playlist"
+msgstr "Keine gültige m3u8-Playlist"
+
+msgctxt "#30722"
+msgid "No variant stream found in master playlist"
+msgstr "Kein Varianten-Stream in der Master-Playlist gefunden"
+
+msgctxt "#30723"
+msgid "This video is an encrypted HLS stream and cannot be downloaded"
+msgstr "Dieses Video ist ein verschlüsselter HLS-Stream und kann nicht heruntergeladen werden"
+
+msgctxt "#30724"
+msgid "This video uses byte range segments, which are not supported"
+msgstr "Dieses Video nutzt Byte-Range-Segmente, die nicht unterstützt werden"
+
+msgctxt "#30725"
+msgid "No segments found in playlist"
+msgstr "Keine Segmente in der Playlist gefunden"
+
+msgctxt "#30726"
+msgid "Kodi is shutting down"
+msgstr "Kodi wird beendet"
+
+msgctxt "#30727"
+msgid "Write failed (disk full or share disconnected?)"
+msgstr "Schreiben fehlgeschlagen (Speicher voll oder Freigabe getrennt?)"
+
+msgctxt "#30728"
+msgid "Could not move the finished file into place"
+msgstr "Die fertige Datei konnte nicht an ihren Platz verschoben werden"
+
+msgctxt "#30729"
+msgid "Video is no longer available"
+msgstr "Das Video ist nicht mehr verfügbar"
+
+msgctxt "#30730"
+msgid "No download url for this video"
+msgstr "Keine Download-URL für dieses Video"
+
+msgctxt "#30731"
+msgid "Incomplete download ({0} of {1} bytes)"
+msgstr "Download unvollständig ({0} von {1} Bytes)"
+
+msgctxt "#30732"
+msgid "A download for this file seems to be running already."
+msgstr "Für diese Datei scheint bereits ein Download zu laufen."
+
+msgctxt "#30750"
+msgid "Proxy Error"
+msgstr "Proxy-Fehler"
+
+msgctxt "#30751"
+msgid "External proxy IP is not set."
+msgstr "Die IP des externen Proxys ist nicht festgelegt."
+
+msgctxt "#30752"
+msgid "Failed to start proxy. Cannot play stream.\nError: {0}"
+msgstr "Proxy konnte nicht gestartet werden. Stream kann nicht abgespielt werden.\nFehler: {0}"
+
+msgctxt "#30753"
+msgid "Proxy Warning"
+msgstr "Proxy-Warnung"
+
+msgctxt "#30754"
+msgid "Decode key (pdkey) is not set in addon settings"
+msgstr "Decode-Schlüssel (pdkey) ist in den Addon-Einstellungen nicht festgelegt"
+
+msgctxt "#30755"
+msgid "pkey is not set in addon settings"
+msgstr "pkey ist in den Addon-Einstellungen nicht festgelegt"
+
+msgctxt "#30756"
+msgid "Configured pkey not found in playlist"
+msgstr "Konfigurierter pkey nicht in der Playlist gefunden"
+
+msgctxt "#30770"
+msgid "{0} minute ago"
+msgstr "vor {0} Minute"
+
+msgctxt "#30771"
+msgid "{0} minutes ago"
+msgstr "vor {0} Minuten"
+
+msgctxt "#30772"
+msgid "{0} hour ago"
+msgstr "vor {0} Stunde"
+
+msgctxt "#30773"
+msgid "{0} hours ago"
+msgstr "vor {0} Stunden"
+
+msgctxt "#30774"
+msgid "{0} day ago"
+msgstr "vor {0} Tag"
+
+msgctxt "#30775"
+msgid "{0} days ago"
+msgstr "vor {0} Tagen"
+
+msgctxt "#30776"
+msgid "{0} week ago"
+msgstr "vor {0} Woche"
+
+msgctxt "#30777"
+msgid "{0} weeks ago"
+msgstr "vor {0} Wochen"
+
+msgctxt "#30778"
+msgid "{0} month ago"
+msgstr "vor {0} Monat"
+
+msgctxt "#30779"
+msgid "{0} months ago"
+msgstr "vor {0} Monaten"
+
+msgctxt "#30780"
+msgid "{0} year ago"
+msgstr "vor {0} Jahr"
+
+msgctxt "#30781"
+msgid "{0} years ago"
+msgstr "vor {0} Jahren"
