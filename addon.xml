@@ -31,10 +31,13 @@ All changes on GitHub: https://github.com/aitschti/plugin.video.sc19
         <email>burnermail2@posteo.de</email>
         <summary lang="en_GB">Stripchat for Kodi 19+</summary>
         <summary lang="de_DE">Stripchat für Kodi 19+</summary>
+        <summary lang="es_ES">Stripchat para Kodi 19+</summary>
         <description lang="en_GB">Stripchat streaming for Kodi 19+</description>
         <description lang="de_DE">Stripchat streaming für Kodi 19+</description>
+        <description lang="es_ES">Streaming de Stripchat para Kodi 19+</description>
         <disclaimer lang="en_GB">(c) 2026 aitschti</disclaimer>
         <disclaimer lang="de_DE">(c) 2026 aitschti</disclaimer>
+        <disclaimer lang="es_ES">(c) 2026 aitschti</disclaimer>
         <reuselanguageinvoker>false</reuselanguageinvoker>
     </extension>
 </addon>

@@ -8,7 +8,7 @@ ADDON_NAME = "plugin.video.sc19"
 ADDON = xbmcaddon.Addon(id=ADDON_NAME)
 
 # Options of the ui_language setting, 0 = Kodi default (getLocalizedString)
-UI_LANGUAGES = [None, "resource.language.en_gb", "resource.language.de_de"]
+UI_LANGUAGES = [None, "resource.language.en_gb", "resource.language.de_de", "resource.language.es_es"]
 FALLBACK_LANGUAGE = "resource.language.en_gb"
 
 # Loaded strings for a language set in the addon settings, {} for Kodi default
