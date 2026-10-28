@@ -16,8 +16,8 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgctxt "#30006"
-msgid "Cams per page"
-msgstr "Cams pro Seite"
+msgid "Max number of cams per page"
+msgstr "Max. Anzahl Cams pro Seite"
 
 msgctxt "#30007"
 msgid "Ranking"
@@ -28,16 +28,16 @@ msgid "Trending"
 msgstr "Im Trend"
 
 msgctxt "#30009"
-msgid "Sort order"
-msgstr "Sortierung"
+msgid "Sort cam listing by ranking or trending"
+msgstr "Cam-Liste sortieren nach Rangliste oder Trend"
 
 msgctxt "#30010"
 msgid "Check online status"
 msgstr "Online-Status prüfen"
 
 msgctxt "#30011"
-msgid "Status icons for non-public cams"
-msgstr "Status-Symbole für nicht öffentliche Cams"
+msgid "Show status icons instead of avatar for not public cams"
+msgstr "Status-Symbole statt Avatar für nicht öffentliche Cams anzeigen"
 
 msgctxt "#30012"
 msgid "Backup path"
@@ -68,7 +68,7 @@ msgid "Default"
 msgstr "Standard"
 
 msgctxt "#30021"
-msgid "Stream player"
+msgid "Stream player engine"
 msgstr "Stream-Player"
 
 msgctxt "#30022"
@@ -76,8 +76,8 @@ msgid "Use variants playlist"
 msgstr "Varianten-Playlist verwenden"
 
 msgctxt "#30023"
-msgid "FFmpegDirect timeshift"
-msgstr "FFmpegDirect-Timeshift"
+msgid "Use FFmpegDirect timeshift"
+msgstr "FFmpegDirect-Timeshift verwenden"
 
 msgctxt "#30024"
 msgid "Internal proxy port"
@@ -88,20 +88,20 @@ msgid "Key for selecting the playlist line. Required for playback, can also be i
 msgstr "Schlüssel zur Auswahl der Playlist-Zeile. Für die Wiedergabe nötig, lässt sich auch aus einer Datei importieren."
 
 msgctxt "#30026"
-msgid "Playlist key (pkey)"
-msgstr "Playlist-Schlüssel (pkey)"
+msgid "Playlist key selection (pkey)"
+msgstr "Playlist-Schlüsselauswahl (pkey)"
 
 msgctxt "#30027"
 msgid "Key for decoding the playlist segment names. Required for playback, can also be imported from a file."
 msgstr "Schlüssel zum Entschlüsseln der Segmentnamen in der Playlist. Für die Wiedergabe nötig, lässt sich auch aus einer Datei importieren."
 
 msgctxt "#30028"
-msgid "Decode key (pdkey)"
-msgstr "Decode-Schlüssel (pdkey)"
+msgid "Playlist decode Key (pdkey)"
+msgstr "Playlist-Decode-Schlüssel (pdkey)"
 
 msgctxt "#30029"
-msgid "Import keys from file"
-msgstr "Schlüssel aus Datei importieren"
+msgid "Import keys from file (pkey:pdkey)"
+msgstr "Schlüssel aus Datei importieren (pkey:pdkey)"
 
 msgctxt "#30030"
 msgid "Use external proxy"
@@ -112,12 +112,12 @@ msgid "External proxy IP"
 msgstr "IP des externen Proxys"
 
 msgctxt "#30032"
-msgid "External proxy port"
-msgstr "Port des externen Proxys"
+msgid "External proxy port (default = 8099)"
+msgstr "Port des externen Proxys (Standard = 8099)"
 
 msgctxt "#30033"
-msgid "Delete thumbnails on open"
-msgstr "Vorschaubilder beim Öffnen löschen"
+msgid "Delete thumbnails every time you open a list"
+msgstr "Vorschaubilder bei jedem Öffnen einer Liste löschen"
 
 msgctxt "#30034"
 msgid "Request timeout"
@@ -128,8 +128,8 @@ msgid "CDN"
 msgstr "CDN"
 
 msgctxt "#30039"
-msgid "Parallel connections"
-msgstr "Parallele Verbindungen"
+msgid "Max parallel connections for data fetching"
+msgstr "Max. parallele Verbindungen beim Laden von Daten"
 
 msgctxt "#30040"
 msgid "Categories"
@@ -172,92 +172,52 @@ msgid "Applies to menus, lists and dialogs of the addon. The settings dialog alw
 msgstr "Gilt für Menüs, Listen und Dialoge des Addons. Der Einstellungsdialog verwendet immer die Kodi-Sprache."
 
 msgctxt "#30052"
-msgid "Maximum number of cams shown on one page of a listing."
-msgstr "Maximale Anzahl Cams auf einer Seite einer Liste."
-
-msgctxt "#30053"
-msgid "Sort cam listings by the site ranking or by trending."
-msgstr "Cam-Listen nach der Rangliste der Website oder nach Trend sortieren."
-
-msgctxt "#30054"
 msgid "Checks every favourite when the list is opened. Off = faster listing, but less infos."
 msgstr "Prüft jeden Favoriten beim Öffnen der Liste. Aus = schnellere Liste, aber weniger Infos."
 
-msgctxt "#30055"
-msgid "Shows a status icon instead of the avatar for cams that are not public (private, idle, offline ...)."
-msgstr "Zeigt für nicht öffentliche Cams (privat, inaktiv, offline ...) ein Status-Symbol statt des Avatars."
-
-msgctxt "#30056"
+msgctxt "#30053"
 msgid "Folder for backup and restore of the favourites database. Choose one of the file manager sources, e.g. a network share to share favourites with other devices."
 msgstr "Ordner für Sicherung und Wiederherstellung der Favoriten-Datenbank. Auswahl aus den Quellen des Dateimanagers, z. B. eine Netzwerkfreigabe, um Favoriten mit anderen Geräten zu teilen."
 
-msgctxt "#30057"
-msgid "Copies the favourites database to the backup path. An existing backup is overwritten."
-msgstr "Kopiert die Favoriten-Datenbank in den Sicherungspfad. Eine vorhandene Sicherung wird überschrieben."
-
-msgctxt "#30058"
-msgid "Replaces the current favourites with the backup from the backup path."
-msgstr "Ersetzt die aktuellen Favoriten durch die Sicherung aus dem Sicherungspfad."
-
-msgctxt "#30059"
+msgctxt "#30054"
 msgid "Context menu > profile albums also lists paid and restricted albums (just for info, they cannot be opened)."
 msgstr "Kontextmenü > Profil-Alben listet auch kostenpflichtige und eingeschränkte Alben auf (nur zur Info, sie lassen sich nicht öffnen)."
 
-msgctxt "#30060"
+msgctxt "#30055"
 msgid "Context menu > profile videos also lists restricted videos. Only their (shorter) trailer can be played."
 msgstr "Kontextmenü > Profil-Videos listet auch eingeschränkte Videos auf. Davon lässt sich nur der (kürzere) Trailer abspielen."
 
-msgctxt "#30061"
+msgctxt "#30056"
 msgid "Folder for downloaded profile videos and trailers. Choose one of the file manager sources."
 msgstr "Ordner für heruntergeladene Profil-Videos und Trailer. Auswahl aus den Quellen des Dateimanagers."
 
-msgctxt "#30062"
+msgctxt "#30057"
 msgid "Player for live streams. InputStream Adaptive is the default, timeshift needs InputStream FFmpegDirect."
 msgstr "Player für Live-Streams. Standard ist InputStream Adaptive, für Timeshift wird InputStream FFmpegDirect benötigt."
 
-msgctxt "#30063"
+msgctxt "#30058"
 msgid "Uses the playlist with all quality variants instead of best quality only. Try this if you have playback issues, may be slower."
 msgstr "Verwendet die Playlist mit allen Qualitätsstufen statt nur der besten. Hilft bei Wiedergabeproblemen, kann aber langsamer sein."
 
-msgctxt "#30064"
+msgctxt "#30059"
 msgid "Allows pausing and rewinding live streams with InputStream FFmpegDirect. Check free space, path and max. duration are set in the FFmpegDirect settings."
 msgstr "Erlaubt Pausieren und Zurückspulen von Live-Streams mit InputStream FFmpegDirect. Freien Speicher prüfen, Pfad und max. Dauer stehen in den Einstellungen von FFmpegDirect."
 
-msgctxt "#30065"
+msgctxt "#30060"
 msgid "Port of the internal HLS proxy that decodes the playlists. Default: 8099. It must not be used by another application."
 msgstr "Port des internen HLS-Proxys, der die Playlists entschlüsselt. Standard: 8099. Er darf von keiner anderen Anwendung belegt sein."
 
-msgctxt "#30066"
-msgid "Reads pkey and pdkey from a text file in the format pkey:pdkey."
-msgstr "Liest pkey und pdkey aus einer Textdatei im Format pkey:pdkey."
-
-msgctxt "#30067"
+msgctxt "#30061"
 msgid "Uses an external proxy (e.g. scp-standalone) instead of the internal one."
 msgstr "Verwendet einen externen Proxy (z. B. scp-standalone) statt des internen."
 
-msgctxt "#30068"
-msgid "IP address of the external proxy."
-msgstr "IP-Adresse des externen Proxys."
-
-msgctxt "#30069"
-msgid "Port of the external proxy. Default: 8099."
-msgstr "Port des externen Proxys. Standard: 8099."
-
-msgctxt "#30070"
-msgid "Deletes the cached thumbnails every time a list is opened, so snapshots are always current."
-msgstr "Löscht die zwischengespeicherten Vorschaubilder bei jedem Öffnen einer Liste, damit die Snapshots immer aktuell sind."
-
-msgctxt "#30071"
+msgctxt "#30062"
 msgid "Seconds to wait for a response from the site."
 msgstr "Sekunden, die auf eine Antwort der Website gewartet wird."
 
-msgctxt "#30072"
+msgctxt "#30063"
 msgid "Server network for the streams. Change it if you have connection issues or are IP blocked. Default: doppiocdn.net."
 msgstr "Servernetz für die Streams. Bei Verbindungsproblemen oder IP-Sperre wechseln. Standard: doppiocdn.net."
-
-msgctxt "#30073"
-msgid "Maximum number of parallel connections when loading data, e.g. when checking favourites."
-msgstr "Maximale Anzahl paralleler Verbindungen beim Laden von Daten, z. B. beim Prüfen der Favoriten."
 
 msgctxt "#30500"
 msgid "Error"
