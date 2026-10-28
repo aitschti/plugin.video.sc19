@@ -159,6 +159,18 @@ msgctxt "#30046"
 msgid "Other"
 msgstr "Sonstiges"
 
+msgctxt "#30047"
+msgid "Kodi default"
+msgstr "Kodi-Standard"
+
+msgctxt "#30050"
+msgid "Language of addon texts"
+msgstr "Sprache der Addon-Texte"
+
+msgctxt "#30051"
+msgid "Applies to menus, lists and dialogs of the addon. The settings dialog always uses the Kodi language."
+msgstr "Gilt für Menüs, Listen und Dialoge des Addons. Der Einstellungsdialog verwendet immer die Kodi-Sprache."
+
 msgctxt "#30500"
 msgid "Error"
 msgstr "Fehler"

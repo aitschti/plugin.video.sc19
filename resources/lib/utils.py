@@ -18,9 +18,11 @@ ADDON_NAME = "plugin.video.sc19"
 ADDON_SHORTNAME = "SC19"
 ADDON = xbmcaddon.Addon(id=ADDON_NAME)
 
-def L(string_id):
-    """Localized string from strings.po"""
-    return ADDON.getLocalizedString(string_id)
+try:
+    from resources.lib.lang import L
+except ImportError:
+    # RunScript (helperscript.py) runs with resources/lib as source dir
+    from lang import L
 
 # Module specific constants
 DB_FAVOURITES_FILE = "favourites-sc.db"
@@ -101,7 +103,7 @@ def connect_favourites_db():
 def tool_thumbnails_delete():
     rc = tool_thumbnails_delete_from_db()
     # Summary dialog
-    xbmcgui.Dialog().ok(L(30556), L(30660).format(rc))
+    xbmcgui.Dialog().ok(L(30556, "Delete Thumbnails"), L(30660, "Deleted {0} thumbnail files and database entries").format(rc))
     xbmc.executebuiltin('Dialog.Close(busydialog)')
 
 def tool_thumbnails_delete_from_db():   
@@ -136,19 +138,19 @@ def tool_fav_backup():
     destination = path + DB_FAVOURITES_FILE
     
     if path == "":
-        xbmcgui.Dialog().ok(L(30554), L(30663))  
+        xbmcgui.Dialog().ok(L(30554, "Backup Favourites"), L(30663, "Backup path is empty. Please set a valid path in settings menu under \"Favourites\" first."))  
         xbmcaddon.Addon(id=ADDON_NAME).openSettings()
     else:
         # Ask for confirmation before backup
-        if xbmcgui.Dialog().yesno(L(30554), L(30664),
-                                  yeslabel=L(30683), nolabel=L(30503)):
+        if xbmcgui.Dialog().yesno(L(30554, "Backup Favourites"), L(30664, "Do you really want to backup your favourites database?\nThis will overwrite any existing backup file."),
+                                  yeslabel=L(30683, "Yes, backup"), nolabel=L(30503, "Cancel")):
             if xbmcvfs.exists(source):
                 if xbmcvfs.copy(source, destination):
-                    xbmcgui.Dialog().ok(L(30554), L(30681))
+                    xbmcgui.Dialog().ok(L(30554, "Backup Favourites"), L(30681, "Backup of favourites to backup path successful."))
                 else:
-                    xbmcgui.Dialog().ok(L(30554), L(30504))
+                    xbmcgui.Dialog().ok(L(30554, "Backup Favourites"), L(30504, "Something went wrong."))
             else:
-                xbmcgui.Dialog().ok(L(30554), L(30665))
+                xbmcgui.Dialog().ok(L(30554, "Backup Favourites"), L(30665, "Favourites file is empty. Nothing to backup."))
 
 def tool_fav_restore():
     path = ADDON.getSetting('fav_path_backup')
@@ -156,32 +158,32 @@ def tool_fav_restore():
     destination = DB_FAVOURITES
     
     if path == "":
-        xbmcgui.Dialog().ok(L(30555), L(30666))  
+        xbmcgui.Dialog().ok(L(30555, "Restore Favourites"), L(30666, "Restore path is empty. Please set a valid path in settings menu under \"Favourites\" first."))  
         xbmcaddon.Addon(id=ADDON_NAME).openSettings()
     else:
         if xbmcvfs.exists(source):
             # Ask for confirmation before restore
-            if xbmcgui.Dialog().yesno(L(30555), L(30667), 
-                                      yeslabel=L(30684), nolabel=L(30503)):
+            if xbmcgui.Dialog().yesno(L(30555, "Restore Favourites"), L(30667, "Do you really want to restore your favourites database?\nThis will overwrite your current favourites!"), 
+                                      yeslabel=L(30684, "Yes, restore"), nolabel=L(30503, "Cancel")):
                 if xbmcvfs.copy(source, destination):
-                    xbmcgui.Dialog().ok(L(30555), L(30682))
+                    xbmcgui.Dialog().ok(L(30555, "Restore Favourites"), L(30682, "Restore of favourites successful."))
                 else:
-                    xbmcgui.Dialog().ok(L(30555), L(30504))
+                    xbmcgui.Dialog().ok(L(30555, "Restore Favourites"), L(30504, "Something went wrong."))
         else:
-            xbmcgui.Dialog().ok(L(30555), L(30668))
+            xbmcgui.Dialog().ok(L(30555, "Restore Favourites"), L(30668, "No valid file found in restore location. Make a backup first or check location."))
 
 def tool_fav_update():
     """Prompt user & run update_user_ids_db (force or only missing)."""
     if not xbmcvfs.exists(DB_FAVOURITES):
-        xbmcgui.Dialog().ok(L(30661), L(30669))
+        xbmcgui.Dialog().ok(L(30661, "Update Favourites"), L(30669, "No favourites database found."))
         return
 
     # Ask whether to proceed
-    if not xbmcgui.Dialog().yesno(L(30661), L(30670), yeslabel=L(30685), nolabel=L(30503)):
+    if not xbmcgui.Dialog().yesno(L(30661, "Update Favourites"), L(30670, "This will query the site API for each favourite and update their model ID."), yeslabel=L(30685, "Update"), nolabel=L(30503, "Cancel")):
         return
 
     # Ask to force overwrite existing user_id values
-    force = xbmcgui.Dialog().yesno(L(30661), L(30671), yeslabel=L(30686), nolabel=L(30687))
+    force = xbmcgui.Dialog().yesno(L(30661, "Update Favourites"), L(30671, "Force update all entries (overwrite existing model ids)?"), yeslabel=L(30686, "Force"), nolabel=L(30687, "Only fill empty"))
 
     # Run the update
     update_favourites_user_ids(force=force, show_dialog=True)
@@ -191,7 +193,7 @@ def tool_import_keys():
     # Open file browser to select text file
     selected_file = xbmcgui.Dialog().browseSingle(
         1,  # Type: ShowAndGetFile
-        L(30675),
+        L(30675, "Select Keys File (format: pkey:pdkey)"),
         "files",
         "*.txt|*.TXT|*.*",
         False,
@@ -218,33 +220,33 @@ def tool_import_keys():
         content = content.strip()
         
         if not content:
-            xbmcgui.Dialog().ok(L(30662), L(30676))
+            xbmcgui.Dialog().ok(L(30662, "Import Keys"), L(30676, "Error: File is empty."))
             return
         
         # Parse format: pkey:pdkey
         if ':' not in content:
-            xbmcgui.Dialog().ok(L(30662), L(30677))
+            xbmcgui.Dialog().ok(L(30662, "Import Keys"), L(30677, "Error: Invalid format. Expected format: pkey:pdkey\nExample: Zeec...:ubah..."))
             return
         
         parts = content.split(':', 1)
         if len(parts) != 2:
-            xbmcgui.Dialog().ok(L(30662), L(30678))
+            xbmcgui.Dialog().ok(L(30662, "Import Keys"), L(30678, "Error: Invalid format. Expected format: pkey:pdkey"))
             return
         
         pkey = parts[0].strip()
         pdkey = parts[1].strip()
         
         if not pkey or not pdkey:
-            xbmcgui.Dialog().ok(L(30662), L(30679))
+            xbmcgui.Dialog().ok(L(30662, "Import Keys"), L(30679, "Error: pkey or pdkey is empty in the file."))
             return
         
         # Validate key lengths (both must be exactly 16 characters)
         if len(pkey) != 16:
-            xbmcgui.Dialog().ok(L(30662), L(30688).format("pkey", len(pkey)))
+            xbmcgui.Dialog().ok(L(30662, "Import Keys"), L(30688, "Error: {0} must be exactly 16 characters long.\nCurrent length: {1}").format("pkey", len(pkey)))
             return
         
         if len(pdkey) != 16:
-            xbmcgui.Dialog().ok(L(30662), L(30688).format("pdkey", len(pdkey)))
+            xbmcgui.Dialog().ok(L(30662, "Import Keys"), L(30688, "Error: {0} must be exactly 16 characters long.\nCurrent length: {1}").format("pdkey", len(pdkey)))
             return
         
         # Set both values in addon settings
@@ -253,19 +255,19 @@ def tool_import_keys():
         
         # Show success dialog and prompt to restart Kodi
         xbmcgui.Dialog().ok(
-            L(30680),
-            L(30689).format(pkey[:20], pdkey[:20])
+            L(30680, "Import Keys - Success"),
+            L(30689, "Keys imported successfully!\n\npkey: {0}...\npdkey: {1}...\n\nPlease restart Kodi to reload the proxy with the new keys.").format(pkey[:20], pdkey[:20])
         )
         
     except Exception as e:
-        xbmcgui.Dialog().ok(L(30662), L(30690).format(str(e)))
+        xbmcgui.Dialog().ok(L(30662, "Import Keys"), L(30690, "Error reading or parsing file:\n{0}").format(str(e)))
         xbmc.log(f"SC19 Import Keys Error: {e}", level=xbmc.LOGERROR)
 
 def format_timestamp_to_local(timestamp):
     """Convert UTC timestamp to local time"""
     try:
         if not timestamp:
-            return L(30578)
+            return L(30578, "Unknown")
             
         # Create datetime object directly from ISO format
         utc_time = datetime.fromisoformat(timestamp.replace('Z', '+00:00'))
@@ -294,7 +296,7 @@ def format_timestamp_relative(timestamp):
     """Convert UTC timestamp to relative time difference"""
     try:
         if not timestamp:
-            return L(30578)
+            return L(30578, "Unknown")
             
         # Create datetime object from ISO format
         utc_time = datetime.fromisoformat(timestamp.replace('Z', '+00:00'))
@@ -311,32 +313,32 @@ def format_timestamp_relative(timestamp):
         # Less than an hour
         if seconds < 3600:
             minutes = int(seconds / 60)
-            return (L(30770) if minutes == 1 else L(30771)).format(minutes)
+            return (L(30770, "{0} minute ago") if minutes == 1 else L(30771, "{0} minutes ago")).format(minutes)
             
         # Less than a day
         elif seconds < 86400:
             hours = int(seconds / 3600)
-            return (L(30772) if hours == 1 else L(30773)).format(hours)
+            return (L(30772, "{0} hour ago") if hours == 1 else L(30773, "{0} hours ago")).format(hours)
             
         # Less than a week
         elif seconds < 604800:
             days = int(seconds / 86400)
-            return (L(30774) if days == 1 else L(30775)).format(days)
+            return (L(30774, "{0} day ago") if days == 1 else L(30775, "{0} days ago")).format(days)
             
         # Less than a month (approximately)
         elif seconds < 2592000:
             weeks = int(seconds / 604800)
-            return (L(30776) if weeks == 1 else L(30777)).format(weeks)
+            return (L(30776, "{0} week ago") if weeks == 1 else L(30777, "{0} weeks ago")).format(weeks)
             
         # Less than a year
         elif seconds < 31536000:
             months = int(seconds / 2592000)
-            return (L(30778) if months == 1 else L(30779)).format(months)
+            return (L(30778, "{0} month ago") if months == 1 else L(30779, "{0} months ago")).format(months)
             
         # More than a year
         else:
             years = int(seconds / 31536000)
-            return (L(30780) if years == 1 else L(30781)).format(years)
+            return (L(30780, "{0} year ago") if years == 1 else L(30781, "{0} years ago")).format(years)
             
     except Exception as e:
         xbmc.log(f"{ADDON_SHORTNAME}: Error in format_timestamp_relative: {str(e)}", xbmc.LOGERROR)
@@ -434,7 +436,7 @@ def update_favourites_user_ids(force=False, show_dialog=True):
         prg = None
         if show_dialog:
             prg = xbmcgui.DialogProgress()
-            prg.create(L(30661), L(30672))
+            prg.create(L(30661, "Update Favourites"), L(30672, "Fetching model IDs..."))
 
         # Fetch all model IDs in parallel
         usernames = [username for (username,) in rows]
@@ -448,7 +450,7 @@ def update_favourites_user_ids(force=False, show_dialog=True):
 
         # Update database with results
         if prg:
-            prg.update(50, L(30673))
+            prg.update(50, L(30673, "Updating database..."))
         
         updated = 0
         failed = 0
@@ -483,13 +485,13 @@ def update_favourites_user_ids(force=False, show_dialog=True):
             max_len = 1500
             if len(failed_list) > max_len:
                 failed_list = failed_list[:max_len] + "\n...truncated..."
-            message = L(30691).format(updated, failed) + "\n\n" + L(30692) + "\n" + failed_list
+            message = L(30691, "Updated {0} entries. Failed: {1}.").format(updated, failed) + "\n\n" + L(30692, "Failed entries:") + "\n" + failed_list
         else:
-            message = L(30691).format(updated, failed)
+            message = L(30691, "Updated {0} entries. Failed: {1}.").format(updated, failed)
 
         # Only show the dialog if requested, otherwise just log
         if show_dialog:
-            xbmcgui.Dialog().ok(L(30661), message)
+            xbmcgui.Dialog().ok(L(30661, "Update Favourites"), message)
 
         xbmc.log(ADDON_SHORTNAME + f": Update completed. Updated {updated}, Failed {failed}.", 1)
         if failed > 0:
@@ -499,7 +501,7 @@ def update_favourites_user_ids(force=False, show_dialog=True):
     except Exception as e:
         xbmc.log(ADDON_SHORTNAME + ": Error in update_favourites_user_ids: " + str(e), xbmc.LOGERROR)
         if show_dialog:
-            xbmcgui.Dialog().ok(L(30661), L(30674))
+            xbmcgui.Dialog().ok(L(30661, "Update Favourites"), L(30674, "An error occurred while updating favourites.\nSee log for details."))
         return ""
     finally:
         if db_con:
@@ -778,7 +780,7 @@ def get_download_folder_or_prompt():
 
     path = ADDON.getSetting('download_path')
     if not path:
-        xbmcgui.Dialog().ok(L(30710), L(30711))
+        xbmcgui.Dialog().ok(L(30710, "Download"), L(30711, "Download path is empty. Please set a valid path in settings menu under \"Downloads\" first."))
         xbmcaddon.Addon(id=ADDON_NAME).openSettings()
         return ""
     return path
@@ -827,11 +829,11 @@ def resolve_hls_segments(url, _depth=0):
     """
 
     if _depth > 3:
-        raise IOError(L(30720))
+        raise IOError(L(30720, "Too many nested playlists"))
 
     lines = [l.strip() for l in get_playlist_text(url).splitlines() if l.strip()]
     if not lines or not lines[0].startswith('#EXTM3U'):
-        raise IOError(L(30721))
+        raise IOError(L(30721, "Not a valid m3u8 playlist"))
 
     # Master playlist: follow the best variant
     if any(l.startswith('#EXT-X-STREAM-INF') for l in lines):
@@ -847,15 +849,15 @@ def resolve_hls_segments(url, _depth=0):
                 best_uri = uri
                 best_bandwidth = bandwidth
         if not best_uri:
-            raise IOError(L(30722))
+            raise IOError(L(30722, "No variant stream found in master playlist"))
         return resolve_hls_segments(urllib.parse.urljoin(url, best_uri), _depth + 1)
 
     # Media playlist. Bail out on anything a plain concatenation would get wrong.
     for line in lines:
         if line.startswith('#EXT-X-KEY') and 'METHOD=NONE' not in line:
-            raise IOError(L(30723))
+            raise IOError(L(30723, "This video is an encrypted HLS stream and cannot be downloaded"))
         if line.startswith('#EXT-X-BYTERANGE'):
-            raise IOError(L(30724))
+            raise IOError(L(30724, "This video uses byte range segments, which are not supported"))
 
     init_url = None
     segments = []
@@ -875,7 +877,7 @@ def resolve_hls_segments(url, _depth=0):
             duration = 0.0
 
     if not segments:
-        raise IOError(L(30725))
+        raise IOError(L(30725, "No segments found in playlist"))
     return segments, init_url
 
 def _stream_url_to_file(url, file_handle, monitor, on_progress=None):
@@ -891,19 +893,19 @@ def _stream_url_to_file(url, file_handle, monitor, on_progress=None):
         done = 0
         while True:
             if monitor.abortRequested():
-                raise IOError(L(30726))
+                raise IOError(L(30726, "Kodi is shutting down"))
             chunk = response.read(DOWNLOAD_CHUNK_SIZE)
             if not chunk:
                 break
             # write() returns False on a full disk or a dropped share, it does not raise
             if file_handle.write(bytearray(chunk)) is False:
-                raise IOError(L(30727))
+                raise IOError(L(30727, "Write failed (disk full or share disconnected?)"))
             done += len(chunk)
             if on_progress:
                 on_progress(done, total)
 
         if total > 0 and done < total:
-            raise IOError(L(30731).format(done, total))
+            raise IOError(L(30731, "Incomplete download ({0} of {1} bytes)").format(done, total))
         return done
     finally:
         response.close()
@@ -939,7 +941,7 @@ def _download_hls(url, file_handle, monitor, bar):
 
     for index, (segment_url, duration) in enumerate(segments):
         if monitor.abortRequested():
-            raise IOError(L(30726))
+            raise IOError(L(30726, "Kodi is shutting down"))
 
         def on_progress(done, total, _index=index, _duration=duration):
             # Weight by playtime so the bar moves smoothly even with few large segments
@@ -966,7 +968,7 @@ def _finalize_download(part_path, dest_path):
             xbmcvfs.delete(part_path)
             xbmc.log(ADDON_SHORTNAME + ": Rename failed, used copy fallback for " + dest_path, xbmc.LOGWARNING)
         else:
-            raise IOError(L(30728))
+            raise IOError(L(30728, "Could not move the finished file into place"))
 
 def download_file_with_progress(url, dest_path, heading, display_name):
     """Download url to dest_path showing a background progress bar. Handles both
@@ -981,7 +983,7 @@ def download_file_with_progress(url, dest_path, heading, display_name):
     # Guard before the try block: the cleanup path below deletes the part file, so
     # bailing out from inside would kill the download that is already running.
     if xbmcvfs.exists(part_path):
-        return False, L(30732)
+        return False, L(30732, "A download for this file seems to be running already.")
 
     monitor = xbmc.Monitor()
     bar = _ProgressBar(heading, display_name)
@@ -1026,7 +1028,7 @@ def ctx_download_profile_video(model_id, username, video_id, kind="video"):
     """
 
     is_trailer = (kind == "trailer")
-    heading = ADDON_SHORTNAME + (" - " + (L(30712) if is_trailer else L(30713)))
+    heading = ADDON_SHORTNAME + (" - " + (L(30712, "Downloading trailer") if is_trailer else L(30713, "Downloading video")))
 
     folder = get_download_folder_or_prompt()
     if not folder:
@@ -1037,20 +1039,20 @@ def ctx_download_profile_video(model_id, username, video_id, kind="video"):
         if not model_id:
             model_id, model_err = get_model_id_for_user(username)
             if not model_id:
-                raise IOError(model_err or L(30505).format(username))
+                raise IOError(model_err or L(30505, "Could not resolve user id for {0}").format(username))
 
         data = json.loads(get_data_from_page(API_ENDPOINT_VIDEOS_WITH_ID.format(model_id)))
         item = next((v for v in data.get('videos', []) if str(v.get('id')) == str(video_id)), None)
         if not item:
-            raise IOError(L(30729))
+            raise IOError(L(30729, "Video is no longer available"))
 
         url = item.get('trailerUrl') if is_trailer else item.get('videoUrl')
         title = item.get('title') or ""
         if not url:
-            raise IOError(L(30730))
+            raise IOError(L(30730, "No download url for this video"))
     except Exception as e:
         xbmc.log(ADDON_SHORTNAME + ": Download lookup failed for %s/%s: %s" % (username, video_id, str(e)), xbmc.LOGERROR)
-        notify(L(30714), str(e), error=True)
+        notify(L(30714, "Download failed"), str(e), error=True)
         return
 
     try:
@@ -1064,14 +1066,14 @@ def ctx_download_profile_video(model_id, username, video_id, kind="video"):
 
     # Ask before anything is transferred
     if xbmcvfs.exists(destination):
-        if not xbmcgui.Dialog().yesno(L(30710),
-                                      L(30715).format(filename),
-                                      yeslabel=L(30716), nolabel=L(30717)):
-            notify(L(30710), L(30718).format(filename))
+        if not xbmcgui.Dialog().yesno(L(30710, "Download"),
+                                      L(30715, "This file already exists:\n{0}\n\nOverwrite it?").format(filename),
+                                      yeslabel=L(30716, "Overwrite"), nolabel=L(30717, "Skip")):
+            notify(L(30710, "Download"), L(30718, "Skipped: {0}").format(filename))
             return
 
     ok, message = download_file_with_progress(url, destination, heading, filename)
     if ok:
-        notify(L(30719), filename)
+        notify(L(30719, "Download finished"), filename)
     else:
-        notify(L(30714), message, error=True)
+        notify(L(30714, "Download failed"), message, error=True)
