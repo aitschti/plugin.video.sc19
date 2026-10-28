@@ -19,6 +19,10 @@ ADDON_NAME = "plugin.video.sc19"
 ADDON_SHORTNAME = "SC19"
 ADDON = xbmcaddon.Addon(id=ADDON_NAME)
 
+def L(string_id):
+    """Localized string from strings.po"""
+    return ADDON.getLocalizedString(string_id)
+
 # Module specific constants
 SNAPSHOT_IMAGE = "https://img.doppiocdn.net/{0}/thumbs/{1}/{2}_webp"
 
@@ -64,67 +68,67 @@ USER_STATES = {
     'unknown' : '???'
 }
 USER_STATES_NICE = {
-    'public' : 'Public',
-    'private' : 'Private Session',
-    'p2p' : 'Peer2Peer Session',
-    'virtualPrivate' : 'Private Session (VR)',
-    'groupShow' : 'Group Show',
-    'p2pVoice' : 'Peer2Peer Session (VR)',
-    'idle' : 'Public Idle',
-    'off' : 'Offline',
-    'unknown' : 'Unknown'
+    'public' : L(30570),
+    'private' : L(30571),
+    'p2p' : L(30572),
+    'virtualPrivate' : L(30573),
+    'groupShow' : L(30574),
+    'p2pVoice' : L(30575),
+    'idle' : L(30576),
+    'off' : L(30577),
+    'unknown' : L(30578)
 }
 
 # Tuples for menu and categories on site
-SITE_MENU = (('Categories - Girls', "sitecat=cats-f", "Show girls cams only."), 
-             ('Categories - Couples', "sitecat=cats-c", "Show couples cams only."), 
-             ('Categories - Guys', "sitecat=cats-m", "Show guys cams only."), 
-             ('Categories - Trans', "sitecat=cats-t", "Show trans cams only."),
-             ("Favourites", "favourites", "Favourites list. Online status will be checked on opening the list."),
-             ("Search", "fuzzy/girls", "Search for cams. Girls only. Search for other genres with search in each category."),
-             ("Search Exact", "search", "Search for an exact username.\nA little more info about cam than normal search."),
-             ("Tools", "sitecat=tools", "Some tools for cleanup and favourites.")
+SITE_MENU = ((L(30520), "sitecat=cats-f", L(30527)), 
+             (L(30521), "sitecat=cats-c", L(30528)), 
+             (L(30522), "sitecat=cats-m", L(30529)), 
+             (L(30523), "sitecat=cats-t", L(30530)),
+             (L(30041), "favourites", L(30531)),
+             (L(30524), "fuzzy/girls", L(30532)),
+             (L(30525), "search", L(30533)),
+             (L(30526), "sitecat=tools", L(30534))
              )
-SITE_CATS_F     = (("Search", "fuzzy/girls", "Search for cams in girls category"),
-                   ("All", "category/girls", ""),
-                   ("Recommended", "category/girls/recommended", ""),
-                   ("VR cams", "category/girls/autoTagVr", ""),
-                   ("New cams", "category/girls/autoTagNew", ""),
-                   ("Teen 18-21", "category/girls/ageTeen", ""),
-                   ("Young 22-34", "category/girls/ageYoung", ""),
-                   ("MILF", "category/girls/ageMilf", ""),
-                   ("Mature", "category/girls/ageMature", ""),
-                   ("Granny", "category/girls/ageOld", ""),
-                   ("Arab", "category/girls/ethnicityMiddleEastern", ""),
-                   ("Asian", "category/girls/ethnicityAsian", ""),
-                   ("Ebony", "category/girls/ethnicityEbony", ""),
-                   ("Indian", "category/girls/ethnicityIndian", ""),
-                   ("Latina", "category/girls/ethnicityLatino", ""),
-                   ("White", "category/girls/ethnicityWhite", ""))
-SITE_CATS_M     = (("Search", "fuzzy/men", "Search for cams in men category"),
-                   ('All', "category/men", ""),
-                   ("New cams", "category/men/autoTagNew", ""))
-SITE_CATS_C     = (("Search", "fuzzy/couples", "Search for cams in couples category"),
-                   ('All', "category/couples", ""),
-                   ("New cams", "category/couples/autoTagNew", ""))
-SITE_CATS_T     = (("Search", "fuzzy/trans", "Search for cams in trans category"),
-                   ('All', "category/trans", ""),
-                   ("New cams", "category/trans/autoTagNew", ""))
-SITE_TOOLS = (("Backup Favourites", "tool=fav-backup", "Backup favourites (Set backup location in settings first)."),
-              ("Restore Favourites", "tool=fav-restore", "Restore your favourites from backup location."),
-              ("Delete Thumbnails", "tool=thumbnails-delete", "Delete cached stripchat related thumbnail files and database entries."),
-              ("Update Model IDs", "tool=fav-update", "Update favourites DB (model IDs)."),
-              ("Import Keys from File", "tool=import-keys", "Import pkey and pdkey from a text file (format: pkey:pdkey)."))
+SITE_CATS_F     = ((L(30524), "fuzzy/girls", L(30535)),
+                   (L(30539), "category/girls", ""),
+                   (L(30541), "category/girls/recommended", ""),
+                   (L(30542), "category/girls/autoTagVr", ""),
+                   (L(30540), "category/girls/autoTagNew", ""),
+                   (L(30543), "category/girls/ageTeen", ""),
+                   (L(30544), "category/girls/ageYoung", ""),
+                   (L(30545), "category/girls/ageMilf", ""),
+                   (L(30546), "category/girls/ageMature", ""),
+                   (L(30547), "category/girls/ageOld", ""),
+                   (L(30548), "category/girls/ethnicityMiddleEastern", ""),
+                   (L(30549), "category/girls/ethnicityAsian", ""),
+                   (L(30550), "category/girls/ethnicityEbony", ""),
+                   (L(30551), "category/girls/ethnicityIndian", ""),
+                   (L(30552), "category/girls/ethnicityLatino", ""),
+                   (L(30553), "category/girls/ethnicityWhite", ""))
+SITE_CATS_M     = ((L(30524), "fuzzy/men", L(30536)),
+                   (L(30539), "category/men", ""),
+                   (L(30540), "category/men/autoTagNew", ""))
+SITE_CATS_C     = ((L(30524), "fuzzy/couples", L(30537)),
+                   (L(30539), "category/couples", ""),
+                   (L(30540), "category/couples/autoTagNew", ""))
+SITE_CATS_T     = ((L(30524), "fuzzy/trans", L(30538)),
+                   (L(30539), "category/trans", ""),
+                   (L(30540), "category/trans/autoTagNew", ""))
+SITE_TOOLS = ((L(30554), "tool=fav-backup", L(30559)),
+              (L(30555), "tool=fav-restore", L(30560)),
+              (L(30556), "tool=thumbnails-delete", L(30561)),
+              (L(30557), "tool=fav-update", L(30562)),
+              (L(30558), "tool=import-keys", L(30563)))
 
 # Strings
 STRINGS = {
-    'na' : 'User is not available',
-    'last_status' : 'Last status: ',
-    'unknown_status' : 'Unkown status: ',
-    'not_live' : 'User is not live at the moment',
-    'not_found' : 'Account not found. It may have been deleted.',
-    'deactivated' : 'This account is deactivated',
-    'disabled' : 'This account is disabled',
+    'na' : L(30579),
+    'last_status' : L(30580),
+    'unknown_status' : L(30581),
+    'not_live' : L(30582),
+    'not_found' : L(30583),
+    'deactivated' : L(30584),
+    'disabled' : L(30585),
 }
 
 def evaluate_request():
@@ -234,7 +238,7 @@ def get_menu(param):
 def get_profile_data(item):
     model_id, model_err = sc19.get_model_id_for_user(item)
     if not model_id:
-        xbmcgui.Dialog().ok("Error", model_err or "Could not resolve user id for " + item)
+        xbmcgui.Dialog().ok(L(30500), model_err or L(30505).format(item))
         return
     data = sc19.get_data_from_page(API_ENDPOINT_MODEL_WITH_ID.format(model_id))
     data = json.loads(data)
@@ -263,7 +267,7 @@ def get_favourites():
 
     # If no favourites found, notify the user and exit
     if not res:
-        xbmcgui.Dialog().ok("Favourites", "No favourites available. Please add some first.")
+        xbmcgui.Dialog().ok(L(30041), L(30604))
         xbmcplugin.endOfDirectory(PLUGIN_ID, succeeded=False)
         xbmc.executebuiltin("Container.Update(%s)" % (sys.argv[0],))
         return
@@ -274,7 +278,7 @@ def get_favourites():
 
     # Progress bar
     prg = xbmcgui.DialogProgress()
-    prg.create("Scanning favourites", "0 from " + str(len(res)) ) 
+    prg.create(L(30605), L(30606).format(0, len(res)) ) 
     
     # Build kodi listitems for virtual directory
     items = []
@@ -285,7 +289,7 @@ def get_favourites():
     
     if fav_check_online_status:
         # Fetch all user data in parallel
-        prg.update(0, "Fetching user data...")
+        prg.update(0, L(30607))
         usernames = [username for username, user_id in res]
         user_data_dict = sc19.fetch_user_data_parallel(usernames, API_ENDPOINT_MODEL_WITH_ID, MAX_WORKERS)
     else:
@@ -299,7 +303,7 @@ def get_favourites():
                 urls_to_check.append((username, snap))
         
         if urls_to_check:
-            prg.update(0, "Checking snapshot availability...")
+            prg.update(0, L(30608))
             image_availability = sc19.check_images_parallel(urls_to_check, MAX_WORKERS)
     
     # Now build the list items with pre-fetched data
@@ -316,7 +320,7 @@ def get_favourites():
             
         n += 1
         i += chunk
-        prg.update(int(i), "Processing " + str(n) + " from " + str(len(res)) + " ( " + username + " )")
+        prg.update(int(i), L(30609).format(n, len(res), username))
         
         url = sys.argv[0] + '?playactor=' + username
         li = xbmcgui.ListItem(username)
@@ -349,7 +353,7 @@ def get_favourites():
                     # Tag info
                     plot = get_tag_string_for_plot(data["user"]["user"])
                     # Status
-                    plot += "Status: " + get_status_nice(status) + "\n"
+                    plot += L(30587).format(get_status_nice(status)) + "\n"
                     # Prices
                     plot += get_prices_string_for_plot(data["user"]["user"])
                     # Set plot
@@ -357,7 +361,7 @@ def get_favourites():
                 else:
                     # Data fetch failed
                     username_display = username + " (n/a)"
-                    vit.setPlot('Userdata cannot be retrieved at this point! This may be temporary. Check profile on website, if it still exists.')
+                    vit.setPlot(L(30513))
             else:
                 # Just list names (existing behavior)
                 username_display = username
@@ -378,7 +382,7 @@ def get_favourites():
         except Exception as e:
             # User data cannot be retrieved
             username_display = username + " (n/a)"
-            vit.setPlot('Userdata cannot be retrieved at this point! This may be temporary. Check profile on website, if it still exists.')
+            vit.setPlot(L(30513))
             
         li.setLabel(username_display)
         # Set title
@@ -452,22 +456,22 @@ def get_cams_by_category():
         if newOffset < filteredCount:
             nextpageurl = "category/" + primaryTag + "/" + filterGroupTags + "/" + str(newOffset)
             if newOffset+LIST_LIMIT > totalCount:
-                li = xbmcgui.ListItem("Next (%s to %s)" % (str(newOffset+1),str(totalCount)))
+                li = xbmcgui.ListItem(L(30600).format(newOffset+1, totalCount))
             else:
-                li = xbmcgui.ListItem("Next (%s to %s)" % (str(newOffset+1),str(newOffset+LIST_LIMIT)))
+                li = xbmcgui.ListItem(L(30600).format(newOffset+1, newOffset+LIST_LIMIT))
                 
             vit = li.getVideoInfoTag()
             
             # Context menu
             commands = []
-            commands.append(('Back first page',"Container.Update(%s?%s, replace)" % ( sys.argv[0],  "category/" + primaryTag + "/" + filterGroupTags)))
-            commands.append(('Back main menu',"Container.Update(%s, replace)" % ( sys.argv[0])))
+            commands.append((L(30602),"Container.Update(%s?%s, replace)" % ( sys.argv[0],  "category/" + primaryTag + "/" + filterGroupTags)))
+            commands.append((L(30603),"Container.Update(%s, replace)" % ( sys.argv[0])))
             li.addContextMenuItems(commands, False)
             
             li.setArt({'icon': 'DefaultFolder.png', 'thumb': 'DefaultFolder.png'})
             vit.setSortTitle(str(999).zfill(2) + " - " + "Next Page")
             vit.setPlaycount(-1)
-            vit.setPlot("Total cams: " + str(filteredCount))
+            vit.setPlot(L(30601).format(filteredCount))
             xbmc.log("NEXT PAGE URL: " + sys.argv[0] + '?'+nextpageurl, 1)
             items.append((sys.argv[0] + '?'+nextpageurl, li, True))
             
@@ -475,7 +479,7 @@ def get_cams_by_category():
         put_virtual_directoy_listing(items)
         return
     except:
-        xbmcgui.Dialog().ok("Error", "Error filtering cams.")
+        xbmcgui.Dialog().ok(L(30500), L(30511))
         return
 
 def put_virtual_directoy_listing(items):
@@ -511,7 +515,7 @@ def get_albums(actor):
     try:
         model_id, model_err = sc19.get_model_id_for_user(actor)
         if not model_id:
-            xbmcgui.Dialog().ok("Profile albums", model_err or "Could not resolve user id for " + actor)
+            xbmcgui.Dialog().ok(L(30610), model_err or L(30505).format(actor))
             return
         data = sc19.get_data_from_page(API_ENDPOINT_ALBUMS_WITH_ID.format(model_id))
         data = json.loads(data)
@@ -520,7 +524,7 @@ def get_albums(actor):
         
         # Just show directory if there is something to show
         if len(data) == 0:
-            xbmcgui.Dialog().ok("Profile albums", "There are no albums available for this profile")
+            xbmcgui.Dialog().ok(L(30610), L(30612))
             return
         if not show_all:
             no_freeitems = True
@@ -528,7 +532,7 @@ def get_albums(actor):
                 if item['accessMode'] == 'free':
                     no_freeitems = False
             if no_freeitems:
-                xbmcgui.Dialog().ok("Profile albums", "There are no free albums available for this profile")
+                xbmcgui.Dialog().ok(L(30610), L(30613))
                 return
         
         # Parse items and build kodi listitems for virtual directory
@@ -537,19 +541,19 @@ def get_albums(actor):
             url = sys.argv[0] + '?getalbum=' + actor + "&id=" + str(item['id'])
             li = xbmcgui.ListItem(str(item['id']))
             vit = li.getVideoInfoTag()
-            vit.setPlot("Photos: " + str(item['photosCount']))
+            vit.setPlot(L(30620).format(item['photosCount']))
 
             if show_all:
                 if not item['accessMode'] == 'free':
                     li.setArt({'icon': item['previewMicro'], 'thumb' : item['previewMicro']})
                     if item['accessMode'] == 'paid':
-                        li.setLabel(item['name'] + " (" + str(item['cost']) + " tks)")
+                        li.setLabel(L(30622).format(item['name'], item['cost']))
                     if item['accessMode'] == 'friends':
-                        li.setLabel(item['name'] + " (friends)")
+                        li.setLabel(L(30623).format(item['name']))
                     if item['accessMode'] == 'fanClub':
-                        li.setLabel(item['name'] + " (fan club)")
+                        li.setLabel(L(30624).format(item['name']))
                     if item['accessMode'] == 'verified':
-                        li.setLabel(item['name'] + " (verified)")
+                        li.setLabel(L(30625).format(item['name']))
                     items.append((url, li, True))
                     
                 else:        
@@ -574,7 +578,7 @@ def get_albums(actor):
         #xbmcgui.Dialog().ok("Info", "Number of items: " + str(albums))
         
     except:
-        xbmcgui.Dialog().ok("Error", "Error filtering albums.")
+        xbmcgui.Dialog().ok(L(30500), L(30616))
         
         return
             
@@ -582,7 +586,7 @@ def get_album(actor, id):
     try:
         model_id, model_err = sc19.get_model_id_for_user(actor)
         if not model_id:
-            xbmcgui.Dialog().ok("Error", model_err or "Could not resolve user id for " + actor)
+            xbmcgui.Dialog().ok(L(30500), model_err or L(30505).format(actor))
             return
         data = sc19.get_data_from_page(API_ENDPOINT_ALBUM_WITH_ID.format(model_id,id))
         data = json.loads(data)
@@ -590,13 +594,13 @@ def get_album(actor, id):
         data = data['photos']
         
         if len(data) == 0:
-            xbmcgui.Dialog().ok("No photos", "Album contains no photos to display.")
+            xbmcgui.Dialog().ok(L(30508), L(30509))
         else:
             items = []
             i = 1
             for item in data:
                 li = xbmcgui.ListItem(str(item['id']))
-                li.setLabel("Photo " +  str(i).zfill(2))
+                li.setLabel(L(30621).format(str(i).zfill(2)))
                 i += 1
                 if not "url" in item:
                     li.setArt({'icon': item['urlThumbMicro'], 'thumb': item['urlThumbMicro']})
@@ -604,7 +608,7 @@ def get_album(actor, id):
                 else:
                     li.setArt({'icon': item['urlThumb'], 'thumb': item['urlThumb']})
                     url = sys.argv[0] + '?showpicture=' + item['url']
-                li.setInfo(type='pictures', infoLabels={"title": "Photo " +  str(i).zfill(2), "picturepath": item['url']})
+                li.setInfo(type='pictures', infoLabels={"title": L(30621).format(str(i).zfill(2)), "picturepath": item['url']})
                 #li.setProperty("IsPlayable", "true")
                 #items.append((url, li, True))
                 #items.append((url, li, False))
@@ -613,7 +617,7 @@ def get_album(actor, id):
             #xbmcplugin.addDirectoryItems(PLUGIN_ID, items)
             xbmcplugin.endOfDirectory(PLUGIN_ID)
     except:
-        xbmcgui.Dialog().ok("Error", "Error getting album.")
+        xbmcgui.Dialog().ok(L(30500), L(30510))
 
 def get_videos(actor):
     # accessMode: friends|free|fanClub|paid|verified
@@ -623,7 +627,7 @@ def get_videos(actor):
     try:
         model_id, model_err = sc19.get_model_id_for_user(actor)
         if not model_id:
-            xbmcgui.Dialog().ok("Profile videos", model_err or "Could not resolve user id for " + actor)
+            xbmcgui.Dialog().ok(L(30611), model_err or L(30505).format(actor))
             return
         data = sc19.get_data_from_page(API_ENDPOINT_VIDEOS_WITH_ID.format(model_id))
         data = json.loads(data)
@@ -631,7 +635,7 @@ def get_videos(actor):
         
         # Just show directory if there is something to show
         if len(data) == 0:
-            xbmcgui.Dialog().ok("Profile videos", "There are no videos available for this profile")
+            xbmcgui.Dialog().ok(L(30611), L(30614))
             return
         if not show_all:
             no_freeitems = True
@@ -639,7 +643,7 @@ def get_videos(actor):
                 if item['accessMode'] == 'free':
                     no_freeitems = False
             if no_freeitems:
-                xbmcgui.Dialog().ok("Profile videos", "There are no free videos available for this profile")
+                xbmcgui.Dialog().ok(L(30611), L(30615))
                 return
                     
         # Parse items and build kodi listitems for virtual directory
@@ -655,16 +659,16 @@ def get_videos(actor):
                 if not item['accessMode'] == 'free':
                     
                     if item['accessMode'] == 'paid':
-                        li.setLabel(item['title'] + " (" + str(item['cost']) + " tks)")
+                        li.setLabel(L(30622).format(item['title'], item['cost']))
                     if item['accessMode'] == 'friends':
-                        li.setLabel(item['title'] + " (friends)")
+                        li.setLabel(L(30623).format(item['title']))
                     if item['accessMode'] == 'fanClub':
-                        li.setLabel(item['title'] + " (fan club)")
+                        li.setLabel(L(30624).format(item['title']))
                     if item['accessMode'] == 'verified':
-                        li.setLabel(item['title'] + " (verified)")
+                        li.setLabel(L(30625).format(item['title']))
                         
                     vit.setDuration(item['duration'])
-                    vit.setPlot("Restricted video: This is just a (shorter) trailer in lower quality.")
+                    vit.setPlot(L(30618))
                     li.addContextMenuItems(get_ctx_for_video_item(model_id, actor, item['id'], True))
                     url = sys.argv[0] + '?playurl=' + item['trailerUrl']  + "&title=" + actor + " - " + item['title']
                     items.append((url, li, False))
@@ -679,7 +683,7 @@ def get_videos(actor):
             else:
                 if item['accessMode'] == 'free':
                     li.setLabel(item['title'])
-                    vit.setPlot("Duration in seconds: " + str(item['duration']))
+                    vit.setPlot(L(30626).format(item['duration']))
                     li.addContextMenuItems(get_ctx_for_video_item(model_id, actor, item['id'], False))
                     # The title part is mandatory, evaluate_request() always expects it
                     url = sys.argv[0] + '?playurl=' + item['videoUrl']  + "&title=" + actor + " - " + item['title']
@@ -689,17 +693,17 @@ def get_videos(actor):
         xbmcplugin.addDirectoryItems(PLUGIN_ID, items)
         xbmcplugin.endOfDirectory(PLUGIN_ID) 
     except:
-        xbmcgui.Dialog().ok("Error", "Error filtering videos.")
+        xbmcgui.Dialog().ok(L(30500), L(30617))
         return
     
 def play_url(url, title):
     xbmc.log("PLAY URL: " + url, 1)
-    li = xbmcgui.ListItem(str("Profile Video"))
+    li = xbmcgui.ListItem(L(30627))
     vit = li.getVideoInfoTag()
     
     vit.setTitle(title)
     vit.setPlot(title)
-    vit.setGenres(["Profile Video"])
+    vit.setGenres([L(30627)])
     li.setLabel(title)
     
     # Get stream player setting
@@ -725,7 +729,7 @@ def slideshow2(actor, id):
     try:
         model_id, model_err = sc19.get_model_id_for_user(actor)
         if not model_id:
-            xbmcgui.Dialog().ok("Error", model_err or "Could not resolve user id for " + actor)
+            xbmcgui.Dialog().ok(L(30500), model_err or L(30505).format(actor))
             return
         data = sc19.get_data_from_page(API_ENDPOINT_ALBUM_WITH_ID.format(model_id,id))
         data = json.loads(data)
@@ -733,7 +737,7 @@ def slideshow2(actor, id):
         data = data['photos']
 
         if len(data) == 0:
-            xbmcgui.Dialog().ok("No photos", "Album contains no photos to display.")
+            xbmcgui.Dialog().ok(L(30508), L(30509))
         else:
             items = []
             urls = []
@@ -741,7 +745,7 @@ def slideshow2(actor, id):
             for item in data:
                 li = xbmcgui.ListItem(str(item['id']))
                 #li.setLabel(str(item['id']))
-                li.setLabel("Photo " +  str(i).zfill(2))
+                li.setLabel(L(30621).format(str(i).zfill(2)))
                 i += 1
                 if not "url" in item:
                     li.setArt({'icon': item['urlThumbMicro']})
@@ -756,7 +760,7 @@ def slideshow2(actor, id):
             xbmcplugin.addDirectoryItems(PLUGIN_ID, items, i)
             xbmc.executebuiltin('SlideShow('+ "" + ', pause)')
     except:
-        xbmcgui.Dialog().ok("Error", "Error getting album.")    
+        xbmcgui.Dialog().ok(L(30500), L(30510))    
 
 def slideshow(actor, id):
     xbmc.executebuiltin('Dialog.Close(busydialog)')
@@ -776,7 +780,7 @@ def play_actor(actor, genre="Stripchat"):
         # Resolve model id first, the username endpoint is no longer served
         model_id, model_err = sc19.get_model_id_for_user(actor)
         if not model_id:
-            xbmcgui.Dialog().ok("Error", model_err or "Could not retrieve data for this user. Temporarily not available or may not exist anymore.")
+            xbmcgui.Dialog().ok(L(30500), model_err or L(30512))
             xbmc.executebuiltin('Dialog.Close(busydialog)')
             return
 
@@ -786,19 +790,19 @@ def play_actor(actor, genre="Stripchat"):
         data = json.loads(data)
 
         if not data or "user" not in data:
-            xbmcgui.Dialog().ok("Error", "Could not retrieve data for this user. Temporarily not available or may not exist anymore.")
+            xbmcgui.Dialog().ok(L(30500), L(30512))
             return
         
         # Check for deactivated account
         if not data["cam"]:
-            xbmcgui.Dialog().ok("Info", STRINGS['disabled'])
+            xbmcgui.Dialog().ok(L(30502), STRINGS['disabled'])
             return
         
         bio = ""
         
         img = data["user"]["user"]["avatarUrl"]
         if not data["cam"]["topic"] == "":
-            bio = "Topic: " + data["cam"]["topic"] + "\n"
+            bio = L(30630).format(data["cam"]["topic"]) + "\n"
 
         status = data["user"]["user"].get("status", "unknown")
         isLive = data["user"]["user"]["isLive"]
@@ -806,15 +810,15 @@ def play_actor(actor, genre="Stripchat"):
         # Not live (public)
         if isLive == False:
             statusts = data["user"]["user"]["statusChangedAt"]
-            xbmcgui.Dialog().ok(STRINGS['not_live'], "Status: " + USER_STATES_NICE["off"] + "\nLast broadcast: " + sc19.format_timestamp_relative(statusts))
+            xbmcgui.Dialog().ok(STRINGS['not_live'], L(30586).format(USER_STATES_NICE["off"], sc19.format_timestamp_relative(statusts)))
             xbmc.executebuiltin('Dialog.Close(busydialog)')
             return
         # All other states
         if not status == "public":
             if status in USER_STATES_NICE:
-                xbmcgui.Dialog().ok(STRINGS['na'], STRINGS['last_status'] + get_status_nice(status))
+                xbmcgui.Dialog().ok(STRINGS['na'], STRINGS['last_status'].format(get_status_nice(status)))
             else:
-                xbmcgui.Dialog().ok(STRINGS['na'], STRINGS['unknown_status'] + status)
+                xbmcgui.Dialog().ok(STRINGS['na'], STRINGS['unknown_status'].format(status))
             xbmc.executebuiltin('Dialog.Close(busydialog)')
             return
         
@@ -824,7 +828,7 @@ def play_actor(actor, genre="Stripchat"):
             external_ip = ADDON.getSetting('external_proxy_ip')
             external_port = ADDON.getSettingInt('external_proxy_port')
             if not external_ip:
-                xbmcgui.Dialog().ok("Proxy Error", "External proxy IP is not set.")
+                xbmcgui.Dialog().ok(L(30750), L(30751))
                 xbmc.executebuiltin('Dialog.Close(busydialog)')
                 return
             pl = f"http://{external_ip}:{external_port}/{actor}"
@@ -842,7 +846,7 @@ def play_actor(actor, genre="Stripchat"):
                     xbmc.log(ADDON_SHORTNAME + ": Proxy started successfully", 1)
                 except Exception as e:
                     xbmc.log(ADDON_SHORTNAME + ": Failed to start proxy: " + str(e), xbmc.LOGERROR)
-                    xbmcgui.Dialog().ok("Proxy Error", f"Failed to start proxy. Cannot play stream.\nError: {str(e)}")
+                    xbmcgui.Dialog().ok(L(30750), L(30752).format(str(e)))
                     xbmc.executebuiltin('Dialog.Close(busydialog)')
                     return
             else:
@@ -854,15 +858,15 @@ def play_actor(actor, genre="Stripchat"):
 
         # Bio stats
         if not data["cam"]["goal"] == None:
-            bio += "Goal: " + data["cam"]["goal"]["description"] + " [" + str(data["cam"]["goal"]["spent"]) + "/" + str(data["cam"]["goal"]["goal"]) + "]\n"
+            bio += L(30631).format(data["cam"]["goal"]["description"]) + " [" + str(data["cam"]["goal"]["spent"]) + "/" + str(data["cam"]["goal"]["goal"]) + "]\n"
 
         name_to_use = data["user"]["user"]["name"] if data["user"]["user"]["name"] else data["user"]["user"]["username"]
-        bio += "Name: " + name_to_use + "\n"
+        bio += L(30632).format(name_to_use) + "\n"
         viewers = get_viewers_count(actor, model_id)
-        bio += "Viewers: " + str(viewers) + "\n"
+        bio += L(30633).format(viewers) + "\n"
         bio += get_prices_string_for_plot(data["user"]["user"]) + "\n"
         if not data["user"]["user"]["description"] == "":
-            bio += "Description: " + data["user"]["user"]["description"] + "\n"
+            bio += L(30634).format(data["user"]["user"]["description"]) + "\n"
 
         # Build kodi listitem for playlist
         li = xbmcgui.ListItem(actor)
@@ -898,14 +902,14 @@ def play_actor(actor, genre="Stripchat"):
     
     except Exception as e:
         xbmc.log(ADDON_SHORTNAME + ": Exception in play_actor: " + str(e), xbmc.LOGERROR)
-        xbmcgui.Dialog().notification("Error", "Something went wrong: " + str(e), "", 3000, False)
+        xbmcgui.Dialog().notification(L(30500), L(30501).format(str(e)), "", 3000, False)
         xbmc.executebuiltin('Dialog.Close(busydialog)')
         return 
 
 def search_actor():
     """Search for actor/username and list item if username exists"""
 
-    s = xbmcgui.Dialog().input("Search for exact username")
+    s = xbmcgui.Dialog().input(L(30628))
     if s == '':
         xbmcplugin.endOfDirectory(int(sys.argv[1]), succeeded=False)
     else:
@@ -913,7 +917,7 @@ def search_actor():
         # Resolve model id first, a failed lookup means the username does not exist
         model_id, model_err = sc19.get_model_id_for_user(s)
         if not model_id:
-            xbmcgui.Dialog().ok("Nothing found", model_err or "Username does not exist. Please try again.")
+            xbmcgui.Dialog().ok(L(30506), model_err or L(30507))
             return
 
         # Prepare request
@@ -923,7 +927,7 @@ def search_actor():
             data = json.loads(data)
 
         except urllib.error.HTTPError as e:
-            xbmcgui.Dialog().ok("Nothing found", "Username does not exist. Please try again.")
+            xbmcgui.Dialog().ok(L(30506), L(30507))
             return
 
         status = "off"
@@ -944,23 +948,23 @@ def search_actor():
 
             # Context menu
             commands = []
-            commands.append(('[COLOR orange]' + ADDON_SHORTNAME + ' - Add as favourite [/COLOR]','RunScript(' + ADDON_NAME + ', ' + str(sys.argv[1]) + ', add_favourite, ' + s + ')'))
-            commands.append(('Show profile albums',"Container.Update(%s?%s)" % ( sys.argv[0],  "getalbums=" + s)))
-            commands.append(('Show profile videos',"Container.Update(%s?%s)" % ( sys.argv[0],  "getvideos=" + s)))
+            commands.append(('[COLOR orange]' + ADDON_SHORTNAME + ' - ' + L(30640) + ' [/COLOR]','RunScript(' + ADDON_NAME + ', ' + str(sys.argv[1]) + ', add_favourite, ' + s + ')'))
+            commands.append((L(30643),"Container.Update(%s?%s)" % ( sys.argv[0],  "getalbums=" + s)))
+            commands.append((L(30644),"Container.Update(%s?%s)" % ( sys.argv[0],  "getvideos=" + s)))
             li.addContextMenuItems(commands, True)
 
             # Regex bio stats
             # Bio stats
             bio = ""
             if "goal" in data["cam"] and not data["cam"]["goal"] == None:
-                bio += "Goal: " + data["cam"]["goal"]["description"] + " [" + str(data["cam"]["goal"]["spent"]) + "/" + str(data["cam"]["goal"]["goal"]) + "]\n"
+                bio += L(30631).format(data["cam"]["goal"]["description"]) + " [" + str(data["cam"]["goal"]["spent"]) + "/" + str(data["cam"]["goal"]["goal"]) + "]\n"
             
             if not data["user"]["user"]["name"] == "":
-                bio += "Name: " + data["user"]["user"]["name"] + "\n"
+                bio += L(30632).format(data["user"]["user"]["name"]) + "\n"
             viewers = get_viewers_count(s, model_id)
-            bio += "Viewers: " + str(viewers) + "\n"
+            bio += L(30633).format(viewers) + "\n"
             if not data["user"]["user"]["description"] == "":
-                bio += "Description: " + data["user"]["user"]["description"] + "\n"
+                bio += L(30634).format(data["user"]["user"]["description"]) + "\n"
 
             if status=="public":
                 # Regex thumbnail
@@ -979,19 +983,19 @@ def search_actor():
                 
                 vit.setPlot(bio)
                 if status=="private":    
-                    li.setLabel(s + " (pvt)")
+                    li.setLabel(s + " (pvt)")  # check-strings: ignore (status code)
                 if status=="p2p":    
-                    li.setLabel(s + " (p2p)")
+                    li.setLabel(s + " (p2p)")  # check-strings: ignore (status code)
                 if status=="virtualPrivate":    
-                    li.setLabel(s + " (vPvt)")
+                    li.setLabel(s + " (vPvt)")  # check-strings: ignore (status code)
                 if status=="groupShow":
-                    li.setLabel(s + " (group)")
+                    li.setLabel(s + " (group)")  # check-strings: ignore (status code)
                 if status=="p2pVoice":    
-                    li.setLabel(s + " (p2pV)")
+                    li.setLabel(s + " (p2pV)")  # check-strings: ignore (status code)
                 if status=="off":
-                    li.setLabel(s + " (off)")
+                    li.setLabel(s + " (off)")  # check-strings: ignore (status code)
                 if status=="idle":
-                    li.setLabel(s + " (idle)")
+                    li.setLabel(s + " (idle)")  # check-strings: ignore (status code)
 
             # Set thumbnail and fanart
             li.setArt({'icon': img, 'thumb': img, 'fanart' : data["user"]["user"]["previewUrl"]})
@@ -1006,14 +1010,14 @@ def search_actor():
 
         # Actor does not exist, we got an HTTP 404 error
         except urllib.error.HTTPError as e:
-            xbmcgui.Dialog().ok(str(e), "Username does not exist. Please try again.")
+            xbmcgui.Dialog().ok(str(e), L(30507))
 
 
 
 def search_actor2(primaryTag=None):
     """Fuzzy search for cams and list items if username exists"""
     
-    s = xbmcgui.Dialog().input("Search for username")
+    s = xbmcgui.Dialog().input(L(30629))
     if s == '':
         xbmcplugin.endOfDirectory(int(sys.argv[1]), succeeded=False)
         return
@@ -1027,7 +1031,7 @@ def search_actor2(primaryTag=None):
         xbmc.log("CAMS: " + str(len(cams['models'])),1)
         
         if len(cams['models']) == 0:
-            xbmcgui.Dialog().ok("Nothing found", "No cams for this search term.")
+            xbmcgui.Dialog().ok(L(30506), L(30619))
             return
         
         # Build kodi list items for virtual directory
@@ -1036,7 +1040,7 @@ def search_actor2(primaryTag=None):
         put_virtual_directoy_listing(items)
         return
     except:
-        xbmcgui.Dialog().ok("Error", "Error filtering cams.")
+        xbmcgui.Dialog().ok(L(30500), L(30511))
         return
     
 def get_cam_infos_from_favourites(usernames):
@@ -1064,7 +1068,7 @@ def get_username_string_from_status(username, status):
 
 def get_tag_string_for_plot(item):
     tags = []
-    s = "Tags: "
+    s = L(30635) + " "
     if item.get('isNew', False):
         tags.append("NEW")
     if item.get('isHd', False) == True:
@@ -1079,8 +1083,8 @@ def get_tag_string_for_plot(item):
         return s
 
 def get_prices_string_for_plot(item):
-    s = "Token price: "
-    s2 = "not set"
+    s = L(30636) + " "
+    s2 = L(30637)
     if item.get('doPrivate', False) and item.get('privateRate') is not None:
         s += str(item['privateRate']) + " (Pvt) "
         s2 = ""
@@ -1121,7 +1125,7 @@ def get_cam_infos_as_items(cams):
             # Tag info
             plot = get_tag_string_for_plot(item)
             # Status
-            plot += "Status: " + get_status_nice(status) + "\n"
+            plot += L(30587).format(get_status_nice(status)) + "\n"
             # Prices
             plot += get_prices_string_for_plot(item)
             # Set plot
@@ -1140,20 +1144,20 @@ def get_ctx_for_cam_item(username, remove=False):
     commands = []
     # Favourites
     if remove:
-        commands.append(('[COLOR orange]' + ADDON_SHORTNAME + ' - Remove favourite [/COLOR]','RunScript(' + ADDON_NAME + ', ' + str(sys.argv[1]) + ', ctx_remove_favourite, ' + username + ')'))
+        commands.append(('[COLOR orange]' + ADDON_SHORTNAME + ' - ' + L(30641) + ' [/COLOR]','RunScript(' + ADDON_NAME + ', ' + str(sys.argv[1]) + ', ctx_remove_favourite, ' + username + ')'))
     else:
-        commands.append(('[COLOR orange]' + ADDON_SHORTNAME + ' - Add as favourite [/COLOR]','RunScript(' + ADDON_NAME + ', ' + str(sys.argv[1]) + ', ctx_add_favourite, ' + username + ')'))
-    commands.append(('[COLOR orange]' + ADDON_SHORTNAME + ' - Refresh thumbnails [/COLOR]','RunScript(' + ADDON_NAME + ', ' + str(sys.argv[1]) + ', ctx_thumbnails_delete)'))
+        commands.append(('[COLOR orange]' + ADDON_SHORTNAME + ' - ' + L(30640) + ' [/COLOR]','RunScript(' + ADDON_NAME + ', ' + str(sys.argv[1]) + ', ctx_add_favourite, ' + username + ')'))
+    commands.append(('[COLOR orange]' + ADDON_SHORTNAME + ' - ' + L(30642) + ' [/COLOR]','RunScript(' + ADDON_NAME + ', ' + str(sys.argv[1]) + ', ctx_thumbnails_delete)'))
     # Profile info
-    commands.append(('Show profile albums',"Container.Update(%s?%s)" % ( sys.argv[0],  "getalbums=" + username)))
-    commands.append(('Show profile videos',"Container.Update(%s?%s)" % ( sys.argv[0],  "getvideos=" + username)))
+    commands.append((L(30643),"Container.Update(%s?%s)" % ( sys.argv[0],  "getalbums=" + username)))
+    commands.append((L(30644),"Container.Update(%s?%s)" % ( sys.argv[0],  "getvideos=" + username)))
     return commands
 
 def get_ctx_for_video_item(model_id, username, video_id, is_trailer=False):
     """Context menu for a profile video item."""
     quote = lambda value: urllib.parse.quote(str(value), safe='')
     label = ('[COLOR orange]' + ADDON_SHORTNAME +
-             (' - Download trailer [/COLOR]' if is_trailer else ' - Download video [/COLOR]'))
+             (' - ' + (L(30645) if is_trailer else L(30646)) + ' [/COLOR]'))
     action = ('RunScript(' + ADDON_NAME + ', ' + str(sys.argv[1]) + ', ctx_download_video, '
               + quote(model_id) + ', ' + quote(username) + ', ' + quote(video_id) + ', '
               + ('trailer' if is_trailer else 'video') + ')')

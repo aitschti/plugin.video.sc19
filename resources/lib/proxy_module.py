@@ -18,6 +18,10 @@ import xbmcgui
 
 socket.setdefaulttimeout(5)  # Set default socket timeout
 
+def L(string_id):
+    """Localized string from strings.po (the proxy runs without addon.py)"""
+    return xbmcaddon.Addon('plugin.video.sc19').getLocalizedString(string_id)
+
 # --- safe xbmc logging wrapper ---
 try:
     LOG_INFO = xbmc.LOGINFO
@@ -123,8 +127,8 @@ def _get_decode_key():
                 _error("Decode key is empty in addon settings. Playback will fail for encrypted streams.")
                 try:
                     xbmcgui.Dialog().notification(
-                        'SC19 Proxy Error',
-                        'Decode key (pdkey) is not set in addon settings',
+                        'SC19 ' + L(30750),
+                        L(30754),
                         xbmcgui.NOTIFICATION_ERROR,
                         5000
                     )
@@ -148,8 +152,8 @@ def _get_pkey():
                 _error("pkey is empty in addon settings. Playback will fail for encrypted streams.")
                 try:
                     xbmcgui.Dialog().notification(
-                        'SC19 Proxy Error',
-                        'pkey is not set in addon settings',
+                        'SC19 ' + L(30750),
+                        L(30755),
                         xbmcgui.NOTIFICATION_ERROR,
                         5000
                     )
@@ -292,8 +296,8 @@ def _extract_psch_and_pkey(m3u8_text):
             _error(f"Loaded pkey '{loaded_pkey}' not found in playlist. Using last v2 line.")
             try:
                 xbmcgui.Dialog().notification(
-                    'SC19 Proxy Warning',
-                    'Configured pkey not found in playlist',
+                    'SC19 ' + L(30753),
+                    L(30756),
                     xbmcgui.NOTIFICATION_WARNING,
                     4000
                 )

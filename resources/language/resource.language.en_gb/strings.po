@@ -15,9 +15,6 @@ msgstr ""
 "Language: en_GB\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-msgctxt "#30000"
-msgid "Enable Debugging [Log errors]"
-msgstr ""
 msgctxt "#30001"
 msgid "10"
 msgstr ""
@@ -200,4 +197,788 @@ msgstr ""
 
 msgctxt "#30046"
 msgid "Other"
+msgstr ""
+
+msgctxt "#30500"
+msgid "Error"
+msgstr ""
+
+msgctxt "#30501"
+msgid "Something went wrong: {0}"
+msgstr ""
+
+msgctxt "#30502"
+msgid "Info"
+msgstr ""
+
+msgctxt "#30503"
+msgid "Cancel"
+msgstr ""
+
+msgctxt "#30504"
+msgid "Something went wrong."
+msgstr ""
+
+msgctxt "#30505"
+msgid "Could not resolve user id for {0}"
+msgstr ""
+
+msgctxt "#30506"
+msgid "Nothing found"
+msgstr ""
+
+msgctxt "#30507"
+msgid "Username does not exist. Please try again."
+msgstr ""
+
+msgctxt "#30508"
+msgid "No photos"
+msgstr ""
+
+msgctxt "#30509"
+msgid "Album contains no photos to display."
+msgstr ""
+
+msgctxt "#30510"
+msgid "Error getting album."
+msgstr ""
+
+msgctxt "#30511"
+msgid "Error filtering cams."
+msgstr ""
+
+msgctxt "#30512"
+msgid "Could not retrieve data for this user. Temporarily not available or may not exist anymore."
+msgstr ""
+
+msgctxt "#30513"
+msgid "Userdata cannot be retrieved at this point! This may be temporary. Check profile on website, if it still exists."
+msgstr ""
+
+msgctxt "#30520"
+msgid "Categories - Girls"
+msgstr ""
+
+msgctxt "#30521"
+msgid "Categories - Couples"
+msgstr ""
+
+msgctxt "#30522"
+msgid "Categories - Guys"
+msgstr ""
+
+msgctxt "#30523"
+msgid "Categories - Trans"
+msgstr ""
+
+msgctxt "#30524"
+msgid "Search"
+msgstr ""
+
+msgctxt "#30525"
+msgid "Search Exact"
+msgstr ""
+
+msgctxt "#30526"
+msgid "Tools"
+msgstr ""
+
+msgctxt "#30527"
+msgid "Show girls cams only."
+msgstr ""
+
+msgctxt "#30528"
+msgid "Show couples cams only."
+msgstr ""
+
+msgctxt "#30529"
+msgid "Show guys cams only."
+msgstr ""
+
+msgctxt "#30530"
+msgid "Show trans cams only."
+msgstr ""
+
+msgctxt "#30531"
+msgid "Favourites list. Online status will be checked on opening the list."
+msgstr ""
+
+msgctxt "#30532"
+msgid "Search for cams. Girls only. Search for other genres with search in each category."
+msgstr ""
+
+msgctxt "#30533"
+msgid "Search for an exact username.\nA little more info about cam than normal search."
+msgstr ""
+
+msgctxt "#30534"
+msgid "Some tools for cleanup and favourites."
+msgstr ""
+
+msgctxt "#30535"
+msgid "Search for cams in girls category"
+msgstr ""
+
+msgctxt "#30536"
+msgid "Search for cams in men category"
+msgstr ""
+
+msgctxt "#30537"
+msgid "Search for cams in couples category"
+msgstr ""
+
+msgctxt "#30538"
+msgid "Search for cams in trans category"
+msgstr ""
+
+msgctxt "#30539"
+msgid "All"
+msgstr ""
+
+msgctxt "#30540"
+msgid "New cams"
+msgstr ""
+
+msgctxt "#30541"
+msgid "Recommended"
+msgstr ""
+
+msgctxt "#30542"
+msgid "VR cams"
+msgstr ""
+
+msgctxt "#30543"
+msgid "Teen 18-21"
+msgstr ""
+
+msgctxt "#30544"
+msgid "Young 22-34"
+msgstr ""
+
+msgctxt "#30545"
+msgid "MILF"
+msgstr ""
+
+msgctxt "#30546"
+msgid "Mature"
+msgstr ""
+
+msgctxt "#30547"
+msgid "Granny"
+msgstr ""
+
+msgctxt "#30548"
+msgid "Arab"
+msgstr ""
+
+msgctxt "#30549"
+msgid "Asian"
+msgstr ""
+
+msgctxt "#30550"
+msgid "Ebony"
+msgstr ""
+
+msgctxt "#30551"
+msgid "Indian"
+msgstr ""
+
+msgctxt "#30552"
+msgid "Latina"
+msgstr ""
+
+msgctxt "#30553"
+msgid "White"
+msgstr ""
+
+msgctxt "#30554"
+msgid "Backup Favourites"
+msgstr ""
+
+msgctxt "#30555"
+msgid "Restore Favourites"
+msgstr ""
+
+msgctxt "#30556"
+msgid "Delete Thumbnails"
+msgstr ""
+
+msgctxt "#30557"
+msgid "Update Model IDs"
+msgstr ""
+
+msgctxt "#30558"
+msgid "Import Keys from File"
+msgstr ""
+
+msgctxt "#30559"
+msgid "Backup favourites (Set backup location in settings first)."
+msgstr ""
+
+msgctxt "#30560"
+msgid "Restore your favourites from backup location."
+msgstr ""
+
+msgctxt "#30561"
+msgid "Delete cached stripchat related thumbnail files and database entries."
+msgstr ""
+
+msgctxt "#30562"
+msgid "Update favourites DB (model IDs)."
+msgstr ""
+
+msgctxt "#30563"
+msgid "Import pkey and pdkey from a text file (format: pkey:pdkey)."
+msgstr ""
+
+msgctxt "#30570"
+msgid "Public"
+msgstr ""
+
+msgctxt "#30571"
+msgid "Private Session"
+msgstr ""
+
+msgctxt "#30572"
+msgid "Peer2Peer Session"
+msgstr ""
+
+msgctxt "#30573"
+msgid "Private Session (VR)"
+msgstr ""
+
+msgctxt "#30574"
+msgid "Group Show"
+msgstr ""
+
+msgctxt "#30575"
+msgid "Peer2Peer Session (VR)"
+msgstr ""
+
+msgctxt "#30576"
+msgid "Public Idle"
+msgstr ""
+
+msgctxt "#30577"
+msgid "Offline"
+msgstr ""
+
+msgctxt "#30578"
+msgid "Unknown"
+msgstr ""
+
+msgctxt "#30579"
+msgid "User is not available"
+msgstr ""
+
+msgctxt "#30580"
+msgid "Last status: {0}"
+msgstr ""
+
+msgctxt "#30581"
+msgid "Unknown status: {0}"
+msgstr ""
+
+msgctxt "#30582"
+msgid "User is not live at the moment"
+msgstr ""
+
+msgctxt "#30583"
+msgid "Account not found. It may have been deleted."
+msgstr ""
+
+msgctxt "#30584"
+msgid "This account is deactivated"
+msgstr ""
+
+msgctxt "#30585"
+msgid "This account is disabled"
+msgstr ""
+
+msgctxt "#30586"
+msgid "Status: {0}\nLast broadcast: {1}"
+msgstr ""
+
+msgctxt "#30587"
+msgid "Status: {0}"
+msgstr ""
+
+msgctxt "#30600"
+msgid "Next ({0} to {1})"
+msgstr ""
+
+msgctxt "#30601"
+msgid "Total cams: {0}"
+msgstr ""
+
+msgctxt "#30602"
+msgid "Back first page"
+msgstr ""
+
+msgctxt "#30603"
+msgid "Back main menu"
+msgstr ""
+
+msgctxt "#30604"
+msgid "No favourites available. Please add some first."
+msgstr ""
+
+msgctxt "#30605"
+msgid "Scanning favourites"
+msgstr ""
+
+msgctxt "#30606"
+msgid "{0} from {1}"
+msgstr ""
+
+msgctxt "#30607"
+msgid "Fetching user data..."
+msgstr ""
+
+msgctxt "#30608"
+msgid "Checking snapshot availability..."
+msgstr ""
+
+msgctxt "#30609"
+msgid "Processing {0} from {1} ( {2} )"
+msgstr ""
+
+msgctxt "#30610"
+msgid "Profile albums"
+msgstr ""
+
+msgctxt "#30611"
+msgid "Profile videos"
+msgstr ""
+
+msgctxt "#30612"
+msgid "There are no albums available for this profile"
+msgstr ""
+
+msgctxt "#30613"
+msgid "There are no free albums available for this profile"
+msgstr ""
+
+msgctxt "#30614"
+msgid "There are no videos available for this profile"
+msgstr ""
+
+msgctxt "#30615"
+msgid "There are no free videos available for this profile"
+msgstr ""
+
+msgctxt "#30616"
+msgid "Error filtering albums."
+msgstr ""
+
+msgctxt "#30617"
+msgid "Error filtering videos."
+msgstr ""
+
+msgctxt "#30618"
+msgid "Restricted video: This is just a (shorter) trailer in lower quality."
+msgstr ""
+
+msgctxt "#30619"
+msgid "No cams for this search term."
+msgstr ""
+
+msgctxt "#30620"
+msgid "Photos: {0}"
+msgstr ""
+
+msgctxt "#30621"
+msgid "Photo {0}"
+msgstr ""
+
+msgctxt "#30622"
+msgid "{0} ({1} tks)"
+msgstr ""
+
+msgctxt "#30623"
+msgid "{0} (friends)"
+msgstr ""
+
+msgctxt "#30624"
+msgid "{0} (fan club)"
+msgstr ""
+
+msgctxt "#30625"
+msgid "{0} (verified)"
+msgstr ""
+
+msgctxt "#30626"
+msgid "Duration in seconds: {0}"
+msgstr ""
+
+msgctxt "#30627"
+msgid "Profile Video"
+msgstr ""
+
+msgctxt "#30628"
+msgid "Search for exact username"
+msgstr ""
+
+msgctxt "#30629"
+msgid "Search for username"
+msgstr ""
+
+msgctxt "#30630"
+msgid "Topic: {0}"
+msgstr ""
+
+msgctxt "#30631"
+msgid "Goal: {0}"
+msgstr ""
+
+msgctxt "#30632"
+msgid "Name: {0}"
+msgstr ""
+
+msgctxt "#30633"
+msgid "Viewers: {0}"
+msgstr ""
+
+msgctxt "#30634"
+msgid "Description: {0}"
+msgstr ""
+
+msgctxt "#30635"
+msgid "Tags:"
+msgstr ""
+
+msgctxt "#30636"
+msgid "Token price:"
+msgstr ""
+
+msgctxt "#30637"
+msgid "not set"
+msgstr ""
+
+msgctxt "#30640"
+msgid "Add as favourite"
+msgstr ""
+
+msgctxt "#30641"
+msgid "Remove favourite"
+msgstr ""
+
+msgctxt "#30642"
+msgid "Refresh thumbnails"
+msgstr ""
+
+msgctxt "#30643"
+msgid "Show profile albums"
+msgstr ""
+
+msgctxt "#30644"
+msgid "Show profile videos"
+msgstr ""
+
+msgctxt "#30645"
+msgid "Download trailer"
+msgstr ""
+
+msgctxt "#30646"
+msgid "Download video"
+msgstr ""
+
+msgctxt "#30660"
+msgid "Deleted {0} thumbnail files and database entries"
+msgstr ""
+
+msgctxt "#30661"
+msgid "Update Favourites"
+msgstr ""
+
+msgctxt "#30662"
+msgid "Import Keys"
+msgstr ""
+
+msgctxt "#30663"
+msgid "Backup path is empty. Please set a valid path in settings menu under \"Favourites\" first."
+msgstr ""
+
+msgctxt "#30664"
+msgid "Do you really want to backup your favourites database?\nThis will overwrite any existing backup file."
+msgstr ""
+
+msgctxt "#30665"
+msgid "Favourites file is empty. Nothing to backup."
+msgstr ""
+
+msgctxt "#30666"
+msgid "Restore path is empty. Please set a valid path in settings menu under \"Favourites\" first."
+msgstr ""
+
+msgctxt "#30667"
+msgid "Do you really want to restore your favourites database?\nThis will overwrite your current favourites!"
+msgstr ""
+
+msgctxt "#30668"
+msgid "No valid file found in restore location. Make a backup first or check location."
+msgstr ""
+
+msgctxt "#30669"
+msgid "No favourites database found."
+msgstr ""
+
+msgctxt "#30670"
+msgid "This will query the site API for each favourite and update their model ID."
+msgstr ""
+
+msgctxt "#30671"
+msgid "Force update all entries (overwrite existing model ids)?"
+msgstr ""
+
+msgctxt "#30672"
+msgid "Fetching model IDs..."
+msgstr ""
+
+msgctxt "#30673"
+msgid "Updating database..."
+msgstr ""
+
+msgctxt "#30674"
+msgid "An error occurred while updating favourites.\nSee log for details."
+msgstr ""
+
+msgctxt "#30675"
+msgid "Select Keys File (format: pkey:pdkey)"
+msgstr ""
+
+msgctxt "#30676"
+msgid "Error: File is empty."
+msgstr ""
+
+msgctxt "#30677"
+msgid "Error: Invalid format. Expected format: pkey:pdkey\nExample: Zeec...:ubah..."
+msgstr ""
+
+msgctxt "#30678"
+msgid "Error: Invalid format. Expected format: pkey:pdkey"
+msgstr ""
+
+msgctxt "#30679"
+msgid "Error: pkey or pdkey is empty in the file."
+msgstr ""
+
+msgctxt "#30680"
+msgid "Import Keys - Success"
+msgstr ""
+
+msgctxt "#30681"
+msgid "Backup of favourites to backup path successful."
+msgstr ""
+
+msgctxt "#30682"
+msgid "Restore of favourites successful."
+msgstr ""
+
+msgctxt "#30683"
+msgid "Yes, backup"
+msgstr ""
+
+msgctxt "#30684"
+msgid "Yes, restore"
+msgstr ""
+
+msgctxt "#30685"
+msgid "Update"
+msgstr ""
+
+msgctxt "#30686"
+msgid "Force"
+msgstr ""
+
+msgctxt "#30687"
+msgid "Only fill empty"
+msgstr ""
+
+msgctxt "#30688"
+msgid "Error: {0} must be exactly 16 characters long.\nCurrent length: {1}"
+msgstr ""
+
+msgctxt "#30689"
+msgid "Keys imported successfully!\n\npkey: {0}...\npdkey: {1}...\n\nPlease restart Kodi to reload the proxy with the new keys."
+msgstr ""
+
+msgctxt "#30690"
+msgid "Error reading or parsing file:\n{0}"
+msgstr ""
+
+msgctxt "#30691"
+msgid "Updated {0} entries. Failed: {1}."
+msgstr ""
+
+msgctxt "#30692"
+msgid "Failed entries:"
+msgstr ""
+
+msgctxt "#30710"
+msgid "Download"
+msgstr ""
+
+msgctxt "#30711"
+msgid "Download path is empty. Please set a valid path in settings menu under \"Downloads\" first."
+msgstr ""
+
+msgctxt "#30712"
+msgid "Downloading trailer"
+msgstr ""
+
+msgctxt "#30713"
+msgid "Downloading video"
+msgstr ""
+
+msgctxt "#30714"
+msgid "Download failed"
+msgstr ""
+
+msgctxt "#30715"
+msgid "This file already exists:\n{0}\n\nOverwrite it?"
+msgstr ""
+
+msgctxt "#30716"
+msgid "Overwrite"
+msgstr ""
+
+msgctxt "#30717"
+msgid "Skip"
+msgstr ""
+
+msgctxt "#30718"
+msgid "Skipped: {0}"
+msgstr ""
+
+msgctxt "#30719"
+msgid "Download finished"
+msgstr ""
+
+msgctxt "#30720"
+msgid "Too many nested playlists"
+msgstr ""
+
+msgctxt "#30721"
+msgid "Not a valid m3u8 playlist"
+msgstr ""
+
+msgctxt "#30722"
+msgid "No variant stream found in master playlist"
+msgstr ""
+
+msgctxt "#30723"
+msgid "This video is an encrypted HLS stream and cannot be downloaded"
+msgstr ""
+
+msgctxt "#30724"
+msgid "This video uses byte range segments, which are not supported"
+msgstr ""
+
+msgctxt "#30725"
+msgid "No segments found in playlist"
+msgstr ""
+
+msgctxt "#30726"
+msgid "Kodi is shutting down"
+msgstr ""
+
+msgctxt "#30727"
+msgid "Write failed (disk full or share disconnected?)"
+msgstr ""
+
+msgctxt "#30728"
+msgid "Could not move the finished file into place"
+msgstr ""
+
+msgctxt "#30729"
+msgid "Video is no longer available"
+msgstr ""
+
+msgctxt "#30730"
+msgid "No download url for this video"
+msgstr ""
+
+msgctxt "#30731"
+msgid "Incomplete download ({0} of {1} bytes)"
+msgstr ""
+
+msgctxt "#30732"
+msgid "A download for this file seems to be running already."
+msgstr ""
+
+msgctxt "#30750"
+msgid "Proxy Error"
+msgstr ""
+
+msgctxt "#30751"
+msgid "External proxy IP is not set."
+msgstr ""
+
+msgctxt "#30752"
+msgid "Failed to start proxy. Cannot play stream.\nError: {0}"
+msgstr ""
+
+msgctxt "#30753"
+msgid "Proxy Warning"
+msgstr ""
+
+msgctxt "#30754"
+msgid "Decode key (pdkey) is not set in addon settings"
+msgstr ""
+
+msgctxt "#30755"
+msgid "pkey is not set in addon settings"
+msgstr ""
+
+msgctxt "#30756"
+msgid "Configured pkey not found in playlist"
+msgstr ""
+
+msgctxt "#30770"
+msgid "{0} minute ago"
+msgstr ""
+
+msgctxt "#30771"
+msgid "{0} minutes ago"
+msgstr ""
+
+msgctxt "#30772"
+msgid "{0} hour ago"
+msgstr ""
+
+msgctxt "#30773"
+msgid "{0} hours ago"
+msgstr ""
+
+msgctxt "#30774"
+msgid "{0} day ago"
+msgstr ""
+
+msgctxt "#30775"
+msgid "{0} days ago"
+msgstr ""
+
+msgctxt "#30776"
+msgid "{0} week ago"
+msgstr ""
+
+msgctxt "#30777"
+msgid "{0} weeks ago"
+msgstr ""
+
+msgctxt "#30778"
+msgid "{0} month ago"
+msgstr ""
+
+msgctxt "#30779"
+msgid "{0} months ago"
+msgstr ""
+
+msgctxt "#30780"
+msgid "{0} year ago"
+msgstr ""
+
+msgctxt "#30781"
+msgid "{0} years ago"
 msgstr ""
