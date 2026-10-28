@@ -18,3 +18,186 @@ msgstr ""
 msgctxt "#30000"
 msgid "Enable Debugging [Log errors]"
 msgstr ""
+msgctxt "#30001"
+msgid "10"
+msgstr ""
+
+msgctxt "#30002"
+msgid "25"
+msgstr ""
+
+msgctxt "#30003"
+msgid "50"
+msgstr ""
+
+msgctxt "#30004"
+msgid "75"
+msgstr ""
+
+msgctxt "#30005"
+msgid "99"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Max number of cams per page"
+msgstr ""
+
+msgctxt "#30007"
+msgid "Ranking"
+msgstr ""
+
+msgctxt "#30008"
+msgid "Trending"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Sort cam listing by ranking or trending"
+msgstr ""
+
+msgctxt "#30010"
+msgid "Check online status (off = faster listing, less infos)"
+msgstr ""
+
+msgctxt "#30011"
+msgid "Show status icons instead of avatar for not public cams"
+msgstr ""
+
+msgctxt "#30012"
+msgid "Backup/Restore path (file manager sources)"
+msgstr ""
+
+msgctxt "#30013"
+msgid "Backup favourites"
+msgstr ""
+
+msgctxt "#30014"
+msgid "Restore favourites"
+msgstr ""
+
+msgctxt "#30015"
+msgid "Context menu - List restricted albums as well (just for info)"
+msgstr ""
+
+msgctxt "#30016"
+msgid "Context menu - List restricted videos as well (trailer only)"
+msgstr ""
+
+msgctxt "#30017"
+msgid "Download path for videos (file manager sources)"
+msgstr ""
+
+msgctxt "#30018"
+msgid "Default"
+msgstr ""
+
+msgctxt "#30019"
+msgid "InputStream FFmpegDirect"
+msgstr ""
+
+msgctxt "#30020"
+msgid "InputStream Adaptive"
+msgstr ""
+
+msgctxt "#30021"
+msgid "Stream player engine"
+msgstr ""
+
+msgctxt "#30022"
+msgid "Use variants (instead of best only quality) playlist"
+msgstr ""
+
+msgctxt "#30023"
+msgid "Use FFmpegDirect timeshift"
+msgstr ""
+
+msgctxt "#30024"
+msgid "Internal HLS proxy port (default = 8099)"
+msgstr ""
+
+msgctxt "#30025"
+msgid "Enter the pkey here"
+msgstr ""
+
+msgctxt "#30026"
+msgid "Playlist key selection (pkey)"
+msgstr ""
+
+msgctxt "#30027"
+msgid "Enter the decode key here"
+msgstr ""
+
+msgctxt "#30028"
+msgid "Playlist decode Key (pdkey)"
+msgstr ""
+
+msgctxt "#30029"
+msgid "Import keys from file (pkey:pdkey)"
+msgstr ""
+
+msgctxt "#30030"
+msgid "Use external proxy instead (e.g. scp-standalone)"
+msgstr ""
+
+msgctxt "#30031"
+msgid "External proxy IP"
+msgstr ""
+
+msgctxt "#30032"
+msgid "External proxy port (default = 8099)"
+msgstr ""
+
+msgctxt "#30033"
+msgid "Delete thumbnails every time you open a list"
+msgstr ""
+
+msgctxt "#30034"
+msgid "Request Timeout - Time to wait for a response"
+msgstr ""
+
+msgctxt "#30035"
+msgid "doppiocdn.org"
+msgstr ""
+
+msgctxt "#30036"
+msgid "doppiocdn.net"
+msgstr ""
+
+msgctxt "#30037"
+msgid "doppiocdn.com"
+msgstr ""
+
+msgctxt "#30038"
+msgid "Choose CDN (may reduce network latency)"
+msgstr ""
+
+msgctxt "#30039"
+msgid "Max parallel connections for data fetching"
+msgstr ""
+
+msgctxt "#30040"
+msgid "Categories"
+msgstr ""
+
+msgctxt "#30041"
+msgid "Favourites"
+msgstr ""
+
+msgctxt "#30042"
+msgid "Profile info"
+msgstr ""
+
+msgctxt "#30043"
+msgid "Downloads"
+msgstr ""
+
+msgctxt "#30044"
+msgid "Stream options"
+msgstr ""
+
+msgctxt "#30045"
+msgid "Proxy"
+msgstr ""
+
+msgctxt "#30046"
+msgid "Other"
+msgstr ""

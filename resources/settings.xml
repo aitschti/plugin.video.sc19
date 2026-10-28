@@ -1,41 +1,248 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<settings>
-    <category label="Categories">
-        <setting id="list_limit" type="enum" default="3" values="10|25|50|75|99" label="Max number of cams per page" />
-        <setting id="sort_by" type="enum" default="1" values="Ranking|Trending" label="Sort cam listing by ranking or trending" help="VIEWERS" />
-    </category>
-    <category label="Favourites">
-        <setting id="fav_check_online_status" type="bool" default="true" label="Check online status (off = faster listing, less infos)"/>
-        <setting id="fav_default_icon" type="bool" default="true" label="Show status icons instead of avatar for not public cams"/>
-        <setting id="fav_path_backup" type="folder" source="files" option="writeable" default="" label="Backup/Restore path (file manager sources)"/>
-        <setting id="fav_backup" type="action" label="Backup favourites" enable="true" option="close" action="RunPlugin(plugin://plugin.video.sc19/?tool=fav-backup)" />
-        <setting id="fav_restore" type="action" label="Restore favourites" enable="true" option="close" action="RunPlugin(plugin://plugin.video.sc19/?tool=fav-restore)" />
-    </category>
-    <category label="Profile info">
-        <setting id="ctx_show_all_albums" type="bool" default="true" label="Context menu - List restricted albums as well (just for info)"/>
-        <setting id="ctx_show_all_videos" type="bool" default="true" label="Context menu - List restricted videos as well (trailer only)"/>
-    </category>
-    <category label="Downloads">
-        <setting id="download_path" type="folder" source="files" option="writeable" default="" label="Download path for videos (file manager sources)"/>
-    </category>
-    <category label="Stream options">
-        <setting id="stream_player" type="enum" values="Default|InputStream FFmpegDirect|InputStream Adaptive" default="2" label="Stream player engine" />
-        <setting id="use_variants" type="bool" default="false" label="Use variants (instead of best only quality) playlist" />
-        <setting id="use_ffmpeg_timeshift" type="bool" default="false" label="Use FFmpegDirect timeshift" />
-    </category>
-    <category label="Proxy">
-        <setting id="proxy_port" type="number" default="8099" label="Internal HLS proxy port (default = 8099)" />
-        <setting id="pkey_key" type="text" default="" label="Playlist key selection (pkey)" help="Enter the pkey here" />
-        <setting id="decode_key" type="text" default="" label="Playlist decode Key (pdkey)" help="Enter the decode key here" />
-        <setting id="import_keys" type="action" label="Import keys from file (pkey:pdkey)" enable="true" option="close" action="RunPlugin(plugin://plugin.video.sc19/?tool=import-keys)" />
-        <setting id="use_external_proxy" type="bool" label="Use external proxy instead (e.g. scp-standalone)" default="false" />
-        <setting id="external_proxy_ip" type="text" default="" label="External proxy IP" />
-        <setting id="external_proxy_port" type="number" default="8099" label="External proxy port (default = 8099)" />
-    </category>
-    <category label="Other">
-        <setting id="del_thumbs_on_startup" type="bool" default="false" label="Delete thumbnails every time you open a list"/>
-        <setting id="request_timeout" type="slider" label="Request Timeout - Time to wait for a response" option="int" range="1,1,30" default="5" />
-        <setting id="cdn_choice" type="enum" default="1" values="doppiocdn.org|doppiocdn.net|doppiocdn.com" label="Choose CDN (may reduce network latency)" />
-        <setting id="max_workers" type="slider" label="Max parallel connections for data fetching" option="int" range="1,1,20" default="10" />
-    </category>
+<settings version="1">
+    <section id="plugin.video.sc19">
+        <category id="categories" label="30040">
+            <group id="1">
+                <setting id="list_limit" type="integer" label="30006">
+                  <level>0</level>
+                  <default>3</default>
+                  <constraints>
+                    <options>
+                      <option label="30001">0</option>
+                      <option label="30002">1</option>
+                      <option label="30003">2</option>
+                      <option label="30004">3</option>
+                      <option label="30005">4</option>
+                    </options>
+                  </constraints>
+                  <control type="spinner" format="string"/>
+                </setting>
+                <setting id="sort_by" type="integer" label="30009">
+                  <level>0</level>
+                  <default>1</default>
+                  <constraints>
+                    <options>
+                      <option label="30007">0</option>
+                      <option label="30008">1</option>
+                    </options>
+                  </constraints>
+                  <control type="spinner" format="string"/>
+                </setting>
+            </group>
+        </category>
+        <category id="favourites" label="30041">
+            <group id="1">
+                <setting id="fav_check_online_status" type="boolean" label="30010">
+                  <level>0</level>
+                  <default>true</default>
+                  <control type="toggle"/>
+                </setting>
+                <setting id="fav_default_icon" type="boolean" label="30011">
+                  <level>0</level>
+                  <default>true</default>
+                  <control type="toggle"/>
+                </setting>
+                <setting id="fav_path_backup" type="path" label="30012">
+                  <level>0</level>
+                  <default></default>
+                  <constraints>
+                    <sources>
+                      <source>files</source>
+                    </sources>
+                    <writable>true</writable>
+                    <allowempty>true</allowempty>
+                  </constraints>
+                  <control type="button" format="path">
+                    <heading>30012</heading>
+                  </control>
+                </setting>
+                <setting id="fav_backup" type="action" label="30013">
+                  <level>0</level>
+                  <data>RunPlugin(plugin://plugin.video.sc19/?tool=fav-backup)</data>
+                  <constraints>
+                    <allowempty>true</allowempty>
+                  </constraints>
+                  <control type="button" format="action">
+                    <close>true</close>
+                  </control>
+                </setting>
+                <setting id="fav_restore" type="action" label="30014">
+                  <level>0</level>
+                  <data>RunPlugin(plugin://plugin.video.sc19/?tool=fav-restore)</data>
+                  <constraints>
+                    <allowempty>true</allowempty>
+                  </constraints>
+                  <control type="button" format="action">
+                    <close>true</close>
+                  </control>
+                </setting>
+            </group>
+        </category>
+        <category id="profile" label="30042">
+            <group id="1">
+                <setting id="ctx_show_all_albums" type="boolean" label="30015">
+                  <level>0</level>
+                  <default>true</default>
+                  <control type="toggle"/>
+                </setting>
+                <setting id="ctx_show_all_videos" type="boolean" label="30016">
+                  <level>0</level>
+                  <default>true</default>
+                  <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+        <category id="downloads" label="30043">
+            <group id="1">
+                <setting id="download_path" type="path" label="30017">
+                  <level>0</level>
+                  <default></default>
+                  <constraints>
+                    <sources>
+                      <source>files</source>
+                    </sources>
+                    <writable>true</writable>
+                    <allowempty>true</allowempty>
+                  </constraints>
+                  <control type="button" format="path">
+                    <heading>30017</heading>
+                  </control>
+                </setting>
+            </group>
+        </category>
+        <category id="stream" label="30044">
+            <group id="1">
+                <setting id="stream_player" type="integer" label="30021">
+                  <level>0</level>
+                  <default>2</default>
+                  <constraints>
+                    <options>
+                      <option label="30018">0</option>
+                      <option label="30019">1</option>
+                      <option label="30020">2</option>
+                    </options>
+                  </constraints>
+                  <control type="spinner" format="string"/>
+                </setting>
+                <setting id="use_variants" type="boolean" label="30022">
+                  <level>0</level>
+                  <default>false</default>
+                  <control type="toggle"/>
+                </setting>
+                <setting id="use_ffmpeg_timeshift" type="boolean" label="30023">
+                  <level>0</level>
+                  <default>false</default>
+                  <control type="toggle"/>
+                </setting>
+            </group>
+        </category>
+        <category id="proxy" label="30045">
+            <group id="1">
+                <setting id="proxy_port" type="integer" label="30024">
+                  <level>0</level>
+                  <default>8099</default>
+                  <control type="edit" format="integer">
+                    <heading>30024</heading>
+                  </control>
+                </setting>
+                <setting id="pkey_key" type="string" label="30026" help="30025">
+                  <level>0</level>
+                  <default></default>
+                  <constraints>
+                    <allowempty>true</allowempty>
+                  </constraints>
+                  <control type="edit" format="string">
+                    <heading>30026</heading>
+                  </control>
+                </setting>
+                <setting id="decode_key" type="string" label="30028" help="30027">
+                  <level>0</level>
+                  <default></default>
+                  <constraints>
+                    <allowempty>true</allowempty>
+                  </constraints>
+                  <control type="edit" format="string">
+                    <heading>30028</heading>
+                  </control>
+                </setting>
+                <setting id="import_keys" type="action" label="30029">
+                  <level>0</level>
+                  <data>RunPlugin(plugin://plugin.video.sc19/?tool=import-keys)</data>
+                  <constraints>
+                    <allowempty>true</allowempty>
+                  </constraints>
+                  <control type="button" format="action">
+                    <close>true</close>
+                  </control>
+                </setting>
+                <setting id="use_external_proxy" type="boolean" label="30030">
+                  <level>0</level>
+                  <default>false</default>
+                  <control type="toggle"/>
+                </setting>
+                <setting id="external_proxy_ip" type="string" label="30031">
+                  <level>0</level>
+                  <default></default>
+                  <constraints>
+                    <allowempty>true</allowempty>
+                  </constraints>
+                  <control type="edit" format="string">
+                    <heading>30031</heading>
+                  </control>
+                </setting>
+                <setting id="external_proxy_port" type="integer" label="30032">
+                  <level>0</level>
+                  <default>8099</default>
+                  <control type="edit" format="integer">
+                    <heading>30032</heading>
+                  </control>
+                </setting>
+            </group>
+        </category>
+        <category id="other" label="30046">
+            <group id="1">
+                <setting id="del_thumbs_on_startup" type="boolean" label="30033">
+                  <level>0</level>
+                  <default>false</default>
+                  <control type="toggle"/>
+                </setting>
+                <setting id="request_timeout" type="integer" label="30034">
+                  <level>0</level>
+                  <default>5</default>
+                  <constraints>
+                    <minimum>1</minimum>
+                    <step>1</step>
+                    <maximum>30</maximum>
+                  </constraints>
+                  <control type="slider" format="integer">
+                    <popup>false</popup>
+                  </control>
+                </setting>
+                <setting id="cdn_choice" type="integer" label="30038">
+                  <level>0</level>
+                  <default>1</default>
+                  <constraints>
+                    <options>
+                      <option label="30035">0</option>
+                      <option label="30036">1</option>
+                      <option label="30037">2</option>
+                    </options>
+                  </constraints>
+                  <control type="spinner" format="string"/>
+                </setting>
+                <setting id="max_workers" type="integer" label="30039">
+                  <level>0</level>
+                  <default>10</default>
+                  <constraints>
+                    <minimum>1</minimum>
+                    <step>1</step>
+                    <maximum>20</maximum>
+                  </constraints>
+                  <control type="slider" format="integer">
+                    <popup>false</popup>
+                  </control>
+                </setting>
+            </group>
+        </category>
+    </section>
 </settings>
