@@ -3,7 +3,7 @@
     <section id="plugin.video.sc19">
         <category id="categories" label="30040">
             <group id="1">
-                <setting id="list_limit" type="integer" label="30006">
+                <setting id="list_limit" type="integer" label="30006" help="30052">
                   <level>0</level>
                   <default>3</default>
                   <constraints>
@@ -17,7 +17,7 @@
                   </constraints>
                   <control type="spinner" format="string"/>
                 </setting>
-                <setting id="sort_by" type="integer" label="30009">
+                <setting id="sort_by" type="integer" label="30009" help="30053">
                   <level>0</level>
                   <default>1</default>
                   <constraints>
@@ -32,17 +32,17 @@
         </category>
         <category id="favourites" label="30041">
             <group id="1">
-                <setting id="fav_check_online_status" type="boolean" label="30010">
+                <setting id="fav_check_online_status" type="boolean" label="30010" help="30054">
                   <level>0</level>
                   <default>true</default>
                   <control type="toggle"/>
                 </setting>
-                <setting id="fav_default_icon" type="boolean" label="30011">
+                <setting id="fav_default_icon" type="boolean" label="30011" help="30055">
                   <level>0</level>
                   <default>true</default>
                   <control type="toggle"/>
                 </setting>
-                <setting id="fav_path_backup" type="path" label="30012">
+                <setting id="fav_path_backup" type="path" label="30012" help="30056">
                   <level>0</level>
                   <default></default>
                   <constraints>
@@ -56,7 +56,7 @@
                     <heading>30012</heading>
                   </control>
                 </setting>
-                <setting id="fav_backup" type="action" label="30013">
+                <setting id="fav_backup" type="action" label="30013" help="30057">
                   <level>0</level>
                   <data>RunPlugin(plugin://plugin.video.sc19/?tool=fav-backup)</data>
                   <constraints>
@@ -66,7 +66,7 @@
                     <close>true</close>
                   </control>
                 </setting>
-                <setting id="fav_restore" type="action" label="30014">
+                <setting id="fav_restore" type="action" label="30014" help="30058">
                   <level>0</level>
                   <data>RunPlugin(plugin://plugin.video.sc19/?tool=fav-restore)</data>
                   <constraints>
@@ -80,12 +80,12 @@
         </category>
         <category id="profile" label="30042">
             <group id="1">
-                <setting id="ctx_show_all_albums" type="boolean" label="30015">
+                <setting id="ctx_show_all_albums" type="boolean" label="30015" help="30059">
                   <level>0</level>
                   <default>true</default>
                   <control type="toggle"/>
                 </setting>
-                <setting id="ctx_show_all_videos" type="boolean" label="30016">
+                <setting id="ctx_show_all_videos" type="boolean" label="30016" help="30060">
                   <level>0</level>
                   <default>true</default>
                   <control type="toggle"/>
@@ -94,7 +94,7 @@
         </category>
         <category id="downloads" label="30043">
             <group id="1">
-                <setting id="download_path" type="path" label="30017">
+                <setting id="download_path" type="path" label="30017" help="30061">
                   <level>0</level>
                   <default></default>
                   <constraints>
@@ -112,7 +112,7 @@
         </category>
         <category id="stream" label="30044">
             <group id="1">
-                <setting id="stream_player" type="integer" label="30021">
+                <setting id="stream_player" type="integer" label="30021" help="30062">
                   <level>0</level>
                   <default>2</default>
                   <constraints>
@@ -124,12 +124,12 @@
                   </constraints>
                   <control type="spinner" format="string"/>
                 </setting>
-                <setting id="use_variants" type="boolean" label="30022">
+                <setting id="use_variants" type="boolean" label="30022" help="30063">
                   <level>0</level>
                   <default>false</default>
                   <control type="toggle"/>
                 </setting>
-                <setting id="use_ffmpeg_timeshift" type="boolean" label="30023">
+                <setting id="use_ffmpeg_timeshift" type="boolean" label="30023" help="30064">
                   <level>0</level>
                   <default>false</default>
                   <control type="toggle"/>
@@ -138,7 +138,7 @@
         </category>
         <category id="proxy" label="30045">
             <group id="1">
-                <setting id="proxy_port" type="integer" label="30024">
+                <setting id="proxy_port" type="integer" label="30024" help="30065">
                   <level>0</level>
                   <default>8099</default>
                   <control type="edit" format="integer">
@@ -165,7 +165,7 @@
                     <heading>30028</heading>
                   </control>
                 </setting>
-                <setting id="import_keys" type="action" label="30029">
+                <setting id="import_keys" type="action" label="30029" help="30066">
                   <level>0</level>
                   <data>RunPlugin(plugin://plugin.video.sc19/?tool=import-keys)</data>
                   <constraints>
@@ -175,12 +175,12 @@
                     <close>true</close>
                   </control>
                 </setting>
-                <setting id="use_external_proxy" type="boolean" label="30030">
+                <setting id="use_external_proxy" type="boolean" label="30030" help="30067">
                   <level>0</level>
                   <default>false</default>
                   <control type="toggle"/>
                 </setting>
-                <setting id="external_proxy_ip" type="string" label="30031">
+                <setting id="external_proxy_ip" type="string" label="30031" help="30068">
                   <level>0</level>
                   <default></default>
                   <constraints>
@@ -190,7 +190,7 @@
                     <heading>30031</heading>
                   </control>
                 </setting>
-                <setting id="external_proxy_port" type="integer" label="30032">
+                <setting id="external_proxy_port" type="integer" label="30032" help="30069">
                   <level>0</level>
                   <default>8099</default>
                   <control type="edit" format="integer">
@@ -201,12 +201,12 @@
         </category>
         <category id="other" label="30046">
             <group id="1">
-                <setting id="del_thumbs_on_startup" type="boolean" label="30033">
+                <setting id="del_thumbs_on_startup" type="boolean" label="30033" help="30070">
                   <level>0</level>
                   <default>false</default>
                   <control type="toggle"/>
                 </setting>
-                <setting id="request_timeout" type="integer" label="30034">
+                <setting id="request_timeout" type="integer" label="30034" help="30071">
                   <level>0</level>
                   <default>5</default>
                   <constraints>
@@ -218,7 +218,7 @@
                     <popup>false</popup>
                   </control>
                 </setting>
-                <setting id="cdn_choice" type="integer" label="30038">
+                <setting id="cdn_choice" type="integer" label="30038" help="30072">
                   <level>0</level>
                   <default>1</default>
                   <constraints>
@@ -230,7 +230,7 @@
                   </constraints>
                   <control type="spinner" format="string"/>
                 </setting>
-                <setting id="max_workers" type="integer" label="30039">
+                <setting id="max_workers" type="integer" label="30039" help="30073">
                   <level>0</level>
                   <default>10</default>
                   <constraints>
