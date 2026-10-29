@@ -412,7 +412,7 @@ msgstr "Asiatiche"
 
 msgctxt "#30550"
 msgid "Ebony"
-msgstr "Ebano"
+msgstr "Ebony"
 
 msgctxt "#30551"
 msgid "Indian"
@@ -720,7 +720,7 @@ msgstr "Importa le chiavi"
 
 msgctxt "#30663"
 msgid "Backup path is empty. Please set a valid path in settings menu under \"Favourites\" first."
-msgstr "La cartella di backup è vuota. Imposta prima un percorso valido nelle impostazioni in \"Preferiti\"."
+msgstr "Nessuna cartella di backup impostata. Imposta prima un percorso valido nelle impostazioni in \"Preferiti\"."
 
 msgctxt "#30664"
 msgid "Do you really want to backup your favourites database?\nThis will overwrite any existing backup file."
@@ -732,7 +732,7 @@ msgstr "Il file dei preferiti è vuoto. Niente da salvare."
 
 msgctxt "#30666"
 msgid "Restore path is empty. Please set a valid path in settings menu under \"Favourites\" first."
-msgstr "La cartella di ripristino è vuota. Imposta prima un percorso valido nelle impostazioni in \"Preferiti\"."
+msgstr "Nessuna cartella di ripristino impostata. Imposta prima un percorso valido nelle impostazioni in \"Preferiti\"."
 
 msgctxt "#30667"
 msgid "Do you really want to restore your favourites database?\nThis will overwrite your current favourites!"
@@ -840,7 +840,7 @@ msgstr "Voci non riuscite:"
 
 msgctxt "#30711"
 msgid "Download path is empty. Please set a valid path in settings menu under \"Downloads\" first."
-msgstr "La cartella di download è vuota. Imposta prima un percorso valido nelle impostazioni in \"Download\"."
+msgstr "Nessuna cartella di download impostata. Imposta prima un percorso valido nelle impostazioni in \"Download\"."
 
 msgctxt "#30712"
 msgid "Downloading trailer"

@@ -720,7 +720,7 @@ msgstr "Importar chaves"
 
 msgctxt "#30663"
 msgid "Backup path is empty. Please set a valid path in settings menu under \"Favourites\" first."
-msgstr "A pasta de backup está vazia. Defina antes um caminho válido nas configurações em \"Favoritos\"."
+msgstr "Nenhuma pasta de backup definida. Defina antes um caminho válido nas configurações em \"Favoritos\"."
 
 msgctxt "#30664"
 msgid "Do you really want to backup your favourites database?\nThis will overwrite any existing backup file."
@@ -732,7 +732,7 @@ msgstr "O arquivo de favoritos está vazio. Nada para fazer backup."
 
 msgctxt "#30666"
 msgid "Restore path is empty. Please set a valid path in settings menu under \"Favourites\" first."
-msgstr "A pasta de restauração está vazia. Defina antes um caminho válido nas configurações em \"Favoritos\"."
+msgstr "Nenhuma pasta de restauração definida. Defina antes um caminho válido nas configurações em \"Favoritos\"."
 
 msgctxt "#30667"
 msgid "Do you really want to restore your favourites database?\nThis will overwrite your current favourites!"
@@ -840,7 +840,7 @@ msgstr "Entradas com falha:"
 
 msgctxt "#30711"
 msgid "Download path is empty. Please set a valid path in settings menu under \"Downloads\" first."
-msgstr "A pasta de download está vazia. Defina antes um caminho válido nas configurações em \"Downloads\"."
+msgstr "Nenhuma pasta de download definida. Defina antes um caminho válido nas configurações em \"Downloads\"."
 
 msgctxt "#30712"
 msgid "Downloading trailer"

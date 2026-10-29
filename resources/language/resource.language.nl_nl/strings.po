@@ -396,7 +396,7 @@ msgstr "Jong 22-34"
 
 msgctxt "#30546"
 msgid "Mature"
-msgstr "Rijp"
+msgstr "Rijpe vrouwen"
 
 msgctxt "#30547"
 msgid "Granny"
@@ -404,11 +404,11 @@ msgstr "Oma"
 
 msgctxt "#30548"
 msgid "Arab"
-msgstr "Arabisch"
+msgstr "Arabische"
 
 msgctxt "#30549"
 msgid "Asian"
-msgstr "Aziatisch"
+msgstr "Aziatische"
 
 msgctxt "#30550"
 msgid "Ebony"
@@ -416,11 +416,11 @@ msgstr "Ebony"
 
 msgctxt "#30551"
 msgid "Indian"
-msgstr "Indiaas"
+msgstr "Indiase"
 
 msgctxt "#30553"
 msgid "White"
-msgstr "Blank"
+msgstr "Wit"
 
 msgctxt "#30554"
 msgid "Backup Favourites"
@@ -720,11 +720,11 @@ msgstr "Sleutels importeren"
 
 msgctxt "#30663"
 msgid "Backup path is empty. Please set a valid path in settings menu under \"Favourites\" first."
-msgstr "Back-upmap is leeg. Stel eerst een geldig pad in bij de instellingen onder \"Favorieten\"."
+msgstr "Geen back-upmap ingesteld. Stel eerst een geldig pad in bij de instellingen onder \"Favorieten\"."
 
 msgctxt "#30664"
 msgid "Do you really want to backup your favourites database?\nThis will overwrite any existing backup file."
-msgstr "Wilt u echt een back-up maken van uw favorietendatabase?\nEen bestaande back-up wordt overschreven."
+msgstr "Wil je echt een back-up maken van je favorietendatabase?\nEen bestaande back-up wordt overschreven."
 
 msgctxt "#30665"
 msgid "Favourites file is empty. Nothing to backup."
@@ -732,11 +732,11 @@ msgstr "Favorietenbestand is leeg. Niets om te back-uppen."
 
 msgctxt "#30666"
 msgid "Restore path is empty. Please set a valid path in settings menu under \"Favourites\" first."
-msgstr "Herstelmap is leeg. Stel eerst een geldig pad in bij de instellingen onder \"Favorieten\"."
+msgstr "Geen herstelmap ingesteld. Stel eerst een geldig pad in bij de instellingen onder \"Favorieten\"."
 
 msgctxt "#30667"
 msgid "Do you really want to restore your favourites database?\nThis will overwrite your current favourites!"
-msgstr "Wilt u uw favorietendatabase echt herstellen?\nUw huidige favorieten worden overschreven!"
+msgstr "Wil je je favorietendatabase echt herstellen?\nJe huidige favorieten worden overschreven!"
 
 msgctxt "#30668"
 msgid "No valid file found in restore location. Make a backup first or check location."
@@ -840,7 +840,7 @@ msgstr "Mislukte items:"
 
 msgctxt "#30711"
 msgid "Download path is empty. Please set a valid path in settings menu under \"Downloads\" first."
-msgstr "Downloadmap is leeg. Stel eerst een geldig pad in bij de instellingen onder \"Downloads\"."
+msgstr "Geen downloadmap ingesteld. Stel eerst een geldig pad in bij de instellingen onder \"Downloads\"."
 
 msgctxt "#30712"
 msgid "Downloading trailer"

@@ -16,7 +16,7 @@ msgstr ""
 
 msgctxt "#30006"
 msgid "Max number of cams per page"
-msgstr "Maks. liczba kamer na stronę"
+msgstr "Maks. liczba kamerek na stronę"
 
 msgctxt "#30007"
 msgid "Ranking"
@@ -28,7 +28,7 @@ msgstr "Popularne teraz"
 
 msgctxt "#30009"
 msgid "Sort cam listing by ranking or trending"
-msgstr "Sortuj listę kamer według rankingu lub popularności"
+msgstr "Sortuj listę kamerek według rankingu lub popularności"
 
 msgctxt "#30010"
 msgid "Check online status"
@@ -36,7 +36,7 @@ msgstr "Sprawdzaj status online"
 
 msgctxt "#30011"
 msgid "Show status icons instead of avatar for not public cams"
-msgstr "Pokazuj ikony statusu zamiast awatara dla niepublicznych kamer"
+msgstr "Pokazuj ikony statusu zamiast awatara dla niepublicznych kamerek"
 
 msgctxt "#30012"
 msgid "Backup path"
@@ -144,7 +144,7 @@ msgstr "Informacje o profilu"
 
 msgctxt "#30043"
 msgid "Downloads"
-msgstr "Pobieranie"
+msgstr "Pobrane"
 
 msgctxt "#30044"
 msgid "Stream options"
@@ -172,7 +172,7 @@ msgstr "Dotyczy menu, list i okien dialogowych dodatku. Okno ustawień zawsze u�
 
 msgctxt "#30052"
 msgid "Checks every favourite when the list is opened. Off = faster listing, but less infos."
-msgstr "Sprawdza każdy ulubiony przy otwieraniu listy. Wyłączone = szybsza lista, ale mniej informacji."
+msgstr "Sprawdza każdą pozycję z ulubionych przy otwieraniu listy. Wyłączone = szybsza lista, ale mniej informacji."
 
 msgctxt "#30053"
 msgid "Folder for backup and restore of the favourites database. Choose one of the file manager sources, e.g. a network share to share favourites with other devices."
@@ -288,7 +288,7 @@ msgstr "Błąd pobierania albumu."
 
 msgctxt "#30511"
 msgid "Error filtering cams."
-msgstr "Błąd filtrowania kamer."
+msgstr "Błąd filtrowania kamerek."
 
 msgctxt "#30512"
 msgid "Could not retrieve data for this user. Temporarily not available or may not exist anymore."
@@ -320,7 +320,7 @@ msgstr "Szukaj"
 
 msgctxt "#30525"
 msgid "Search Exact"
-msgstr "Szukaj dokładnie"
+msgstr "Wyszukiwanie dokładnej nazwy"
 
 msgctxt "#30526"
 msgid "Tools"
@@ -328,19 +328,19 @@ msgstr "Narzędzia"
 
 msgctxt "#30527"
 msgid "Show girls cams only."
-msgstr "Pokaż tylko kamery kobiet."
+msgstr "Pokaż tylko kamerki kobiet."
 
 msgctxt "#30528"
 msgid "Show couples cams only."
-msgstr "Pokaż tylko kamery par."
+msgstr "Pokaż tylko kamerki par."
 
 msgctxt "#30529"
 msgid "Show guys cams only."
-msgstr "Pokaż tylko kamery mężczyzn."
+msgstr "Pokaż tylko kamerki mężczyzn."
 
 msgctxt "#30530"
 msgid "Show trans cams only."
-msgstr "Pokaż tylko kamery trans."
+msgstr "Pokaż tylko kamerki trans."
 
 msgctxt "#30531"
 msgid "Favourites list. Online status will be checked on opening the list."
@@ -348,11 +348,11 @@ msgstr "Lista ulubionych. Status online jest sprawdzany przy otwieraniu listy."
 
 msgctxt "#30532"
 msgid "Search for cams. Girls only. Search for other genres with search in each category."
-msgstr "Szukaj kamer. Tylko kobiety. Inne kategorie przeszukasz wyszukiwaniem w każdej kategorii."
+msgstr "Szukaj kamerek. Tylko kobiety. Inne kategorie przeszukasz wyszukiwaniem w każdej kategorii."
 
 msgctxt "#30533"
 msgid "Search for an exact username.\nA little more info about cam than normal search."
-msgstr "Szukaj dokładnej nazwy użytkownika.\nTrochę więcej informacji o kamerze niż w zwykłym wyszukiwaniu."
+msgstr "Szukaj dokładnej nazwy użytkownika.\nTrochę więcej informacji o kamerce niż w zwykłym wyszukiwaniu."
 
 msgctxt "#30534"
 msgid "Some tools for cleanup and favourites."
@@ -360,19 +360,19 @@ msgstr "Kilka narzędzi do czyszczenia i ulubionych."
 
 msgctxt "#30535"
 msgid "Search for cams in girls category"
-msgstr "Szukaj kamer w kategorii kobiety"
+msgstr "Szukaj kamerek w kategorii kobiety"
 
 msgctxt "#30536"
 msgid "Search for cams in men category"
-msgstr "Szukaj kamer w kategorii mężczyźni"
+msgstr "Szukaj kamerek w kategorii mężczyźni"
 
 msgctxt "#30537"
 msgid "Search for cams in couples category"
-msgstr "Szukaj kamer w kategorii pary"
+msgstr "Szukaj kamerek w kategorii pary"
 
 msgctxt "#30538"
 msgid "Search for cams in trans category"
-msgstr "Szukaj kamer w kategorii trans"
+msgstr "Szukaj kamerek w kategorii trans"
 
 msgctxt "#30539"
 msgid "All"
@@ -380,7 +380,7 @@ msgstr "Wszystkie"
 
 msgctxt "#30540"
 msgid "New cams"
-msgstr "Nowe kamery"
+msgstr "Nowe kamerki"
 
 msgctxt "#30541"
 msgid "Recommended"
@@ -388,7 +388,7 @@ msgstr "Polecane"
 
 msgctxt "#30542"
 msgid "VR cams"
-msgstr "Kamery VR"
+msgstr "Kamerki VR"
 
 msgctxt "#30544"
 msgid "Young 22-34"
@@ -540,7 +540,7 @@ msgstr "Dalej ({0} do {1})"
 
 msgctxt "#30601"
 msgid "Total cams: {0}"
-msgstr "Kamer łącznie: {0}"
+msgstr "Kamerek łącznie: {0}"
 
 msgctxt "#30602"
 msgid "Back first page"
@@ -612,7 +612,7 @@ msgstr "Film z ograniczeniami: to tylko (krótszy) zwiastun w niższej jakości.
 
 msgctxt "#30619"
 msgid "No cams for this search term."
-msgstr "Brak kamer dla tego wyszukiwania."
+msgstr "Brak kamerek dla tego wyszukiwania."
 
 msgctxt "#30620"
 msgid "Photos: {0}"
@@ -724,7 +724,7 @@ msgstr "Importuj klucze"
 
 msgctxt "#30663"
 msgid "Backup path is empty. Please set a valid path in settings menu under \"Favourites\" first."
-msgstr "Folder kopii zapasowej jest pusty. Najpierw ustaw prawidłową ścieżkę w ustawieniach w sekcji \"Ulubione\"."
+msgstr "Nie ustawiono folderu kopii zapasowej. Najpierw ustaw prawidłową ścieżkę w ustawieniach w sekcji \"Ulubione\"."
 
 msgctxt "#30664"
 msgid "Do you really want to backup your favourites database?\nThis will overwrite any existing backup file."
@@ -736,7 +736,7 @@ msgstr "Plik ulubionych jest pusty. Nie ma czego kopiować."
 
 msgctxt "#30666"
 msgid "Restore path is empty. Please set a valid path in settings menu under \"Favourites\" first."
-msgstr "Folder przywracania jest pusty. Najpierw ustaw prawidłową ścieżkę w ustawieniach w sekcji \"Ulubione\"."
+msgstr "Nie ustawiono folderu przywracania. Najpierw ustaw prawidłową ścieżkę w ustawieniach w sekcji \"Ulubione\"."
 
 msgctxt "#30667"
 msgid "Do you really want to restore your favourites database?\nThis will overwrite your current favourites!"
@@ -752,7 +752,7 @@ msgstr "Nie znaleziono bazy ulubionych."
 
 msgctxt "#30670"
 msgid "This will query the site API for each favourite and update their model ID."
-msgstr "Strona zostanie odpytana dla każdego ulubionego, aby zaktualizować ID modelki."
+msgstr "Strona zostanie odpytana dla każdej pozycji z ulubionych, aby zaktualizować ID modelki."
 
 msgctxt "#30671"
 msgid "Force update all entries (overwrite existing model ids)?"
@@ -844,11 +844,11 @@ msgstr "Nieudane wpisy:"
 
 msgctxt "#30710"
 msgid "Download"
-msgstr "Pobieranie"
+msgstr "Pobrane"
 
 msgctxt "#30711"
 msgid "Download path is empty. Please set a valid path in settings menu under \"Downloads\" first."
-msgstr "Folder pobierania jest pusty. Najpierw ustaw prawidłową ścieżkę w ustawieniach w sekcji \"Pobieranie\"."
+msgstr "Nie ustawiono folderu pobranych. Najpierw ustaw prawidłową ścieżkę w ustawieniach w sekcji \"Pobrane\"."
 
 msgctxt "#30712"
 msgid "Downloading trailer"
@@ -1008,4 +1008,4 @@ msgstr "{0} rok temu"
 
 msgctxt "#30781"
 msgid "{0} years ago"
-msgstr "{0} lat(a) temu"
+msgstr "{0} lat temu"

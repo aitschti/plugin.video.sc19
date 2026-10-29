@@ -724,7 +724,7 @@ msgstr "Importer les clés"
 
 msgctxt "#30663"
 msgid "Backup path is empty. Please set a valid path in settings menu under \"Favourites\" first."
-msgstr "Le dossier de sauvegarde est vide. Veuillez d'abord définir un chemin valide dans les paramètres sous \"Favoris\"."
+msgstr "Aucun dossier de sauvegarde défini. Veuillez d'abord définir un chemin valide dans les paramètres sous \"Favoris\"."
 
 msgctxt "#30664"
 msgid "Do you really want to backup your favourites database?\nThis will overwrite any existing backup file."
@@ -736,7 +736,7 @@ msgstr "Le fichier des favoris est vide. Rien à sauvegarder."
 
 msgctxt "#30666"
 msgid "Restore path is empty. Please set a valid path in settings menu under \"Favourites\" first."
-msgstr "Le dossier de restauration est vide. Veuillez d'abord définir un chemin valide dans les paramètres sous \"Favoris\"."
+msgstr "Aucun dossier de restauration défini. Veuillez d'abord définir un chemin valide dans les paramètres sous \"Favoris\"."
 
 msgctxt "#30667"
 msgid "Do you really want to restore your favourites database?\nThis will overwrite your current favourites!"
@@ -848,7 +848,7 @@ msgstr "Téléchargement"
 
 msgctxt "#30711"
 msgid "Download path is empty. Please set a valid path in settings menu under \"Downloads\" first."
-msgstr "Le dossier de téléchargement est vide. Veuillez d'abord définir un chemin valide dans les paramètres sous \"Téléchargements\"."
+msgstr "Aucun dossier de téléchargement défini. Veuillez d'abord définir un chemin valide dans les paramètres sous \"Téléchargements\"."
 
 msgctxt "#30712"
 msgid "Downloading trailer"
