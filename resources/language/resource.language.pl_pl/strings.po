@@ -1,0 +1,1012 @@
+# Kodi Media Center language file
+# Addon Name: SC19
+# Addon id: plugin.video.sc19
+# Addon Provider: aitschti
+msgid ""
+msgstr ""
+"Project-Id-Version: Kodi Addons\n"
+"Report-Msgid-Bugs-To: last5mins@yandex.com\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: MS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pl_PL\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgctxt "#30006"
+msgid "Max number of cams per page"
+msgstr "Maks. liczba kamer na stronę"
+
+msgctxt "#30007"
+msgid "Ranking"
+msgstr "Ranking"
+
+msgctxt "#30008"
+msgid "Trending"
+msgstr "Popularne teraz"
+
+msgctxt "#30009"
+msgid "Sort cam listing by ranking or trending"
+msgstr "Sortuj listę kamer według rankingu lub popularności"
+
+msgctxt "#30010"
+msgid "Check online status"
+msgstr "Sprawdzaj status online"
+
+msgctxt "#30011"
+msgid "Show status icons instead of avatar for not public cams"
+msgstr "Pokazuj ikony statusu zamiast awatara dla niepublicznych kamer"
+
+msgctxt "#30012"
+msgid "Backup path"
+msgstr "Folder kopii zapasowej"
+
+msgctxt "#30013"
+msgid "Backup favourites"
+msgstr "Kopia zapasowa ulubionych"
+
+msgctxt "#30014"
+msgid "Restore favourites"
+msgstr "Przywróć ulubione"
+
+msgctxt "#30015"
+msgid "Show restricted albums"
+msgstr "Pokazuj albumy z ograniczeniami"
+
+msgctxt "#30016"
+msgid "Show restricted videos"
+msgstr "Pokazuj filmy z ograniczeniami"
+
+msgctxt "#30017"
+msgid "Download path"
+msgstr "Folder pobierania"
+
+msgctxt "#30018"
+msgid "Default"
+msgstr "Domyślny"
+
+msgctxt "#30021"
+msgid "Stream player engine"
+msgstr "Odtwarzacz strumieni"
+
+msgctxt "#30022"
+msgid "Use variants playlist"
+msgstr "Używaj playlisty wariantów"
+
+msgctxt "#30023"
+msgid "Use FFmpegDirect timeshift"
+msgstr "Używaj timeshiftu FFmpegDirect"
+
+msgctxt "#30024"
+msgid "Internal proxy port"
+msgstr "Port wewnętrznego proxy"
+
+msgctxt "#30025"
+msgid "Key for selecting the playlist line. Required for playback, can also be imported from a file."
+msgstr "Klucz do wyboru linii playlisty. Wymagany do odtwarzania, można go też zaimportować z pliku."
+
+msgctxt "#30026"
+msgid "Playlist key selection (pkey)"
+msgstr "Wybór klucza playlisty (pkey)"
+
+msgctxt "#30027"
+msgid "Key for decoding the playlist segment names. Required for playback, can also be imported from a file."
+msgstr "Klucz do dekodowania nazw segmentów playlisty. Wymagany do odtwarzania, można go też zaimportować z pliku."
+
+msgctxt "#30028"
+msgid "Playlist decode Key (pdkey)"
+msgstr "Klucz dekodowania playlisty (pdkey)"
+
+msgctxt "#30029"
+msgid "Import keys from file (pkey:pdkey)"
+msgstr "Importuj klucze z pliku (pkey:pdkey)"
+
+msgctxt "#30030"
+msgid "Use external proxy"
+msgstr "Używaj zewnętrznego proxy"
+
+msgctxt "#30031"
+msgid "External proxy IP"
+msgstr "IP zewnętrznego proxy"
+
+msgctxt "#30032"
+msgid "External proxy port (default = 8099)"
+msgstr "Port zewnętrznego proxy (domyślnie = 8099)"
+
+msgctxt "#30033"
+msgid "Delete thumbnails every time you open a list"
+msgstr "Usuwaj miniatury przy każdym otwarciu listy"
+
+msgctxt "#30034"
+msgid "Request timeout"
+msgstr "Limit czasu żądań"
+
+msgctxt "#30038"
+msgid "CDN"
+msgstr "CDN"
+
+msgctxt "#30039"
+msgid "Max parallel connections for data fetching"
+msgstr "Maks. liczba równoległych połączeń przy pobieraniu danych"
+
+msgctxt "#30040"
+msgid "Categories"
+msgstr "Kategorie"
+
+msgctxt "#30041"
+msgid "Favourites"
+msgstr "Ulubione"
+
+msgctxt "#30042"
+msgid "Profile info"
+msgstr "Informacje o profilu"
+
+msgctxt "#30043"
+msgid "Downloads"
+msgstr "Pobieranie"
+
+msgctxt "#30044"
+msgid "Stream options"
+msgstr "Opcje strumienia"
+
+msgctxt "#30045"
+msgid "Proxy"
+msgstr "Proxy"
+
+msgctxt "#30046"
+msgid "Other"
+msgstr "Inne"
+
+msgctxt "#30047"
+msgid "Kodi default"
+msgstr "Język Kodi"
+
+msgctxt "#30050"
+msgid "Language of addon texts"
+msgstr "Język tekstów dodatku"
+
+msgctxt "#30051"
+msgid "Applies to menus, lists and dialogs of the addon. The settings dialog always uses the Kodi language."
+msgstr "Dotyczy menu, list i okien dialogowych dodatku. Okno ustawień zawsze używa języka Kodi."
+
+msgctxt "#30052"
+msgid "Checks every favourite when the list is opened. Off = faster listing, but less infos."
+msgstr "Sprawdza każdy ulubiony przy otwieraniu listy. Wyłączone = szybsza lista, ale mniej informacji."
+
+msgctxt "#30053"
+msgid "Folder for backup and restore of the favourites database. Choose one of the file manager sources, e.g. a network share to share favourites with other devices."
+msgstr "Folder do tworzenia i przywracania kopii bazy ulubionych. Wybierz jedno ze źródeł menedżera plików, np. udział sieciowy, aby dzielić ulubione z innymi urządzeniami."
+
+msgctxt "#30054"
+msgid "Context menu > profile albums also lists paid and restricted albums (just for info, they cannot be opened)."
+msgstr "Menu kontekstowe > albumy profilu pokazuje też płatne albumy i albumy z ograniczeniami (tylko informacyjnie, nie można ich otworzyć)."
+
+msgctxt "#30055"
+msgid "Context menu > profile videos also lists restricted videos. Only their (shorter) trailer can be played."
+msgstr "Menu kontekstowe > filmy profilu pokazuje też filmy z ograniczeniami. Można odtworzyć tylko ich (krótszy) zwiastun."
+
+msgctxt "#30056"
+msgid "Folder for downloaded profile videos and trailers. Choose one of the file manager sources."
+msgstr "Folder na pobrane filmy z profilu i zwiastuny. Wybierz jedno ze źródeł menedżera plików."
+
+msgctxt "#30057"
+msgid "Player for live streams. InputStream Adaptive is the default, timeshift needs InputStream FFmpegDirect."
+msgstr "Odtwarzacz strumieni na żywo. Domyślny jest InputStream Adaptive, timeshift wymaga InputStream FFmpegDirect."
+
+msgctxt "#30058"
+msgid "Uses the playlist with all quality variants instead of best quality only. Try this if you have playback issues, may be slower."
+msgstr "Używa playlisty ze wszystkimi wariantami jakości zamiast tylko najlepszej jakości. Wypróbuj przy problemach z odtwarzaniem, może działać wolniej."
+
+msgctxt "#30059"
+msgid "Allows pausing and rewinding live streams with InputStream FFmpegDirect. Check free space, path and max. duration are set in the FFmpegDirect settings."
+msgstr "Pozwala wstrzymywać i przewijać wstecz strumienie na żywo z InputStream FFmpegDirect. Sprawdź, czy wolne miejsce, ścieżka i maks. czas są ustawione w ustawieniach FFmpegDirect."
+
+msgctxt "#30060"
+msgid "Port of the internal HLS proxy that decodes the playlists. Default: 8099. It must not be used by another application."
+msgstr "Port wewnętrznego proxy HLS, które dekoduje playlisty. Domyślnie: 8099. Nie może go używać inna aplikacja."
+
+msgctxt "#30061"
+msgid "Uses an external proxy (e.g. scp-standalone) instead of the internal one."
+msgstr "Używa zewnętrznego proxy (np. scp-standalone) zamiast wewnętrznego."
+
+msgctxt "#30062"
+msgid "Seconds to wait for a response from the site."
+msgstr "Liczba sekund oczekiwania na odpowiedź strony."
+
+msgctxt "#30063"
+msgid "Server network for the streams. Change it if you have connection issues or are IP blocked. Default: doppiocdn.net."
+msgstr "Sieć serwerów dla strumieni. Zmień ją przy problemach z połączeniem lub blokadzie IP. Domyślnie: doppiocdn.net."
+
+msgctxt "#30064"
+msgid "Español"
+msgstr "Español"
+
+msgctxt "#30065"
+msgid "Français"
+msgstr "Français"
+
+msgctxt "#30066"
+msgid "Italiano"
+msgstr "Italiano"
+
+msgctxt "#30067"
+msgid "Português (Brasil)"
+msgstr "Português (Brasil)"
+
+msgctxt "#30068"
+msgid "Nederlands"
+msgstr "Nederlands"
+
+msgctxt "#30069"
+msgid "Polski"
+msgstr "Polski"
+
+msgctxt "#30500"
+msgid "Error"
+msgstr "Błąd"
+
+msgctxt "#30501"
+msgid "Something went wrong: {0}"
+msgstr "Coś poszło nie tak: {0}"
+
+msgctxt "#30502"
+msgid "Info"
+msgstr "Informacja"
+
+msgctxt "#30503"
+msgid "Cancel"
+msgstr "Anuluj"
+
+msgctxt "#30504"
+msgid "Something went wrong."
+msgstr "Coś poszło nie tak."
+
+msgctxt "#30505"
+msgid "Could not resolve user id for {0}"
+msgstr "Nie udało się ustalić ID użytkownika {0}"
+
+msgctxt "#30506"
+msgid "Nothing found"
+msgstr "Nic nie znaleziono"
+
+msgctxt "#30507"
+msgid "Username does not exist. Please try again."
+msgstr "Nazwa użytkownika nie istnieje. Spróbuj ponownie."
+
+msgctxt "#30508"
+msgid "No photos"
+msgstr "Brak zdjęć"
+
+msgctxt "#30509"
+msgid "Album contains no photos to display."
+msgstr "Album nie zawiera zdjęć do wyświetlenia."
+
+msgctxt "#30510"
+msgid "Error getting album."
+msgstr "Błąd pobierania albumu."
+
+msgctxt "#30511"
+msgid "Error filtering cams."
+msgstr "Błąd filtrowania kamer."
+
+msgctxt "#30512"
+msgid "Could not retrieve data for this user. Temporarily not available or may not exist anymore."
+msgstr "Nie udało się pobrać danych tego użytkownika. Chwilowo niedostępny lub może już nie istnieć."
+
+msgctxt "#30513"
+msgid "Userdata cannot be retrieved at this point! This may be temporary. Check profile on website, if it still exists."
+msgstr "Nie można teraz pobrać danych użytkownika! Może to być chwilowe. Sprawdź na stronie, czy profil nadal istnieje."
+
+msgctxt "#30520"
+msgid "Categories - Girls"
+msgstr "Kategorie - Kobiety"
+
+msgctxt "#30521"
+msgid "Categories - Couples"
+msgstr "Kategorie - Pary"
+
+msgctxt "#30522"
+msgid "Categories - Guys"
+msgstr "Kategorie - Mężczyźni"
+
+msgctxt "#30523"
+msgid "Categories - Trans"
+msgstr "Kategorie - Trans"
+
+msgctxt "#30524"
+msgid "Search"
+msgstr "Szukaj"
+
+msgctxt "#30525"
+msgid "Search Exact"
+msgstr "Szukaj dokładnie"
+
+msgctxt "#30526"
+msgid "Tools"
+msgstr "Narzędzia"
+
+msgctxt "#30527"
+msgid "Show girls cams only."
+msgstr "Pokaż tylko kamery kobiet."
+
+msgctxt "#30528"
+msgid "Show couples cams only."
+msgstr "Pokaż tylko kamery par."
+
+msgctxt "#30529"
+msgid "Show guys cams only."
+msgstr "Pokaż tylko kamery mężczyzn."
+
+msgctxt "#30530"
+msgid "Show trans cams only."
+msgstr "Pokaż tylko kamery trans."
+
+msgctxt "#30531"
+msgid "Favourites list. Online status will be checked on opening the list."
+msgstr "Lista ulubionych. Status online jest sprawdzany przy otwieraniu listy."
+
+msgctxt "#30532"
+msgid "Search for cams. Girls only. Search for other genres with search in each category."
+msgstr "Szukaj kamer. Tylko kobiety. Inne kategorie przeszukasz wyszukiwaniem w każdej kategorii."
+
+msgctxt "#30533"
+msgid "Search for an exact username.\nA little more info about cam than normal search."
+msgstr "Szukaj dokładnej nazwy użytkownika.\nTrochę więcej informacji o kamerze niż w zwykłym wyszukiwaniu."
+
+msgctxt "#30534"
+msgid "Some tools for cleanup and favourites."
+msgstr "Kilka narzędzi do czyszczenia i ulubionych."
+
+msgctxt "#30535"
+msgid "Search for cams in girls category"
+msgstr "Szukaj kamer w kategorii kobiety"
+
+msgctxt "#30536"
+msgid "Search for cams in men category"
+msgstr "Szukaj kamer w kategorii mężczyźni"
+
+msgctxt "#30537"
+msgid "Search for cams in couples category"
+msgstr "Szukaj kamer w kategorii pary"
+
+msgctxt "#30538"
+msgid "Search for cams in trans category"
+msgstr "Szukaj kamer w kategorii trans"
+
+msgctxt "#30539"
+msgid "All"
+msgstr "Wszystkie"
+
+msgctxt "#30540"
+msgid "New cams"
+msgstr "Nowe kamery"
+
+msgctxt "#30541"
+msgid "Recommended"
+msgstr "Polecane"
+
+msgctxt "#30542"
+msgid "VR cams"
+msgstr "Kamery VR"
+
+msgctxt "#30544"
+msgid "Young 22-34"
+msgstr "Młode 22-34"
+
+msgctxt "#30546"
+msgid "Mature"
+msgstr "Dojrzałe"
+
+msgctxt "#30547"
+msgid "Granny"
+msgstr "Babcie"
+
+msgctxt "#30548"
+msgid "Arab"
+msgstr "Arabki"
+
+msgctxt "#30549"
+msgid "Asian"
+msgstr "Azjatki"
+
+msgctxt "#30550"
+msgid "Ebony"
+msgstr "Czarnoskóre"
+
+msgctxt "#30551"
+msgid "Indian"
+msgstr "Hinduski"
+
+msgctxt "#30553"
+msgid "White"
+msgstr "Białe"
+
+msgctxt "#30554"
+msgid "Backup Favourites"
+msgstr "Kopia zapasowa ulubionych"
+
+msgctxt "#30555"
+msgid "Restore Favourites"
+msgstr "Przywróć ulubione"
+
+msgctxt "#30556"
+msgid "Delete Thumbnails"
+msgstr "Usuń miniatury"
+
+msgctxt "#30557"
+msgid "Update Model IDs"
+msgstr "Aktualizuj ID modelek"
+
+msgctxt "#30558"
+msgid "Import Keys from File"
+msgstr "Importuj klucze z pliku"
+
+msgctxt "#30559"
+msgid "Backup favourites (Set backup location in settings first)."
+msgstr "Kopia zapasowa ulubionych (najpierw ustaw folder kopii w ustawieniach)."
+
+msgctxt "#30560"
+msgid "Restore your favourites from backup location."
+msgstr "Przywróć ulubione z folderu kopii zapasowej."
+
+msgctxt "#30561"
+msgid "Delete cached stripchat related thumbnail files and database entries."
+msgstr "Usuń zapisane w pamięci podręcznej miniatury Stripchat i ich wpisy w bazie danych."
+
+msgctxt "#30562"
+msgid "Update favourites DB (model IDs)."
+msgstr "Aktualizuj bazę ulubionych (ID modelek)."
+
+msgctxt "#30563"
+msgid "Import pkey and pdkey from a text file (format: pkey:pdkey)."
+msgstr "Importuj pkey i pdkey z pliku tekstowego (format: pkey:pdkey)."
+
+msgctxt "#30570"
+msgid "Public"
+msgstr "Publiczny"
+
+msgctxt "#30571"
+msgid "Private Session"
+msgstr "Sesja prywatna"
+
+msgctxt "#30572"
+msgid "Peer2Peer Session"
+msgstr "Sesja Peer2Peer"
+
+msgctxt "#30573"
+msgid "Private Session (VR)"
+msgstr "Sesja prywatna (VR)"
+
+msgctxt "#30574"
+msgid "Group Show"
+msgstr "Show grupowy"
+
+msgctxt "#30575"
+msgid "Peer2Peer Session (VR)"
+msgstr "Sesja Peer2Peer (VR)"
+
+msgctxt "#30576"
+msgid "Public Idle"
+msgstr "Publiczny, nieaktywny"
+
+msgctxt "#30577"
+msgid "Offline"
+msgstr "Offline"
+
+msgctxt "#30578"
+msgid "Unknown"
+msgstr "Nieznany"
+
+msgctxt "#30579"
+msgid "User is not available"
+msgstr "Użytkownik jest niedostępny"
+
+msgctxt "#30580"
+msgid "Last status: {0}"
+msgstr "Ostatni status: {0}"
+
+msgctxt "#30581"
+msgid "Unknown status: {0}"
+msgstr "Nieznany status: {0}"
+
+msgctxt "#30582"
+msgid "User is not live at the moment"
+msgstr "Użytkownik nie nadaje teraz na żywo"
+
+msgctxt "#30583"
+msgid "Account not found. It may have been deleted."
+msgstr "Nie znaleziono konta. Mogło zostać usunięte."
+
+msgctxt "#30584"
+msgid "This account is deactivated"
+msgstr "To konto jest dezaktywowane"
+
+msgctxt "#30585"
+msgid "This account is disabled"
+msgstr "To konto jest zablokowane"
+
+msgctxt "#30586"
+msgid "Status: {0}\nLast broadcast: {1}"
+msgstr "Status: {0}\nOstatnia transmisja: {1}"
+
+msgctxt "#30587"
+msgid "Status: {0}"
+msgstr "Status: {0}"
+
+msgctxt "#30600"
+msgid "Next ({0} to {1})"
+msgstr "Dalej ({0} do {1})"
+
+msgctxt "#30601"
+msgid "Total cams: {0}"
+msgstr "Kamer łącznie: {0}"
+
+msgctxt "#30602"
+msgid "Back first page"
+msgstr "Wróć do pierwszej strony"
+
+msgctxt "#30603"
+msgid "Back main menu"
+msgstr "Wróć do menu głównego"
+
+msgctxt "#30604"
+msgid "No favourites available. Please add some first."
+msgstr "Brak ulubionych. Najpierw dodaj kilka."
+
+msgctxt "#30605"
+msgid "Scanning favourites"
+msgstr "Skanowanie ulubionych"
+
+msgctxt "#30606"
+msgid "{0} from {1}"
+msgstr "{0} z {1}"
+
+msgctxt "#30607"
+msgid "Fetching user data..."
+msgstr "Pobieranie danych użytkownika..."
+
+msgctxt "#30608"
+msgid "Checking snapshot availability..."
+msgstr "Sprawdzanie dostępności podglądów..."
+
+msgctxt "#30609"
+msgid "Processing {0} from {1} ( {2} )"
+msgstr "Przetwarzanie {0} z {1} ( {2} )"
+
+msgctxt "#30610"
+msgid "Profile albums"
+msgstr "Albumy profilu"
+
+msgctxt "#30611"
+msgid "Profile videos"
+msgstr "Filmy profilu"
+
+msgctxt "#30612"
+msgid "There are no albums available for this profile"
+msgstr "Brak dostępnych albumów dla tego profilu"
+
+msgctxt "#30613"
+msgid "There are no free albums available for this profile"
+msgstr "Brak darmowych albumów dla tego profilu"
+
+msgctxt "#30614"
+msgid "There are no videos available for this profile"
+msgstr "Brak dostępnych filmów dla tego profilu"
+
+msgctxt "#30615"
+msgid "There are no free videos available for this profile"
+msgstr "Brak darmowych filmów dla tego profilu"
+
+msgctxt "#30616"
+msgid "Error filtering albums."
+msgstr "Błąd filtrowania albumów."
+
+msgctxt "#30617"
+msgid "Error filtering videos."
+msgstr "Błąd filtrowania filmów."
+
+msgctxt "#30618"
+msgid "Restricted video: This is just a (shorter) trailer in lower quality."
+msgstr "Film z ograniczeniami: to tylko (krótszy) zwiastun w niższej jakości."
+
+msgctxt "#30619"
+msgid "No cams for this search term."
+msgstr "Brak kamer dla tego wyszukiwania."
+
+msgctxt "#30620"
+msgid "Photos: {0}"
+msgstr "Zdjęcia: {0}"
+
+msgctxt "#30621"
+msgid "Photo {0}"
+msgstr "Zdjęcie {0}"
+
+msgctxt "#30623"
+msgid "{0} (friends)"
+msgstr "{0} (znajomi)"
+
+msgctxt "#30624"
+msgid "{0} (fan club)"
+msgstr "{0} (fanklub)"
+
+msgctxt "#30625"
+msgid "{0} (verified)"
+msgstr "{0} (zweryfikowany)"
+
+msgctxt "#30626"
+msgid "Duration in seconds: {0}"
+msgstr "Czas trwania w sekundach: {0}"
+
+msgctxt "#30627"
+msgid "Profile Video"
+msgstr "Film z profilu"
+
+msgctxt "#30628"
+msgid "Search for exact username"
+msgstr "Szukaj dokładnej nazwy użytkownika"
+
+msgctxt "#30629"
+msgid "Search for username"
+msgstr "Szukaj nazwy użytkownika"
+
+msgctxt "#30630"
+msgid "Topic: {0}"
+msgstr "Temat: {0}"
+
+msgctxt "#30631"
+msgid "Goal: {0}"
+msgstr "Cel: {0}"
+
+msgctxt "#30632"
+msgid "Name: {0}"
+msgstr "Nazwa: {0}"
+
+msgctxt "#30633"
+msgid "Viewers: {0}"
+msgstr "Widzowie: {0}"
+
+msgctxt "#30634"
+msgid "Description: {0}"
+msgstr "Opis: {0}"
+
+msgctxt "#30635"
+msgid "Tags:"
+msgstr "Tagi:"
+
+msgctxt "#30636"
+msgid "Token price:"
+msgstr "Cena w tokenach:"
+
+msgctxt "#30637"
+msgid "not set"
+msgstr "nie ustawiono"
+
+msgctxt "#30640"
+msgid "Add as favourite"
+msgstr "Dodaj do ulubionych"
+
+msgctxt "#30641"
+msgid "Remove favourite"
+msgstr "Usuń z ulubionych"
+
+msgctxt "#30642"
+msgid "Refresh thumbnails"
+msgstr "Odśwież miniatury"
+
+msgctxt "#30643"
+msgid "Show profile albums"
+msgstr "Pokaż albumy profilu"
+
+msgctxt "#30644"
+msgid "Show profile videos"
+msgstr "Pokaż filmy profilu"
+
+msgctxt "#30645"
+msgid "Download trailer"
+msgstr "Pobierz zwiastun"
+
+msgctxt "#30646"
+msgid "Download video"
+msgstr "Pobierz film"
+
+msgctxt "#30660"
+msgid "Deleted {0} thumbnail files and database entries"
+msgstr "Usunięto pliki miniatur i wpisy w bazie danych: {0}"
+
+msgctxt "#30661"
+msgid "Update Favourites"
+msgstr "Aktualizuj ulubione"
+
+msgctxt "#30662"
+msgid "Import Keys"
+msgstr "Importuj klucze"
+
+msgctxt "#30663"
+msgid "Backup path is empty. Please set a valid path in settings menu under \"Favourites\" first."
+msgstr "Folder kopii zapasowej jest pusty. Najpierw ustaw prawidłową ścieżkę w ustawieniach w sekcji \"Ulubione\"."
+
+msgctxt "#30664"
+msgid "Do you really want to backup your favourites database?\nThis will overwrite any existing backup file."
+msgstr "Czy na pewno utworzyć kopię zapasową bazy ulubionych?\nIstniejąca kopia zostanie nadpisana."
+
+msgctxt "#30665"
+msgid "Favourites file is empty. Nothing to backup."
+msgstr "Plik ulubionych jest pusty. Nie ma czego kopiować."
+
+msgctxt "#30666"
+msgid "Restore path is empty. Please set a valid path in settings menu under \"Favourites\" first."
+msgstr "Folder przywracania jest pusty. Najpierw ustaw prawidłową ścieżkę w ustawieniach w sekcji \"Ulubione\"."
+
+msgctxt "#30667"
+msgid "Do you really want to restore your favourites database?\nThis will overwrite your current favourites!"
+msgstr "Czy na pewno przywrócić bazę ulubionych?\nObecne ulubione zostaną nadpisane!"
+
+msgctxt "#30668"
+msgid "No valid file found in restore location. Make a backup first or check location."
+msgstr "Nie znaleziono prawidłowego pliku w folderze przywracania. Najpierw utwórz kopię lub sprawdź folder."
+
+msgctxt "#30669"
+msgid "No favourites database found."
+msgstr "Nie znaleziono bazy ulubionych."
+
+msgctxt "#30670"
+msgid "This will query the site API for each favourite and update their model ID."
+msgstr "Strona zostanie odpytana dla każdego ulubionego, aby zaktualizować ID modelki."
+
+msgctxt "#30671"
+msgid "Force update all entries (overwrite existing model ids)?"
+msgstr "Wymusić aktualizację wszystkich wpisów (nadpisać istniejące ID)?"
+
+msgctxt "#30672"
+msgid "Fetching model IDs..."
+msgstr "Pobieranie ID modelek..."
+
+msgctxt "#30673"
+msgid "Updating database..."
+msgstr "Aktualizowanie bazy danych..."
+
+msgctxt "#30674"
+msgid "An error occurred while updating favourites.\nSee log for details."
+msgstr "Wystąpił błąd podczas aktualizacji ulubionych.\nSzczegóły w logu."
+
+msgctxt "#30675"
+msgid "Select Keys File (format: pkey:pdkey)"
+msgstr "Wybierz plik kluczy (format: pkey:pdkey)"
+
+msgctxt "#30676"
+msgid "Error: File is empty."
+msgstr "Błąd: plik jest pusty."
+
+msgctxt "#30677"
+msgid "Error: Invalid format. Expected format: pkey:pdkey\nExample: Zeec...:ubah..."
+msgstr "Błąd: nieprawidłowy format. Oczekiwany format: pkey:pdkey\nPrzykład: Zeec...:ubah..."
+
+msgctxt "#30678"
+msgid "Error: Invalid format. Expected format: pkey:pdkey"
+msgstr "Błąd: nieprawidłowy format. Oczekiwany format: pkey:pdkey"
+
+msgctxt "#30679"
+msgid "Error: pkey or pdkey is empty in the file."
+msgstr "Błąd: pkey lub pdkey w pliku jest pusty."
+
+msgctxt "#30680"
+msgid "Import Keys - Success"
+msgstr "Import kluczy - sukces"
+
+msgctxt "#30681"
+msgid "Backup of favourites to backup path successful."
+msgstr "Kopia zapasowa ulubionych w folderze kopii utworzona."
+
+msgctxt "#30682"
+msgid "Restore of favourites successful."
+msgstr "Ulubione zostały przywrócone."
+
+msgctxt "#30683"
+msgid "Yes, backup"
+msgstr "Tak, utwórz kopię"
+
+msgctxt "#30684"
+msgid "Yes, restore"
+msgstr "Tak, przywróć"
+
+msgctxt "#30685"
+msgid "Update"
+msgstr "Aktualizuj"
+
+msgctxt "#30686"
+msgid "Force"
+msgstr "Wymuś"
+
+msgctxt "#30687"
+msgid "Only fill empty"
+msgstr "Uzupełnij tylko puste"
+
+msgctxt "#30688"
+msgid "Error: {0} must be exactly 16 characters long.\nCurrent length: {1}"
+msgstr "Błąd: {0} musi mieć dokładnie 16 znaków.\nObecna długość: {1}"
+
+msgctxt "#30689"
+msgid "Keys imported successfully!\n\npkey: {0}...\npdkey: {1}...\n\nPlease restart Kodi to reload the proxy with the new keys."
+msgstr "Klucze zaimportowane!\n\npkey: {0}...\npdkey: {1}...\n\nUruchom ponownie Kodi, aby wczytać proxy z nowymi kluczami."
+
+msgctxt "#30690"
+msgid "Error reading or parsing file:\n{0}"
+msgstr "Błąd odczytu lub analizy pliku:\n{0}"
+
+msgctxt "#30691"
+msgid "Updated {0} entries. Failed: {1}."
+msgstr "Zaktualizowano wpisy: {0}. Nieudane: {1}."
+
+msgctxt "#30692"
+msgid "Failed entries:"
+msgstr "Nieudane wpisy:"
+
+msgctxt "#30710"
+msgid "Download"
+msgstr "Pobieranie"
+
+msgctxt "#30711"
+msgid "Download path is empty. Please set a valid path in settings menu under \"Downloads\" first."
+msgstr "Folder pobierania jest pusty. Najpierw ustaw prawidłową ścieżkę w ustawieniach w sekcji \"Pobieranie\"."
+
+msgctxt "#30712"
+msgid "Downloading trailer"
+msgstr "Pobieranie zwiastuna"
+
+msgctxt "#30713"
+msgid "Downloading video"
+msgstr "Pobieranie filmu"
+
+msgctxt "#30714"
+msgid "Download failed"
+msgstr "Pobieranie nie powiodło się"
+
+msgctxt "#30715"
+msgid "This file already exists:\n{0}\n\nOverwrite it?"
+msgstr "Ten plik już istnieje:\n{0}\n\nNadpisać go?"
+
+msgctxt "#30716"
+msgid "Overwrite"
+msgstr "Nadpisz"
+
+msgctxt "#30717"
+msgid "Skip"
+msgstr "Pomiń"
+
+msgctxt "#30718"
+msgid "Skipped: {0}"
+msgstr "Pominięto: {0}"
+
+msgctxt "#30719"
+msgid "Download finished"
+msgstr "Pobieranie zakończone"
+
+msgctxt "#30720"
+msgid "Too many nested playlists"
+msgstr "Zbyt wiele zagnieżdżonych playlist"
+
+msgctxt "#30721"
+msgid "Not a valid m3u8 playlist"
+msgstr "To nie jest prawidłowa playlista m3u8"
+
+msgctxt "#30722"
+msgid "No variant stream found in master playlist"
+msgstr "Nie znaleziono strumienia wariantu w playliście głównej"
+
+msgctxt "#30723"
+msgid "This video is an encrypted HLS stream and cannot be downloaded"
+msgstr "Ten film jest zaszyfrowanym strumieniem HLS i nie można go pobrać"
+
+msgctxt "#30724"
+msgid "This video uses byte range segments, which are not supported"
+msgstr "Ten film używa segmentów zakresów bajtów, które nie są obsługiwane"
+
+msgctxt "#30725"
+msgid "No segments found in playlist"
+msgstr "Nie znaleziono segmentów w playliście"
+
+msgctxt "#30726"
+msgid "Kodi is shutting down"
+msgstr "Kodi jest zamykane"
+
+msgctxt "#30727"
+msgid "Write failed (disk full or share disconnected?)"
+msgstr "Zapis nie powiódł się (pełny dysk lub rozłączony udział?)"
+
+msgctxt "#30728"
+msgid "Could not move the finished file into place"
+msgstr "Nie udało się przenieść gotowego pliku na miejsce"
+
+msgctxt "#30729"
+msgid "Video is no longer available"
+msgstr "Film nie jest już dostępny"
+
+msgctxt "#30730"
+msgid "No download url for this video"
+msgstr "Brak adresu URL pobierania dla tego filmu"
+
+msgctxt "#30731"
+msgid "Incomplete download ({0} of {1} bytes)"
+msgstr "Niepełne pobieranie ({0} z {1} bajtów)"
+
+msgctxt "#30732"
+msgid "A download for this file seems to be running already."
+msgstr "Wygląda na to, że pobieranie tego pliku już trwa."
+
+msgctxt "#30750"
+msgid "Proxy Error"
+msgstr "Błąd proxy"
+
+msgctxt "#30751"
+msgid "External proxy IP is not set."
+msgstr "IP zewnętrznego proxy nie jest ustawione."
+
+msgctxt "#30752"
+msgid "Failed to start proxy. Cannot play stream.\nError: {0}"
+msgstr "Nie udało się uruchomić proxy. Nie można odtworzyć strumienia.\nBłąd: {0}"
+
+msgctxt "#30753"
+msgid "Proxy Warning"
+msgstr "Ostrzeżenie proxy"
+
+msgctxt "#30754"
+msgid "Decode key (pdkey) is not set in addon settings"
+msgstr "Klucz dekodowania (pdkey) nie jest ustawiony w ustawieniach dodatku"
+
+msgctxt "#30755"
+msgid "pkey is not set in addon settings"
+msgstr "pkey nie jest ustawiony w ustawieniach dodatku"
+
+msgctxt "#30756"
+msgid "Configured pkey not found in playlist"
+msgstr "Ustawionego pkey nie znaleziono w playliście"
+
+msgctxt "#30770"
+msgid "{0} minute ago"
+msgstr "{0} minutę temu"
+
+msgctxt "#30771"
+msgid "{0} minutes ago"
+msgstr "{0} min temu"
+
+msgctxt "#30772"
+msgid "{0} hour ago"
+msgstr "{0} godzinę temu"
+
+msgctxt "#30773"
+msgid "{0} hours ago"
+msgstr "{0} godz. temu"
+
+msgctxt "#30774"
+msgid "{0} day ago"
+msgstr "{0} dzień temu"
+
+msgctxt "#30775"
+msgid "{0} days ago"
+msgstr "{0} dni temu"
+
+msgctxt "#30776"
+msgid "{0} week ago"
+msgstr "{0} tydzień temu"
+
+msgctxt "#30777"
+msgid "{0} weeks ago"
+msgstr "{0} tyg. temu"
+
+msgctxt "#30778"
+msgid "{0} month ago"
+msgstr "{0} miesiąc temu"
+
+msgctxt "#30779"
+msgid "{0} months ago"
+msgstr "{0} mies. temu"
+
+msgctxt "#30780"
+msgid "{0} year ago"
+msgstr "{0} rok temu"
+
+msgctxt "#30781"
+msgid "{0} years ago"
+msgstr "{0} lat(a) temu"

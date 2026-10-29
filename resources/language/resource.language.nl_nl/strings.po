@@ -1,0 +1,1004 @@
+# Kodi Media Center language file
+# Addon Name: SC19
+# Addon id: plugin.video.sc19
+# Addon Provider: aitschti
+msgid ""
+msgstr ""
+"Project-Id-Version: Kodi Addons\n"
+"Report-Msgid-Bugs-To: last5mins@yandex.com\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: MS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: nl_NL\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#30006"
+msgid "Max number of cams per page"
+msgstr "Max. aantal cams per pagina"
+
+msgctxt "#30007"
+msgid "Ranking"
+msgstr "Ranglijst"
+
+msgctxt "#30008"
+msgid "Trending"
+msgstr "Trending"
+
+msgctxt "#30009"
+msgid "Sort cam listing by ranking or trending"
+msgstr "Camlijst sorteren op ranglijst of trending"
+
+msgctxt "#30010"
+msgid "Check online status"
+msgstr "Onlinestatus controleren"
+
+msgctxt "#30011"
+msgid "Show status icons instead of avatar for not public cams"
+msgstr "Statuspictogrammen tonen in plaats van avatar voor niet-openbare cams"
+
+msgctxt "#30012"
+msgid "Backup path"
+msgstr "Back-upmap"
+
+msgctxt "#30013"
+msgid "Backup favourites"
+msgstr "Favorieten back-uppen"
+
+msgctxt "#30014"
+msgid "Restore favourites"
+msgstr "Favorieten herstellen"
+
+msgctxt "#30015"
+msgid "Show restricted albums"
+msgstr "Beperkte albums tonen"
+
+msgctxt "#30016"
+msgid "Show restricted videos"
+msgstr "Beperkte video's tonen"
+
+msgctxt "#30017"
+msgid "Download path"
+msgstr "Downloadmap"
+
+msgctxt "#30018"
+msgid "Default"
+msgstr "Standaard"
+
+msgctxt "#30021"
+msgid "Stream player engine"
+msgstr "Streamspeler"
+
+msgctxt "#30022"
+msgid "Use variants playlist"
+msgstr "Variantenplaylist gebruiken"
+
+msgctxt "#30023"
+msgid "Use FFmpegDirect timeshift"
+msgstr "FFmpegDirect-timeshift gebruiken"
+
+msgctxt "#30024"
+msgid "Internal proxy port"
+msgstr "Poort van interne proxy"
+
+msgctxt "#30025"
+msgid "Key for selecting the playlist line. Required for playback, can also be imported from a file."
+msgstr "Sleutel om de regel van de playlist te kiezen. Nodig voor het afspelen, kan ook uit een bestand worden geïmporteerd."
+
+msgctxt "#30026"
+msgid "Playlist key selection (pkey)"
+msgstr "Playlistsleutel-selectie (pkey)"
+
+msgctxt "#30027"
+msgid "Key for decoding the playlist segment names. Required for playback, can also be imported from a file."
+msgstr "Sleutel om de segmentnamen van de playlist te decoderen. Nodig voor het afspelen, kan ook uit een bestand worden geïmporteerd."
+
+msgctxt "#30028"
+msgid "Playlist decode Key (pdkey)"
+msgstr "Playlist-decodeersleutel (pdkey)"
+
+msgctxt "#30029"
+msgid "Import keys from file (pkey:pdkey)"
+msgstr "Sleutels uit bestand importeren (pkey:pdkey)"
+
+msgctxt "#30030"
+msgid "Use external proxy"
+msgstr "Externe proxy gebruiken"
+
+msgctxt "#30031"
+msgid "External proxy IP"
+msgstr "IP van externe proxy"
+
+msgctxt "#30032"
+msgid "External proxy port (default = 8099)"
+msgstr "Poort van externe proxy (standaard = 8099)"
+
+msgctxt "#30033"
+msgid "Delete thumbnails every time you open a list"
+msgstr "Miniaturen verwijderen bij elk openen van een lijst"
+
+msgctxt "#30034"
+msgid "Request timeout"
+msgstr "Time-out van verzoeken"
+
+msgctxt "#30038"
+msgid "CDN"
+msgstr "CDN"
+
+msgctxt "#30039"
+msgid "Max parallel connections for data fetching"
+msgstr "Max. parallelle verbindingen voor het ophalen van gegevens"
+
+msgctxt "#30040"
+msgid "Categories"
+msgstr "Categorieën"
+
+msgctxt "#30041"
+msgid "Favourites"
+msgstr "Favorieten"
+
+msgctxt "#30042"
+msgid "Profile info"
+msgstr "Profielinfo"
+
+msgctxt "#30043"
+msgid "Downloads"
+msgstr "Downloads"
+
+msgctxt "#30044"
+msgid "Stream options"
+msgstr "Streamopties"
+
+msgctxt "#30045"
+msgid "Proxy"
+msgstr "Proxy"
+
+msgctxt "#30046"
+msgid "Other"
+msgstr "Overig"
+
+msgctxt "#30047"
+msgid "Kodi default"
+msgstr "Kodi-taal"
+
+msgctxt "#30050"
+msgid "Language of addon texts"
+msgstr "Taal van de addonteksten"
+
+msgctxt "#30051"
+msgid "Applies to menus, lists and dialogs of the addon. The settings dialog always uses the Kodi language."
+msgstr "Geldt voor menu's, lijsten en dialogen van de addon. Het instellingenvenster gebruikt altijd de Kodi-taal."
+
+msgctxt "#30052"
+msgid "Checks every favourite when the list is opened. Off = faster listing, but less infos."
+msgstr "Controleert elke favoriet bij het openen van de lijst. Uit = snellere lijst, maar minder info."
+
+msgctxt "#30053"
+msgid "Folder for backup and restore of the favourites database. Choose one of the file manager sources, e.g. a network share to share favourites with other devices."
+msgstr "Map voor back-up en herstel van de favorietendatabase. Kies een van de bronnen van de bestandsbeheerder, bijv. een netwerkshare om favorieten met andere apparaten te delen."
+
+msgctxt "#30054"
+msgid "Context menu > profile albums also lists paid and restricted albums (just for info, they cannot be opened)."
+msgstr "Contextmenu > profielalbums toont ook betaalde en beperkte albums (alleen ter info, ze kunnen niet worden geopend)."
+
+msgctxt "#30055"
+msgid "Context menu > profile videos also lists restricted videos. Only their (shorter) trailer can be played."
+msgstr "Contextmenu > profielvideo's toont ook beperkte video's. Alleen hun (kortere) trailer kan worden afgespeeld."
+
+msgctxt "#30056"
+msgid "Folder for downloaded profile videos and trailers. Choose one of the file manager sources."
+msgstr "Map voor gedownloade profielvideo's en trailers. Kies een van de bronnen van de bestandsbeheerder."
+
+msgctxt "#30057"
+msgid "Player for live streams. InputStream Adaptive is the default, timeshift needs InputStream FFmpegDirect."
+msgstr "Speler voor livestreams. InputStream Adaptive is de standaard, timeshift vereist InputStream FFmpegDirect."
+
+msgctxt "#30058"
+msgid "Uses the playlist with all quality variants instead of best quality only. Try this if you have playback issues, may be slower."
+msgstr "Gebruikt de playlist met alle kwaliteitsvarianten in plaats van alleen de beste kwaliteit. Probeer dit bij afspeelproblemen, kan trager zijn."
+
+msgctxt "#30059"
+msgid "Allows pausing and rewinding live streams with InputStream FFmpegDirect. Check free space, path and max. duration are set in the FFmpegDirect settings."
+msgstr "Maakt pauzeren en terugspoelen van livestreams mogelijk met InputStream FFmpegDirect. Controleer of vrije ruimte, pad en max. duur zijn ingesteld in de FFmpegDirect-instellingen."
+
+msgctxt "#30060"
+msgid "Port of the internal HLS proxy that decodes the playlists. Default: 8099. It must not be used by another application."
+msgstr "Poort van de interne HLS-proxy die de playlists decodeert. Standaard: 8099. Mag niet door een andere toepassing worden gebruikt."
+
+msgctxt "#30061"
+msgid "Uses an external proxy (e.g. scp-standalone) instead of the internal one."
+msgstr "Gebruikt een externe proxy (bijv. scp-standalone) in plaats van de interne."
+
+msgctxt "#30062"
+msgid "Seconds to wait for a response from the site."
+msgstr "Seconden wachten op een antwoord van de site."
+
+msgctxt "#30063"
+msgid "Server network for the streams. Change it if you have connection issues or are IP blocked. Default: doppiocdn.net."
+msgstr "Servernetwerk voor de streams. Wijzig dit bij verbindingsproblemen of een IP-blokkade. Standaard: doppiocdn.net."
+
+msgctxt "#30064"
+msgid "Español"
+msgstr "Español"
+
+msgctxt "#30065"
+msgid "Français"
+msgstr "Français"
+
+msgctxt "#30066"
+msgid "Italiano"
+msgstr "Italiano"
+
+msgctxt "#30067"
+msgid "Português (Brasil)"
+msgstr "Português (Brasil)"
+
+msgctxt "#30068"
+msgid "Nederlands"
+msgstr "Nederlands"
+
+msgctxt "#30069"
+msgid "Polski"
+msgstr "Polski"
+
+msgctxt "#30500"
+msgid "Error"
+msgstr "Fout"
+
+msgctxt "#30501"
+msgid "Something went wrong: {0}"
+msgstr "Er ging iets mis: {0}"
+
+msgctxt "#30502"
+msgid "Info"
+msgstr "Info"
+
+msgctxt "#30503"
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgctxt "#30504"
+msgid "Something went wrong."
+msgstr "Er ging iets mis."
+
+msgctxt "#30505"
+msgid "Could not resolve user id for {0}"
+msgstr "Kon gebruikers-ID van {0} niet vinden"
+
+msgctxt "#30506"
+msgid "Nothing found"
+msgstr "Niets gevonden"
+
+msgctxt "#30507"
+msgid "Username does not exist. Please try again."
+msgstr "Gebruikersnaam bestaat niet. Probeer het opnieuw."
+
+msgctxt "#30508"
+msgid "No photos"
+msgstr "Geen foto's"
+
+msgctxt "#30509"
+msgid "Album contains no photos to display."
+msgstr "Het album bevat geen foto's om te tonen."
+
+msgctxt "#30510"
+msgid "Error getting album."
+msgstr "Fout bij ophalen van album."
+
+msgctxt "#30511"
+msgid "Error filtering cams."
+msgstr "Fout bij filteren van cams."
+
+msgctxt "#30512"
+msgid "Could not retrieve data for this user. Temporarily not available or may not exist anymore."
+msgstr "Kon gegevens van deze gebruiker niet ophalen. Tijdelijk niet beschikbaar of bestaat mogelijk niet meer."
+
+msgctxt "#30513"
+msgid "Userdata cannot be retrieved at this point! This may be temporary. Check profile on website, if it still exists."
+msgstr "Gebruikersgegevens kunnen op dit moment niet worden opgehaald! Dit kan tijdelijk zijn. Controleer op de website of het profiel nog bestaat."
+
+msgctxt "#30520"
+msgid "Categories - Girls"
+msgstr "Categorieën - Vrouwen"
+
+msgctxt "#30521"
+msgid "Categories - Couples"
+msgstr "Categorieën - Koppels"
+
+msgctxt "#30522"
+msgid "Categories - Guys"
+msgstr "Categorieën - Mannen"
+
+msgctxt "#30523"
+msgid "Categories - Trans"
+msgstr "Categorieën - Trans"
+
+msgctxt "#30524"
+msgid "Search"
+msgstr "Zoeken"
+
+msgctxt "#30525"
+msgid "Search Exact"
+msgstr "Exact zoeken"
+
+msgctxt "#30526"
+msgid "Tools"
+msgstr "Hulpmiddelen"
+
+msgctxt "#30527"
+msgid "Show girls cams only."
+msgstr "Alleen cams van vrouwen tonen."
+
+msgctxt "#30528"
+msgid "Show couples cams only."
+msgstr "Alleen cams van koppels tonen."
+
+msgctxt "#30529"
+msgid "Show guys cams only."
+msgstr "Alleen cams van mannen tonen."
+
+msgctxt "#30530"
+msgid "Show trans cams only."
+msgstr "Alleen trans cams tonen."
+
+msgctxt "#30531"
+msgid "Favourites list. Online status will be checked on opening the list."
+msgstr "Favorietenlijst. De onlinestatus wordt gecontroleerd bij het openen van de lijst."
+
+msgctxt "#30532"
+msgid "Search for cams. Girls only. Search for other genres with search in each category."
+msgstr "Cams zoeken. Alleen vrouwen. Zoek naar andere genres via de zoekfunctie in elke categorie."
+
+msgctxt "#30533"
+msgid "Search for an exact username.\nA little more info about cam than normal search."
+msgstr "Zoeken naar een exacte gebruikersnaam.\nIets meer info over de cam dan de normale zoekfunctie."
+
+msgctxt "#30534"
+msgid "Some tools for cleanup and favourites."
+msgstr "Enkele hulpmiddelen voor opschonen en favorieten."
+
+msgctxt "#30535"
+msgid "Search for cams in girls category"
+msgstr "Cams zoeken in categorie vrouwen"
+
+msgctxt "#30536"
+msgid "Search for cams in men category"
+msgstr "Cams zoeken in categorie mannen"
+
+msgctxt "#30537"
+msgid "Search for cams in couples category"
+msgstr "Cams zoeken in categorie koppels"
+
+msgctxt "#30538"
+msgid "Search for cams in trans category"
+msgstr "Cams zoeken in categorie trans"
+
+msgctxt "#30539"
+msgid "All"
+msgstr "Alle"
+
+msgctxt "#30540"
+msgid "New cams"
+msgstr "Nieuwe cams"
+
+msgctxt "#30541"
+msgid "Recommended"
+msgstr "Aanbevolen"
+
+msgctxt "#30542"
+msgid "VR cams"
+msgstr "VR-cams"
+
+msgctxt "#30544"
+msgid "Young 22-34"
+msgstr "Jong 22-34"
+
+msgctxt "#30546"
+msgid "Mature"
+msgstr "Rijp"
+
+msgctxt "#30547"
+msgid "Granny"
+msgstr "Oma"
+
+msgctxt "#30548"
+msgid "Arab"
+msgstr "Arabisch"
+
+msgctxt "#30549"
+msgid "Asian"
+msgstr "Aziatisch"
+
+msgctxt "#30550"
+msgid "Ebony"
+msgstr "Ebony"
+
+msgctxt "#30551"
+msgid "Indian"
+msgstr "Indiaas"
+
+msgctxt "#30553"
+msgid "White"
+msgstr "Blank"
+
+msgctxt "#30554"
+msgid "Backup Favourites"
+msgstr "Favorieten back-uppen"
+
+msgctxt "#30555"
+msgid "Restore Favourites"
+msgstr "Favorieten herstellen"
+
+msgctxt "#30556"
+msgid "Delete Thumbnails"
+msgstr "Miniaturen verwijderen"
+
+msgctxt "#30557"
+msgid "Update Model IDs"
+msgstr "Model-ID's bijwerken"
+
+msgctxt "#30558"
+msgid "Import Keys from File"
+msgstr "Sleutels uit bestand importeren"
+
+msgctxt "#30559"
+msgid "Backup favourites (Set backup location in settings first)."
+msgstr "Favorieten back-uppen (stel eerst de back-upmap in de instellingen in)."
+
+msgctxt "#30560"
+msgid "Restore your favourites from backup location."
+msgstr "Favorieten herstellen vanuit de back-upmap."
+
+msgctxt "#30561"
+msgid "Delete cached stripchat related thumbnail files and database entries."
+msgstr "Gecachete Stripchat-miniaturen en hun database-items verwijderen."
+
+msgctxt "#30562"
+msgid "Update favourites DB (model IDs)."
+msgstr "Favorietendatabase bijwerken (model-ID's)."
+
+msgctxt "#30563"
+msgid "Import pkey and pdkey from a text file (format: pkey:pdkey)."
+msgstr "pkey en pdkey importeren uit een tekstbestand (formaat: pkey:pdkey)."
+
+msgctxt "#30570"
+msgid "Public"
+msgstr "Openbaar"
+
+msgctxt "#30571"
+msgid "Private Session"
+msgstr "Privésessie"
+
+msgctxt "#30572"
+msgid "Peer2Peer Session"
+msgstr "Peer2Peer-sessie"
+
+msgctxt "#30573"
+msgid "Private Session (VR)"
+msgstr "Privésessie (VR)"
+
+msgctxt "#30574"
+msgid "Group Show"
+msgstr "Groepsshow"
+
+msgctxt "#30575"
+msgid "Peer2Peer Session (VR)"
+msgstr "Peer2Peer-sessie (VR)"
+
+msgctxt "#30576"
+msgid "Public Idle"
+msgstr "Openbaar inactief"
+
+msgctxt "#30577"
+msgid "Offline"
+msgstr "Offline"
+
+msgctxt "#30578"
+msgid "Unknown"
+msgstr "Onbekend"
+
+msgctxt "#30579"
+msgid "User is not available"
+msgstr "Gebruiker is niet beschikbaar"
+
+msgctxt "#30580"
+msgid "Last status: {0}"
+msgstr "Laatste status: {0}"
+
+msgctxt "#30581"
+msgid "Unknown status: {0}"
+msgstr "Onbekende status: {0}"
+
+msgctxt "#30582"
+msgid "User is not live at the moment"
+msgstr "Gebruiker is momenteel niet live"
+
+msgctxt "#30583"
+msgid "Account not found. It may have been deleted."
+msgstr "Account niet gevonden. Het is mogelijk verwijderd."
+
+msgctxt "#30584"
+msgid "This account is deactivated"
+msgstr "Dit account is gedeactiveerd"
+
+msgctxt "#30585"
+msgid "This account is disabled"
+msgstr "Dit account is geblokkeerd"
+
+msgctxt "#30586"
+msgid "Status: {0}\nLast broadcast: {1}"
+msgstr "Status: {0}\nLaatste uitzending: {1}"
+
+msgctxt "#30587"
+msgid "Status: {0}"
+msgstr "Status: {0}"
+
+msgctxt "#30600"
+msgid "Next ({0} to {1})"
+msgstr "Volgende ({0} tot {1})"
+
+msgctxt "#30601"
+msgid "Total cams: {0}"
+msgstr "Totaal cams: {0}"
+
+msgctxt "#30602"
+msgid "Back first page"
+msgstr "Terug naar eerste pagina"
+
+msgctxt "#30603"
+msgid "Back main menu"
+msgstr "Terug naar hoofdmenu"
+
+msgctxt "#30604"
+msgid "No favourites available. Please add some first."
+msgstr "Geen favorieten beschikbaar. Voeg er eerst een paar toe."
+
+msgctxt "#30605"
+msgid "Scanning favourites"
+msgstr "Favorieten scannen"
+
+msgctxt "#30606"
+msgid "{0} from {1}"
+msgstr "{0} van {1}"
+
+msgctxt "#30607"
+msgid "Fetching user data..."
+msgstr "Gebruikersgegevens ophalen..."
+
+msgctxt "#30608"
+msgid "Checking snapshot availability..."
+msgstr "Beschikbaarheid van voorbeelden controleren..."
+
+msgctxt "#30609"
+msgid "Processing {0} from {1} ( {2} )"
+msgstr "Verwerken {0} van {1} ( {2} )"
+
+msgctxt "#30610"
+msgid "Profile albums"
+msgstr "Profielalbums"
+
+msgctxt "#30611"
+msgid "Profile videos"
+msgstr "Profielvideo's"
+
+msgctxt "#30612"
+msgid "There are no albums available for this profile"
+msgstr "Er zijn geen albums beschikbaar voor dit profiel"
+
+msgctxt "#30613"
+msgid "There are no free albums available for this profile"
+msgstr "Er zijn geen gratis albums beschikbaar voor dit profiel"
+
+msgctxt "#30614"
+msgid "There are no videos available for this profile"
+msgstr "Er zijn geen video's beschikbaar voor dit profiel"
+
+msgctxt "#30615"
+msgid "There are no free videos available for this profile"
+msgstr "Er zijn geen gratis video's beschikbaar voor dit profiel"
+
+msgctxt "#30616"
+msgid "Error filtering albums."
+msgstr "Fout bij filteren van albums."
+
+msgctxt "#30617"
+msgid "Error filtering videos."
+msgstr "Fout bij filteren van video's."
+
+msgctxt "#30618"
+msgid "Restricted video: This is just a (shorter) trailer in lower quality."
+msgstr "Beperkte video: dit is slechts een (kortere) trailer in lagere kwaliteit."
+
+msgctxt "#30619"
+msgid "No cams for this search term."
+msgstr "Geen cams voor deze zoekterm."
+
+msgctxt "#30620"
+msgid "Photos: {0}"
+msgstr "Foto's: {0}"
+
+msgctxt "#30621"
+msgid "Photo {0}"
+msgstr "Foto {0}"
+
+msgctxt "#30623"
+msgid "{0} (friends)"
+msgstr "{0} (vrienden)"
+
+msgctxt "#30624"
+msgid "{0} (fan club)"
+msgstr "{0} (fanclub)"
+
+msgctxt "#30625"
+msgid "{0} (verified)"
+msgstr "{0} (geverifieerd)"
+
+msgctxt "#30626"
+msgid "Duration in seconds: {0}"
+msgstr "Duur in seconden: {0}"
+
+msgctxt "#30627"
+msgid "Profile Video"
+msgstr "Profielvideo"
+
+msgctxt "#30628"
+msgid "Search for exact username"
+msgstr "Zoeken naar exacte gebruikersnaam"
+
+msgctxt "#30629"
+msgid "Search for username"
+msgstr "Zoeken naar gebruikersnaam"
+
+msgctxt "#30630"
+msgid "Topic: {0}"
+msgstr "Onderwerp: {0}"
+
+msgctxt "#30631"
+msgid "Goal: {0}"
+msgstr "Doel: {0}"
+
+msgctxt "#30632"
+msgid "Name: {0}"
+msgstr "Naam: {0}"
+
+msgctxt "#30633"
+msgid "Viewers: {0}"
+msgstr "Kijkers: {0}"
+
+msgctxt "#30634"
+msgid "Description: {0}"
+msgstr "Beschrijving: {0}"
+
+msgctxt "#30636"
+msgid "Token price:"
+msgstr "Tokenprijs:"
+
+msgctxt "#30637"
+msgid "not set"
+msgstr "niet ingesteld"
+
+msgctxt "#30640"
+msgid "Add as favourite"
+msgstr "Toevoegen aan favorieten"
+
+msgctxt "#30641"
+msgid "Remove favourite"
+msgstr "Verwijderen uit favorieten"
+
+msgctxt "#30642"
+msgid "Refresh thumbnails"
+msgstr "Miniaturen vernieuwen"
+
+msgctxt "#30643"
+msgid "Show profile albums"
+msgstr "Profielalbums tonen"
+
+msgctxt "#30644"
+msgid "Show profile videos"
+msgstr "Profielvideo's tonen"
+
+msgctxt "#30645"
+msgid "Download trailer"
+msgstr "Trailer downloaden"
+
+msgctxt "#30646"
+msgid "Download video"
+msgstr "Video downloaden"
+
+msgctxt "#30660"
+msgid "Deleted {0} thumbnail files and database entries"
+msgstr "{0} miniatuurbestanden en database-items verwijderd"
+
+msgctxt "#30661"
+msgid "Update Favourites"
+msgstr "Favorieten bijwerken"
+
+msgctxt "#30662"
+msgid "Import Keys"
+msgstr "Sleutels importeren"
+
+msgctxt "#30663"
+msgid "Backup path is empty. Please set a valid path in settings menu under \"Favourites\" first."
+msgstr "Back-upmap is leeg. Stel eerst een geldig pad in bij de instellingen onder \"Favorieten\"."
+
+msgctxt "#30664"
+msgid "Do you really want to backup your favourites database?\nThis will overwrite any existing backup file."
+msgstr "Wilt u echt een back-up maken van uw favorietendatabase?\nEen bestaande back-up wordt overschreven."
+
+msgctxt "#30665"
+msgid "Favourites file is empty. Nothing to backup."
+msgstr "Favorietenbestand is leeg. Niets om te back-uppen."
+
+msgctxt "#30666"
+msgid "Restore path is empty. Please set a valid path in settings menu under \"Favourites\" first."
+msgstr "Herstelmap is leeg. Stel eerst een geldig pad in bij de instellingen onder \"Favorieten\"."
+
+msgctxt "#30667"
+msgid "Do you really want to restore your favourites database?\nThis will overwrite your current favourites!"
+msgstr "Wilt u uw favorietendatabase echt herstellen?\nUw huidige favorieten worden overschreven!"
+
+msgctxt "#30668"
+msgid "No valid file found in restore location. Make a backup first or check location."
+msgstr "Geen geldig bestand gevonden in de herstelmap. Maak eerst een back-up of controleer de map."
+
+msgctxt "#30669"
+msgid "No favourites database found."
+msgstr "Geen favorietendatabase gevonden."
+
+msgctxt "#30670"
+msgid "This will query the site API for each favourite and update their model ID."
+msgstr "De site wordt voor elke favoriet bevraagd om de model-ID bij te werken."
+
+msgctxt "#30671"
+msgid "Force update all entries (overwrite existing model ids)?"
+msgstr "Alle items geforceerd bijwerken (bestaande model-ID's overschrijven)?"
+
+msgctxt "#30672"
+msgid "Fetching model IDs..."
+msgstr "Model-ID's ophalen..."
+
+msgctxt "#30673"
+msgid "Updating database..."
+msgstr "Database bijwerken..."
+
+msgctxt "#30674"
+msgid "An error occurred while updating favourites.\nSee log for details."
+msgstr "Er is een fout opgetreden bij het bijwerken van de favorieten.\nZie het logboek voor details."
+
+msgctxt "#30675"
+msgid "Select Keys File (format: pkey:pdkey)"
+msgstr "Sleutelbestand kiezen (formaat: pkey:pdkey)"
+
+msgctxt "#30676"
+msgid "Error: File is empty."
+msgstr "Fout: bestand is leeg."
+
+msgctxt "#30677"
+msgid "Error: Invalid format. Expected format: pkey:pdkey\nExample: Zeec...:ubah..."
+msgstr "Fout: ongeldig formaat. Verwacht formaat: pkey:pdkey\nVoorbeeld: Zeec...:ubah..."
+
+msgctxt "#30678"
+msgid "Error: Invalid format. Expected format: pkey:pdkey"
+msgstr "Fout: ongeldig formaat. Verwacht formaat: pkey:pdkey"
+
+msgctxt "#30679"
+msgid "Error: pkey or pdkey is empty in the file."
+msgstr "Fout: pkey of pdkey is leeg in het bestand."
+
+msgctxt "#30680"
+msgid "Import Keys - Success"
+msgstr "Sleutels importeren - Gelukt"
+
+msgctxt "#30681"
+msgid "Backup of favourites to backup path successful."
+msgstr "Back-up van favorieten naar back-upmap gelukt."
+
+msgctxt "#30682"
+msgid "Restore of favourites successful."
+msgstr "Herstel van favorieten gelukt."
+
+msgctxt "#30683"
+msgid "Yes, backup"
+msgstr "Ja, back-up"
+
+msgctxt "#30684"
+msgid "Yes, restore"
+msgstr "Ja, herstellen"
+
+msgctxt "#30685"
+msgid "Update"
+msgstr "Bijwerken"
+
+msgctxt "#30686"
+msgid "Force"
+msgstr "Forceren"
+
+msgctxt "#30687"
+msgid "Only fill empty"
+msgstr "Alleen lege invullen"
+
+msgctxt "#30688"
+msgid "Error: {0} must be exactly 16 characters long.\nCurrent length: {1}"
+msgstr "Fout: {0} moet precies 16 tekens lang zijn.\nHuidige lengte: {1}"
+
+msgctxt "#30689"
+msgid "Keys imported successfully!\n\npkey: {0}...\npdkey: {1}...\n\nPlease restart Kodi to reload the proxy with the new keys."
+msgstr "Sleutels succesvol geïmporteerd!\n\npkey: {0}...\npdkey: {1}...\n\nHerstart Kodi om de proxy met de nieuwe sleutels te laden."
+
+msgctxt "#30690"
+msgid "Error reading or parsing file:\n{0}"
+msgstr "Fout bij lezen of verwerken van bestand:\n{0}"
+
+msgctxt "#30691"
+msgid "Updated {0} entries. Failed: {1}."
+msgstr "{0} items bijgewerkt. Mislukt: {1}."
+
+msgctxt "#30692"
+msgid "Failed entries:"
+msgstr "Mislukte items:"
+
+msgctxt "#30711"
+msgid "Download path is empty. Please set a valid path in settings menu under \"Downloads\" first."
+msgstr "Downloadmap is leeg. Stel eerst een geldig pad in bij de instellingen onder \"Downloads\"."
+
+msgctxt "#30712"
+msgid "Downloading trailer"
+msgstr "Trailer downloaden"
+
+msgctxt "#30713"
+msgid "Downloading video"
+msgstr "Video downloaden"
+
+msgctxt "#30714"
+msgid "Download failed"
+msgstr "Downloaden mislukt"
+
+msgctxt "#30715"
+msgid "This file already exists:\n{0}\n\nOverwrite it?"
+msgstr "Dit bestand bestaat al:\n{0}\n\nOverschrijven?"
+
+msgctxt "#30716"
+msgid "Overwrite"
+msgstr "Overschrijven"
+
+msgctxt "#30717"
+msgid "Skip"
+msgstr "Overslaan"
+
+msgctxt "#30718"
+msgid "Skipped: {0}"
+msgstr "Overgeslagen: {0}"
+
+msgctxt "#30719"
+msgid "Download finished"
+msgstr "Download voltooid"
+
+msgctxt "#30720"
+msgid "Too many nested playlists"
+msgstr "Te veel geneste playlists"
+
+msgctxt "#30721"
+msgid "Not a valid m3u8 playlist"
+msgstr "Geen geldige m3u8-playlist"
+
+msgctxt "#30722"
+msgid "No variant stream found in master playlist"
+msgstr "Geen variantstream gevonden in de master-playlist"
+
+msgctxt "#30723"
+msgid "This video is an encrypted HLS stream and cannot be downloaded"
+msgstr "Deze video is een versleutelde HLS-stream en kan niet worden gedownload"
+
+msgctxt "#30724"
+msgid "This video uses byte range segments, which are not supported"
+msgstr "Deze video gebruikt byte-range-segmenten, die niet worden ondersteund"
+
+msgctxt "#30725"
+msgid "No segments found in playlist"
+msgstr "Geen segmenten gevonden in de playlist"
+
+msgctxt "#30726"
+msgid "Kodi is shutting down"
+msgstr "Kodi wordt afgesloten"
+
+msgctxt "#30727"
+msgid "Write failed (disk full or share disconnected?)"
+msgstr "Schrijven mislukt (schijf vol of share losgekoppeld?)"
+
+msgctxt "#30728"
+msgid "Could not move the finished file into place"
+msgstr "Kon het voltooide bestand niet op zijn plaats zetten"
+
+msgctxt "#30729"
+msgid "Video is no longer available"
+msgstr "Video is niet meer beschikbaar"
+
+msgctxt "#30730"
+msgid "No download url for this video"
+msgstr "Geen download-URL voor deze video"
+
+msgctxt "#30731"
+msgid "Incomplete download ({0} of {1} bytes)"
+msgstr "Onvolledige download ({0} van {1} bytes)"
+
+msgctxt "#30732"
+msgid "A download for this file seems to be running already."
+msgstr "Er lijkt al een download voor dit bestand te lopen."
+
+msgctxt "#30750"
+msgid "Proxy Error"
+msgstr "Proxyfout"
+
+msgctxt "#30751"
+msgid "External proxy IP is not set."
+msgstr "IP van externe proxy is niet ingesteld."
+
+msgctxt "#30752"
+msgid "Failed to start proxy. Cannot play stream.\nError: {0}"
+msgstr "Kon proxy niet starten. Stream kan niet worden afgespeeld.\nFout: {0}"
+
+msgctxt "#30753"
+msgid "Proxy Warning"
+msgstr "Proxywaarschuwing"
+
+msgctxt "#30754"
+msgid "Decode key (pdkey) is not set in addon settings"
+msgstr "Decodeersleutel (pdkey) is niet ingesteld in de addoninstellingen"
+
+msgctxt "#30755"
+msgid "pkey is not set in addon settings"
+msgstr "pkey is niet ingesteld in de addoninstellingen"
+
+msgctxt "#30756"
+msgid "Configured pkey not found in playlist"
+msgstr "Ingestelde pkey niet gevonden in playlist"
+
+msgctxt "#30770"
+msgid "{0} minute ago"
+msgstr "{0} minuut geleden"
+
+msgctxt "#30771"
+msgid "{0} minutes ago"
+msgstr "{0} minuten geleden"
+
+msgctxt "#30772"
+msgid "{0} hour ago"
+msgstr "{0} uur geleden"
+
+msgctxt "#30773"
+msgid "{0} hours ago"
+msgstr "{0} uur geleden"
+
+msgctxt "#30774"
+msgid "{0} day ago"
+msgstr "{0} dag geleden"
+
+msgctxt "#30775"
+msgid "{0} days ago"
+msgstr "{0} dagen geleden"
+
+msgctxt "#30776"
+msgid "{0} week ago"
+msgstr "{0} week geleden"
+
+msgctxt "#30777"
+msgid "{0} weeks ago"
+msgstr "{0} weken geleden"
+
+msgctxt "#30778"
+msgid "{0} month ago"
+msgstr "{0} maand geleden"
+
+msgctxt "#30779"
+msgid "{0} months ago"
+msgstr "{0} maanden geleden"
+
+msgctxt "#30780"
+msgid "{0} year ago"
+msgstr "{0} jaar geleden"
+
+msgctxt "#30781"
+msgid "{0} years ago"
+msgstr "{0} jaar geleden"

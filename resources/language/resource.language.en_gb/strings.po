@@ -271,6 +271,26 @@ msgctxt "#30064"
 msgid "Español"
 msgstr ""
 
+msgctxt "#30065"
+msgid "Français"
+msgstr ""
+
+msgctxt "#30066"
+msgid "Italiano"
+msgstr ""
+
+msgctxt "#30067"
+msgid "Português (Brasil)"
+msgstr ""
+
+msgctxt "#30068"
+msgid "Nederlands"
+msgstr ""
+
+msgctxt "#30069"
+msgid "Polski"
+msgstr ""
+
 msgctxt "#30500"
 msgid "Error"
 msgstr ""
