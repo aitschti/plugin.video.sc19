@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="plugin.video.sc19" version="26.12.11" name="SC19" provider-name="aitschti">
     <requires>
-        <import addon="xbmc.python" version="3.0.0"/>
-        <import addon="inputstream.ffmpegdirect" version="19.0.0" optional="true"/>
-        <import addon="inputstream.adaptive" version="19.0.0" optional="true"/>
+        <import addon="xbmc.python" version="3.0.1"/>
+        <import addon="inputstream.ffmpegdirect" version="21.0.0" optional="true"/>
+        <import addon="inputstream.adaptive" version="21.0.0"/>
     </requires>
     
     <extension point="xbmc.python.pluginsource" library="addon.py">
@@ -26,22 +26,22 @@
         <forum></forum>
         <website></website>
         <email>burnermail2@posteo.de</email>
-        <summary lang="en_GB">Stripchat for Kodi 19+</summary>
-        <summary lang="de_DE">Stripchat für Kodi 19+</summary>
-        <summary lang="es_ES">Stripchat para Kodi 19+</summary>
-        <summary lang="fr_FR">Stripchat pour Kodi 19+</summary>
-        <summary lang="it_IT">Stripchat per Kodi 19+</summary>
-        <summary lang="pt_BR">Stripchat para Kodi 19+</summary>
-        <summary lang="nl_NL">Stripchat voor Kodi 19+</summary>
-        <summary lang="pl_PL">Stripchat dla Kodi 19+</summary>
-        <description lang="en_GB">Stripchat streaming for Kodi 19+</description>
-        <description lang="de_DE">Stripchat streaming für Kodi 19+</description>
-        <description lang="es_ES">Streaming de Stripchat para Kodi 19+</description>
-        <description lang="fr_FR">Streaming Stripchat pour Kodi 19+</description>
-        <description lang="it_IT">Streaming di Stripchat per Kodi 19+</description>
-        <description lang="pt_BR">Streaming do Stripchat para Kodi 19+</description>
-        <description lang="nl_NL">Stripchat-streaming voor Kodi 19+</description>
-        <description lang="pl_PL">Streaming Stripchat dla Kodi 19+</description>
+        <summary lang="en_GB">Stripchat for Kodi 21+</summary>
+        <summary lang="de_DE">Stripchat für Kodi 21+</summary>
+        <summary lang="es_ES">Stripchat para Kodi 21+</summary>
+        <summary lang="fr_FR">Stripchat pour Kodi 21+</summary>
+        <summary lang="it_IT">Stripchat per Kodi 21+</summary>
+        <summary lang="pt_BR">Stripchat para Kodi 21+</summary>
+        <summary lang="nl_NL">Stripchat voor Kodi 21+</summary>
+        <summary lang="pl_PL">Stripchat dla Kodi 21+</summary>
+        <description lang="en_GB">Stripchat streaming for Kodi 21+</description>
+        <description lang="de_DE">Stripchat streaming für Kodi 21+</description>
+        <description lang="es_ES">Streaming de Stripchat para Kodi 21+</description>
+        <description lang="fr_FR">Streaming Stripchat pour Kodi 21+</description>
+        <description lang="it_IT">Streaming di Stripchat per Kodi 21+</description>
+        <description lang="pt_BR">Streaming do Stripchat para Kodi 21+</description>
+        <description lang="nl_NL">Stripchat-streaming voor Kodi 21+</description>
+        <description lang="pl_PL">Streaming Stripchat dla Kodi 21+</description>
         <disclaimer lang="en_GB">(c) 2026 aitschti</disclaimer>
         <disclaimer lang="de_DE">(c) 2026 aitschti</disclaimer>
         <disclaimer lang="es_ES">(c) 2026 aitschti</disclaimer>
