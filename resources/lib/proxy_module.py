@@ -1076,8 +1076,15 @@ class HLSProxy:
             t = threading.Thread(target=server.serve_forever, daemon=True)
             t.start()
             self._thread = t
+            # The proxy lives in the plugin script that started it. Stop it when Kodi quits,
+            # otherwise Kodi kills the script after 5 s and can hang on exit.
+            threading.Thread(target=self._stop_on_abort, daemon=True).start()
             _info("Proxy started on %s:%d" % (self.host, server.server_address[1]))
             return (self.host, server.server_address[1])
+
+    def _stop_on_abort(self):
+        xbmc.Monitor().waitForAbort()
+        self.stop()
 
     def stop(self):
         _info("Stopping proxy...")
@@ -1086,10 +1093,8 @@ class HLSProxy:
                 _info("Proxy already stopped")
                 return
             try:
-                # Force close the socket
-                if hasattr(self._server, 'socket') and self._server.socket:
-                    self._server.socket.shutdown(socket.SHUT_RDWR)
-                    self._server.socket.close()
+                # End serve_forever first, then close the socket. A shutdown() on the
+                # listening socket fails on Windows (WinError 10057) and left the loop running.
                 self._server.shutdown()
                 self._server.server_close()
                 _info("Server shutdown initiated")
