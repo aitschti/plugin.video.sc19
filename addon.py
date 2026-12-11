@@ -606,7 +606,9 @@ def get_album(actor, id):
                 else:
                     li.setArt({'icon': item['urlThumb'], 'thumb': item['urlThumb']})
                     url = sys.argv[0] + '?showpicture=' + item['url']
-                li.setInfo(type='pictures', infoLabels={"title": L(30621, "Photo {0}").format(str(i).zfill(2)), "picturepath": item['url']})
+                # Photos of restricted albums only come with urlThumbMicro
+                picture = item.get('url') or item['urlThumbMicro']
+                li.setInfo(type='pictures', infoLabels={"title": L(30621, "Photo {0}").format(str(i).zfill(2)), "picturepath": picture})
                 #li.setProperty("IsPlayable", "true")
                 #items.append((url, li, True))
                 #items.append((url, li, False))
