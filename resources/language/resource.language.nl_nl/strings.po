@@ -954,6 +954,10 @@ msgctxt "#30757"
 msgid "No CDN reachable"
 msgstr "Geen CDN bereikbaar"
 
+msgctxt "#30758"
+msgid "Stream no longer available ({0})"
+msgstr "Stream niet meer beschikbaar ({0})"
+
 msgctxt "#30770"
 msgid "{0} minute ago"
 msgstr "{0} minuut geleden"
