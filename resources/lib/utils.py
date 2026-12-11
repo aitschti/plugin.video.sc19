@@ -73,6 +73,8 @@ FORWARD_HEADERS = {
 def connect_favourites_db():
     "Connect to favourites database and create one, if it does not exist."
 
+    # The add-on data folder does not exist yet on a fresh install
+    xbmcvfs.mkdirs(os.path.dirname(DB_FAVOURITES))
     db_con = sqlite3.connect(DB_FAVOURITES)
     c = db_con.cursor()
 
@@ -179,6 +181,7 @@ def tool_fav_restore():
             # Ask for confirmation before restore
             if xbmcgui.Dialog().yesno(L(30555, "Restore Favourites"), L(30667, "Do you really want to restore your favourites database?\nThis will overwrite your current favourites!"), 
                                       yeslabel=L(30684, "Yes, restore"), nolabel=L(30503, "Cancel")):
+                xbmcvfs.mkdirs(os.path.dirname(destination))
                 if xbmcvfs.copy(source, destination):
                     xbmcgui.Dialog().ok(L(30555, "Restore Favourites"), L(30682, "Restore of favourites successful."))
                 else:
