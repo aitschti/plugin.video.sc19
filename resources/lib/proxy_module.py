@@ -63,34 +63,69 @@ API_ENDPOINT_USERID = "https://stripchat.com/api/front/users/user-ids/{}"
 API_CONFIG_URL = "https://stripchat.com/api/front/v3/config/static"
 
 # M3U8 URL Template and CDN
+M3U8_URL = "https://edge-hls.{0}/hls/{1}/master/{1}{2}.m3u8"
 CDN_OPTIONS = {
     0: 'doppiocdn.org',
     1: 'doppiocdn.net',
-    2: 'doppiocdn.com'
+    2: 'doppiocdn.com',
+    3: 'doppiocdn.media'
 }
+CDN_AUTO = 4
+# Order for automatic mode; .org comes late because some DNS filters block it
+CDN_AUTO_ORDER = ['doppiocdn.com', 'doppiocdn.net', 'doppiocdn.org', 'doppiocdn.media']
 
-def _get_cdn_base_url():
-    """Get the CDN base URL template from Kodi addon settings."""
+# Last domain that delivered a playlist in automatic mode
+_cdn_working = None
+
+def _pick_cdn(stream_name):
+    """Return the master M3U8 URL on the chosen CDN, in automatic mode on the first domain that answers."""
+    global _cdn_working
+    choice = CDN_AUTO
     suffix = ""
     try:
         addon = xbmcaddon.Addon()
-        choice_str = addon.getSetting('cdn_choice')
-        use_variants = addon.getSettingBool('use_variants')
-        suffix = "_auto" if use_variants else ""
-        if choice_str:
-            choice = int(choice_str)
-            if choice in CDN_OPTIONS:
-                domain = CDN_OPTIONS[choice]
-                _debug("Using CDN choice from settings: %s (%s)" % (choice, domain))
-                return f"https://edge-hls.{domain}/hls/{{}}/master/{{}}{suffix}.m3u8"
-            else:
-                _debug("Invalid CDN choice: %s, using default" % choice)
-        else:
-            _debug("CDN choice not set, using default")
-        return f"https://edge-hls.doppiocdn.net/hls/{{}}/master/{{}}{suffix}.m3u8"
+        choice = int(addon.getSetting('cdn_choice') or CDN_AUTO)
+        suffix = "_auto" if addon.getSettingBool('use_variants') else ""
     except Exception as e:
         _error(f"Failed to read CDN choice from settings: {e}")
-        return f"https://edge-hls.doppiocdn.net/hls/{{}}/master/{{}}{suffix}.m3u8"
+    if choice in CDN_OPTIONS:
+        _debug(f"Using CDN {CDN_OPTIONS[choice]} from settings")
+        return M3U8_URL.format(CDN_OPTIONS[choice], stream_name, suffix)
+
+    # Last working domain first, so a blocked one only costs time once
+    domains = list(CDN_AUTO_ORDER)
+    if _cdn_working in domains:
+        domains.remove(_cdn_working)
+        domains.insert(0, _cdn_working)
+    for domain in domains:
+        url = M3U8_URL.format(domain, stream_name, suffix)
+        try:
+            req = urllib.request.Request(url, headers=FORWARD_HEADERS)
+            with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT) as res:
+                status = res.status
+        except urllib.error.HTTPError as e:
+            status = e.code
+        except Exception as e:
+            _info(f"CDN {domain} not reachable ({type(e).__name__}), trying next")
+            continue
+        if status == 200:
+            if domain != _cdn_working:
+                _info(f"Using CDN {domain}")
+                _cdn_working = domain
+            return url
+        _info(f"CDN {domain} answered with HTTP {status}, trying next")
+
+    _error("No CDN domain delivered the playlist")
+    try:
+        xbmcgui.Dialog().notification(
+            'SC19 ' + L(30750, "Proxy Error"),
+            L(30757, "No CDN reachable"),
+            xbmcgui.NOTIFICATION_ERROR,
+            5000
+        )
+    except Exception:
+        pass
+    return None
 
 # Tunables
 REQUEST_TIMEOUT = 5
@@ -848,9 +883,9 @@ def fetch_stream_url(username):
             return None
         # The API no longer sends streamName (Dec 2026); the static playlist URL uses the model id
         stream_name = data["cam"].get("streamName") or user_id
-        # Use the dynamic CDN base URL from settings
-        base_url = _get_cdn_base_url()
-        m3u8_url = base_url.format(stream_name, stream_name)
+        m3u8_url = _pick_cdn(stream_name)
+        if not m3u8_url:
+            return None
         # Cache the result
         _username_m3u8_cache[username] = (now, m3u8_url)
         return m3u8_url

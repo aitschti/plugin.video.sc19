@@ -215,8 +215,8 @@ msgid "Seconds to wait for a response from the site."
 msgstr "Segundos de espera por uma resposta do site."
 
 msgctxt "#30063"
-msgid "Server network for the streams. Change it if you have connection issues or are IP blocked. Default: doppiocdn.net."
-msgstr "Rede de servidores para os streams. Mude se tiver problemas de conexão ou se seu IP estiver bloqueado. Padrão: doppiocdn.net."
+msgid "Server network for the streams. Automatic uses the first domain that answers and skips blocked ones. Change it if you have connection issues or are IP blocked. Default: Automatic."
+msgstr "Rede de servidores para os streams. Automático usa o primeiro domínio que responder e ignora os bloqueados. Mude se tiver problemas de conexão ou se seu IP estiver bloqueado. Padrão: Automático."
 
 msgctxt "#30064"
 msgid "Español"
@@ -241,6 +241,10 @@ msgstr "Nederlands"
 msgctxt "#30069"
 msgid "Polski"
 msgstr "Polski"
+
+msgctxt "#30071"
+msgid "Automatic"
+msgstr "Automático"
 
 msgctxt "#30500"
 msgid "Error"
@@ -953,6 +957,10 @@ msgstr "A pkey não está definida nas configurações do addon"
 msgctxt "#30756"
 msgid "Configured pkey not found in playlist"
 msgstr "A pkey configurada não foi encontrada na playlist"
+
+msgctxt "#30757"
+msgid "No CDN reachable"
+msgstr "Nenhum CDN acessível"
 
 msgctxt "#30770"
 msgid "{0} minute ago"

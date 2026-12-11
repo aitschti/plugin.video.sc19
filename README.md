@@ -19,7 +19,7 @@ Tested on Android (Fire TV), Windows and MacOS, should work fine with other Linu
 - Option to use my external standalone proxy solution for decoding (<https://github.com/aitschti/scp-standalone>)
 - Enable timeshift for playback in settings (Stream options). Check free space on your device! You can look at Inputstream FFmpegDirect settings to set path and max duration.
 - Option to use variants playlist (if you have issues with best quality only)
-- Option to change CDN (default doppiocdn.net, if you have connection issues / are ip blocked)
+- CDN selection: automatic by default (uses the first domain that answers and skips blocked ones), or a fixed domain
 - Import keys from text file for easy setup (format: pkey:pdkey)
 
 ## Usage
@@ -36,7 +36,7 @@ Tested on Android (Fire TV), Windows and MacOS, should work fine with other Linu
 - Tested with Estuary skin only
 - "Info wall" is the recommended view for listings as you get a little more details about the cam
 - Use variants (instead of best only quality) playlist, if you have issues. May be slower, though
-- Change CDN in settings ("Other"), if you have connection issues / are ip blocked (default doppiocdn.net)
+- CDN in settings ("Other") is automatic by default. Pick a fixed domain only if automatic does not work for you
 
 ## Notes regarding Stripchat's streaming changes
 

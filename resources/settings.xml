@@ -220,12 +220,14 @@
                 </setting>
                 <setting id="cdn_choice" type="integer" label="30038" help="30063">
                   <level>0</level>
-                  <default>1</default>
+                  <default>4</default>
                   <constraints>
                     <options>
+                      <option label="30071">4</option>
                       <option label="30035">0</option>
                       <option label="30036">1</option>
                       <option label="30037">2</option>
+                      <option label="30070">3</option>
                     </options>
                   </constraints>
                   <control type="spinner" format="string"/>
