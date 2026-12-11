@@ -613,6 +613,9 @@ class _ProxyHandler(BaseHTTPRequestHandler):
             # Call the parent's method to handle request parsing and dispatch
             super().handle_one_request()
         except (ConnectionResetError, ConnectionAbortedError, OSError) as e:
+            # The connection is unusable now. Without this, handle() keeps calling us on the dead
+            # socket and the thread spins at full CPU and never ends.
+            self.close_connection = True
             # Handle Windows-specific socket errors (10054: remote close, 10053: local abort, etc.)
             # These occur when the client disconnects during HTTP parsing; log at debug to reduce noise
             if hasattr(e, 'winerror') and e.winerror in (10054, 10053):
@@ -625,6 +628,7 @@ class _ProxyHandler(BaseHTTPRequestHandler):
                 raise
         except Exception as e:
             # Catch any other unhandled exceptions during parsing to prevent raw errors in Kodi log
+            self.close_connection = True
             _error("Unhandled error during request parsing: %s" % e)
 
     def do_HEAD(self):
