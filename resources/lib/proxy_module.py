@@ -355,6 +355,32 @@ def _extract_psch_and_pkey(m3u8_text):
 def _make_absolute(base, ref):
     return urllib.parse.urljoin(base, ref)
 
+def _split_audio():
+    """Split audio only for inputstream.adaptive, FFmpeg would load the stream twice and show two audio tracks."""
+    try:
+        return xbmcaddon.Addon().getSetting('stream_player') == '2'
+    except Exception:
+        return False
+
+def _add_audio_renditions(lines):
+    """Announce the muxed audio as its own rendition in a master playlist (same variant URL).
+
+    inputstream.adaptive only takes the video track from muxed fMP4 segments, so without this there is no sound.
+    The audio URL gets an extra parameter, with the identical URL ISA mixes up both playlists and the video stalls.
+    """
+    if not any(l.startswith('#EXT-X-STREAM-INF') for l in lines):
+        return lines
+    media, result = [], []
+    for idx, line in enumerate(lines):
+        if line.startswith('#EXT-X-STREAM-INF') and idx + 1 < len(lines):
+            group = f"aud{len(media)}"
+            media.append(f'#EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="{group}",NAME="Audio",DEFAULT=YES,AUTOSELECT=YES,URI="{lines[idx + 1].strip()}&track=audio"')
+            line = f'{line},AUDIO="{group}"'
+        result.append(line)
+    # The renditions go after the header lines, before the first variant
+    first = next(i for i, l in enumerate(result) if l.startswith('#EXT-X-STREAM-INF'))
+    return result[:first] + media + result[first:]
+
 def _fetch_with_retries(url, headers=None, timeout=REQUEST_TIMEOUT, retries=MAX_FETCH_RETRIES):
     """Fetch URL with a few retries. Returns a response or raises last exception.
     If an HTTPError occurs it is returned (caller should inspect .code)."""
@@ -705,6 +731,9 @@ class _ProxyHandler(BaseHTTPRequestHandler):
                             continue
 
                         out.append(line)
+
+                    if _split_audio():
+                        out = _add_audio_renditions(out)
 
                     # Join rewritten playlist and run cleanup after decryption/rewrites
                     out_text = "\n".join(out) + "\n"
