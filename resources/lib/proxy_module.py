@@ -135,6 +135,13 @@ CHUNK_SIZE = 64 * 1024
 # Global cache for init segments
 _init_cache = {}
 
+# Last segments for split audio: ISA asks for every segment twice (video and audio),
+# so the second request is served from here instead of the CDN
+_segment_cache = {}
+_segment_pending = {}
+_segment_lock = threading.Lock()
+SEGMENT_CACHE_SIZE = 8
+
 # Global flag to halt requests after key fault detection
 _key_fault_detected = False
 
@@ -381,6 +388,36 @@ def _add_audio_renditions(lines):
     first = next(i for i, l in enumerate(result) if l.startswith('#EXT-X-STREAM-INF'))
     return result[:first] + media + result[first:]
 
+def _shared_segment(key, download):
+    """Return (bytes, content_type) for a segment, downloading it only once when two requests come in.
+
+    Returns None if the download failed, then the caller fetches it the normal way.
+    """
+    with _segment_lock:
+        if key in _segment_cache:
+            return _segment_cache[key]
+        event = _segment_pending.get(key)
+        owner = event is None
+        if owner:
+            event = _segment_pending[key] = threading.Event()
+    if not owner:
+        # Same segment is already on its way, wait for it
+        event.wait(REQUEST_TIMEOUT * 2)
+        with _segment_lock:
+            return _segment_cache.get(key)
+    result = None
+    try:
+        result = download()
+    finally:
+        with _segment_lock:
+            if result is not None:
+                _segment_cache[key] = result
+                while len(_segment_cache) > SEGMENT_CACHE_SIZE:
+                    _segment_cache.pop(next(iter(_segment_cache)))
+            _segment_pending.pop(key, None)
+            event.set()
+    return result
+
 def _fetch_with_retries(url, headers=None, timeout=REQUEST_TIMEOUT, retries=MAX_FETCH_RETRIES):
     """Fetch URL with a few retries. Returns a response or raises last exception.
     If an HTTPError occurs it is returned (caller should inspect .code)."""
@@ -614,6 +651,36 @@ class _ProxyHandler(BaseHTTPRequestHandler):
                 v = self.headers.get(hdr)
                 if v:
                     upstream_headers[hdr] = v
+
+            # Playlists often carry a query (.m3u8?playlistType=...), so check the path
+            is_segment = not urllib.parse.urlparse(orig).path.endswith('.m3u8')
+            # "Range: bytes=0-" is the whole file as well
+            if _split_audio() and is_segment and upstream_headers.get('Range', 'bytes=0-') == 'bytes=0-':
+                def download():
+                    # Without Range and Accept-Encoding, so the bytes can be sent as they are
+                    hdrs = {k: v for k, v in upstream_headers.items() if k not in ('Range', 'Accept-Encoding')}
+                    r = _fetch_with_retries(orig, headers=hdrs)
+                    if isinstance(r, urllib.error.HTTPError):
+                        return None
+                    with r:
+                        return r.read(), r.headers.get('Content-Type', 'video/mp4')
+                try:
+                    shared = _shared_segment(norm, download)
+                except Exception as e:
+                    _debug("Shared segment fetch failed for %s: %s" % (orig, e))
+                    shared = None
+                if shared:
+                    data, ctype = shared
+                    try:
+                        self.send_response(200)
+                        self.send_header('Content-Type', ctype)
+                        self.send_header('Content-Length', str(len(data)))
+                        self.send_header('Connection', 'keep-alive')
+                        self.end_headers()
+                        self.wfile.write(data)
+                    except (BrokenPipeError, ConnectionResetError, OSError) as e:
+                        _debug("Client disconnected during segment response for %s: %s" % (orig, e))
+                    return
 
             try:
                 resp = _fetch_with_retries(orig, headers=upstream_headers)
