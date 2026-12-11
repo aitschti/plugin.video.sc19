@@ -846,7 +846,8 @@ def fetch_stream_url(username):
         if not user_data["isLive"] or user_data["status"] != "public":
             _error(f"Stream offline or private (status: {user_data['status']})")
             return None
-        stream_name = data["cam"]["streamName"]
+        # The API no longer sends streamName (Dec 2026); the static playlist URL uses the model id
+        stream_name = data["cam"].get("streamName") or user_id
         # Use the dynamic CDN base URL from settings
         base_url = _get_cdn_base_url()
         m3u8_url = base_url.format(stream_name, stream_name)
