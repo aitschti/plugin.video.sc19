@@ -74,10 +74,6 @@ msgctxt "#30022"
 msgid "Use variants playlist"
 msgstr "Variantenplaylist gebruiken"
 
-msgctxt "#30023"
-msgid "Use FFmpegDirect timeshift"
-msgstr "FFmpegDirect-timeshift gebruiken"
-
 msgctxt "#30024"
 msgid "Internal proxy port"
 msgstr "Poort van interne proxy"
@@ -191,16 +187,12 @@ msgid "Folder for downloaded profile videos and trailers. Choose one of the file
 msgstr "Map voor gedownloade profielvideo's en trailers. Kies een van de bronnen van de bestandsbeheerder."
 
 msgctxt "#30057"
-msgid "Player for live streams. InputStream Adaptive is the default, timeshift needs InputStream FFmpegDirect."
-msgstr "Speler voor livestreams. InputStream Adaptive is de standaard, timeshift vereist InputStream FFmpegDirect."
+msgid "Player for live streams. InputStream Adaptive is the default."
+msgstr "Speler voor livestreams. InputStream Adaptive is de standaard."
 
 msgctxt "#30058"
 msgid "Uses the playlist with all quality variants instead of best quality only. Try this if you have playback issues, may be slower."
 msgstr "Gebruikt de playlist met alle kwaliteitsvarianten in plaats van alleen de beste kwaliteit. Probeer dit bij afspeelproblemen, kan trager zijn."
-
-msgctxt "#30059"
-msgid "Allows pausing and rewinding live streams with InputStream FFmpegDirect. Check free space, path and max. duration are set in the FFmpegDirect settings."
-msgstr "Maakt pauzeren en terugspoelen van livestreams mogelijk met InputStream FFmpegDirect. Controleer of vrije ruimte, pad en max. duur zijn ingesteld in de FFmpegDirect-instellingen."
 
 msgctxt "#30060"
 msgid "Port of the internal HLS proxy that decodes the playlists. Default: 8099. It must not be used by another application."

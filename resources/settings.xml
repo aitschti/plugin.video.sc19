@@ -129,11 +129,6 @@
                   <default>false</default>
                   <control type="toggle"/>
                 </setting>
-                <setting id="use_ffmpeg_timeshift" type="boolean" label="30023" help="30059">
-                  <level>0</level>
-                  <default>false</default>
-                  <control type="toggle"/>
-                </setting>
             </group>
         </category>
         <category id="proxy" label="30045">

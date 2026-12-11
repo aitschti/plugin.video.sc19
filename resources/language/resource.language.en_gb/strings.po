@@ -102,10 +102,6 @@ msgctxt "#30022"
 msgid "Use variants playlist"
 msgstr ""
 
-msgctxt "#30023"
-msgid "Use FFmpegDirect timeshift"
-msgstr ""
-
 msgctxt "#30024"
 msgid "Internal proxy port"
 msgstr ""
@@ -239,15 +235,11 @@ msgid "Folder for downloaded profile videos and trailers. Choose one of the file
 msgstr ""
 
 msgctxt "#30057"
-msgid "Player for live streams. InputStream Adaptive is the default, timeshift needs InputStream FFmpegDirect."
+msgid "Player for live streams. InputStream Adaptive is the default."
 msgstr ""
 
 msgctxt "#30058"
 msgid "Uses the playlist with all quality variants instead of best quality only. Try this if you have playback issues, may be slower."
-msgstr ""
-
-msgctxt "#30059"
-msgid "Allows pausing and rewinding live streams with InputStream FFmpegDirect. Check free space, path and max. duration are set in the FFmpegDirect settings."
 msgstr ""
 
 msgctxt "#30060"

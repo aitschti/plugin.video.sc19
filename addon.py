@@ -883,8 +883,6 @@ def play_actor(actor, genre="Stripchat"):
         elif stream_player == "1":
             li.setProperty('inputstream', 'inputstream.ffmpegdirect')
             li.setProperty('inputstream.ffmpegdirect.is_realtime_stream', 'true')
-            if ADDON.getSettingBool('use_ffmpeg_timeshift'):
-                li.setProperty('inputstream.ffmpegdirect.stream_mode', 'timeshift')
             xbmc.log(ADDON_SHORTNAME + ": " + "Using InputStream FFmpegDirect", 1)
         elif stream_player == "2":
             li.setProperty('inputstream', 'inputstream.adaptive')
