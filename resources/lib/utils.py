@@ -28,7 +28,7 @@ except ImportError:
 DB_FAVOURITES_FILE = "favourites-sc.db"
 DB_FAVOURITES = xbmcvfs.translatePath("special://profile/addon_data/%s/%s" % (ADDON_NAME, DB_FAVOURITES_FILE))
 REQUEST_TIMEOUT = ADDON.getSettingInt('request_timeout')
-DB_TEXTURES = xbmcvfs.translatePath("special://userdata/Database/Textures13.db")
+PATH_DATABASE = xbmcvfs.translatePath("special://database/")
 PATH_THUMBS = xbmcvfs.translatePath("special://userdata/Thumbnails/")
 
 # Queries
@@ -106,9 +106,23 @@ def tool_thumbnails_delete():
     xbmcgui.Dialog().ok(L(30556, "Delete Thumbnails"), L(30660, "Deleted {0} thumbnail files and database entries").format(rc))
     xbmc.executebuiltin('Dialog.Close(busydialog)')
 
-def tool_thumbnails_delete_from_db():   
+def textures_db():
+    """Path of Kodi's texture database, or None.
+    The number in the name changes between Kodi versions (Textures13.db in Kodi 20/21, Textures14.db in Kodi 22)."""
+    found = []
+    for name in os.listdir(PATH_DATABASE) if os.path.isdir(PATH_DATABASE) else []:
+        m = re.fullmatch(r'Textures(\d+)\.db', name)
+        if m:
+            found.append((int(m.group(1)), name))
+    return os.path.join(PATH_DATABASE, max(found)[1]) if found else None
+
+def tool_thumbnails_delete_from_db():
+    db = textures_db()
+    if not db:
+        xbmc.log(ADDON_SHORTNAME + ": No texture database found in %s" % PATH_DATABASE, 2)
+        return 0
     # Connect to textures db
-    conn = sqlite3.connect(DB_TEXTURES)
+    conn = sqlite3.connect(db)
     # Set cursors
     cur = conn.cursor()
     cur_del = conn.cursor()
