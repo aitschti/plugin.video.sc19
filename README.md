@@ -16,7 +16,7 @@ Tested on Android (Fire TV), Windows and MacOS, should work fine with other Linu
 - Download profile videos and trailers (set a download path in settings)
 - Shows cam states of performer (idle, private etc.)
 - When streaming a cam use info button for additional info about the room like topic, goal, viewers etc. (if available)
-- Uses the fast InputStream Adaptive by default, now with sound: Stripchat sends picture and sound in one stream, which InputStream Adaptive can't play with sound on its own. The addon's proxy now offers the sound as a separate track, so streams start quickly and play with sound. InputStream FFmpegDirect can still be selected in settings
+- **Uses the fast InputStream Adaptive by default, now with sound:** Stripchat sends picture and sound in one stream, which InputStream Adaptive can't play with sound on its own. The addon's proxy now offers the sound as a separate track, so streams start quickly and play with sound. InputStream FFmpegDirect can still be selected in settings. If you have used the addon for a while, your settings may still use another player: switch to InputStream Adaptive in settings (Stream options > Stream player engine)
 - Option to use my external standalone proxy solution for decoding (<https://github.com/aitschti/scp-standalone>)
 - Option to use variants playlist (if you have issues with best quality only)
 - CDN selection: automatic by default (uses the first domain that answers and skips blocked ones), or a fixed domain
