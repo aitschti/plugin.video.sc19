@@ -706,18 +706,8 @@ def play_url(url, title):
     vit.setGenres([L(30627, "Profile Video")])
     li.setLabel(title)
     
-    # Get stream player setting
-    stream_player = xbmcaddon.Addon().getSetting('stream_player')
-    # Set inputstream addon based on setting
-    if stream_player == "0":
-        xbmc.log(ADDON_SHORTNAME + ": " + "Using default stream player", 1)
-    elif stream_player == "1":
-        li.setProperty('inputstream', 'inputstream.ffmpegdirect')
-        xbmc.log(ADDON_SHORTNAME + ": " + "Using InputStream FFmpegDirect", 1)
-    elif stream_player == "2":
-        li.setProperty('inputstream', 'inputstream.adaptive')
-        li.setProperty('inputstream.adaptive.manifest_type', 'hls')
-        xbmc.log(ADDON_SHORTNAME + ": " + "Using InputStream Adaptive", 1)
+    # Kodi's own player handles all profile video types (mp4, HLS with ts or fmp4).
+    # InputStream Adaptive fails on the mp4 trailers, so the stream_player setting is only used for live streams.
 
     xbmc.Player().play(url,li)
     
