@@ -660,7 +660,6 @@ class _ProxyHandler(BaseHTTPRequestHandler):
 
                     text = _decode_m3u8_mouflon_files(text)
                     psch, pkey = _extract_psch_and_pkey(text)
-                    host, port = self.server.server_address  # type: ignore
 
                     def _inject_and_proxy(abs_url: str) -> str:
                         # Always use v2 (reverse + decrypt algorithm)
@@ -671,7 +670,8 @@ class _ProxyHandler(BaseHTTPRequestHandler):
                             q['pkey'] = [pkey]
                         new_q = urllib.parse.urlencode({k: v[0] for k, v in q.items()})
                         abs2 = urllib.parse.urlunsplit((pr.scheme, pr.netloc, pr.path, new_q, pr.fragment))
-                        return f'http://{host}:{port}/?url=' + urllib.parse.quote(abs2, safe='')
+                        # Relative, so it also works behind a reverse proxy (other host, https, sub path)
+                        return '?url=' + urllib.parse.quote(abs2, safe='')
 
                     def _rewrite_uri_attr(line: str) -> str:
                         m = re.search(r'URI=(?:"([^"]+)"|([^,]+))', line, flags=re.IGNORECASE)
