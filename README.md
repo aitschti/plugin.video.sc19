@@ -16,6 +16,7 @@ Tested on Android (Fire TV), Windows and MacOS, should work fine with other Linu
 - Download profile videos and trailers (set a download path in settings)
 - Shows cam states of performer (idle, private etc.)
 - When streaming a cam use info button for additional info about the room like topic, goal, viewers etc. (if available)
+- Player: InputStream Adaptive by default (sound as separate track, each segment loaded only once); InputStream FFmpegDirect selectable in settings, e.g. for timeshift
 - Option to use my external standalone proxy solution for decoding (<https://github.com/aitschti/scp-standalone>)
 - Enable timeshift for playback in settings (Stream options). Check free space on your device! You can look at Inputstream FFmpegDirect settings to set path and max duration.
 - Option to use variants playlist (if you have issues with best quality only)
