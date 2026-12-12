@@ -63,8 +63,8 @@ msgid "Download path"
 msgstr "Ruta de descarga"
 
 msgctxt "#30018"
-msgid "Default"
-msgstr "Predeterminado"
+msgid "Kodi player"
+msgstr "Reproductor de Kodi"
 
 msgctxt "#30021"
 msgid "Stream player engine"
@@ -73,6 +73,10 @@ msgstr "Reproductor de streams"
 msgctxt "#30022"
 msgid "Use variants playlist"
 msgstr "Usar playlist de variantes"
+
+msgctxt "#30023"
+msgid "Automatic"
+msgstr "Automático"
 
 msgctxt "#30024"
 msgid "Internal proxy port"
@@ -187,8 +191,8 @@ msgid "Folder for downloaded profile videos and trailers. Choose one of the file
 msgstr "Carpeta para los vídeos y tráileres de perfil descargados. Elige una de las fuentes del gestor de archivos."
 
 msgctxt "#30057"
-msgid "Player for live streams. InputStream Adaptive is the default."
-msgstr "Reproductor para streams en directo. InputStream Adaptive es el predeterminado."
+msgid "Player for live streams. Automatic uses the Kodi player from Kodi 22 on and InputStream Adaptive on Kodi 21."
+msgstr "Reproductor para emisiones en directo. Automático usa el reproductor de Kodi a partir de Kodi 22 e InputStream Adaptive en Kodi 21."
 
 msgctxt "#30058"
 msgid "Uses the playlist with all quality variants instead of best quality only. Try this if you have playback issues, may be slower."

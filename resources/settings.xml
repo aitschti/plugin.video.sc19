@@ -114,9 +114,10 @@
             <group id="1">
                 <setting id="stream_player" type="integer" label="30021" help="30057">
                   <level>0</level>
-                  <default>2</default>
+                  <default>3</default>
                   <constraints>
                     <options>
+                      <option label="30023">3</option>
                       <option label="30018">0</option>
                       <option label="30019">1</option>
                       <option label="30020">2</option>

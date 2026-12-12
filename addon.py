@@ -867,8 +867,8 @@ def play_actor(actor, genre="Stripchat"):
 
         li.setMimeType('application/vnd.apple.mpegurl')
         
-        # Get stream player setting
-        stream_player = xbmcaddon.Addon().getSetting('stream_player')
+        # Player from the setting, Automatic already resolved for this Kodi version
+        stream_player = proxy_module.stream_player()
         # Set inputstream addon based on setting
         if stream_player == "0":
             xbmc.log(ADDON_SHORTNAME + ": " + "Using default stream player", 1)

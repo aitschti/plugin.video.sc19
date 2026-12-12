@@ -372,10 +372,22 @@ def _extract_psch_and_pkey(m3u8_text):
 def _make_absolute(base, ref):
     return urllib.parse.urljoin(base, ref)
 
+def stream_player():
+    """Player for live streams: '0' Kodi player, '1' FFmpegDirect, '2' InputStream Adaptive.
+    Automatic ('3') takes the Kodi player from Kodi 22 on. Kodi 21's FFmpeg stops live streams after a few seconds."""
+    value = xbmcaddon.Addon().getSetting('stream_player')
+    if value == '3':
+        try:
+            major = int(xbmc.getInfoLabel('System.BuildVersion').split('.')[0])
+        except ValueError:
+            major = 0
+        value = '0' if major >= 22 else '2'
+    return value
+
 def _split_audio():
     """Split audio only for inputstream.adaptive, FFmpeg would load the stream twice and show two audio tracks."""
     try:
-        return xbmcaddon.Addon().getSetting('stream_player') == '2'
+        return stream_player() == '2'
     except Exception:
         return False
 

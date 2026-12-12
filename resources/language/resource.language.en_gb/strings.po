@@ -83,7 +83,7 @@ msgid "Download path"
 msgstr ""
 
 msgctxt "#30018"
-msgid "Default"
+msgid "Kodi player"
 msgstr ""
 
 msgctxt "#30019"
@@ -100,6 +100,10 @@ msgstr ""
 
 msgctxt "#30022"
 msgid "Use variants playlist"
+msgstr ""
+
+msgctxt "#30023"
+msgid "Automatic"
 msgstr ""
 
 msgctxt "#30024"
@@ -235,7 +239,7 @@ msgid "Folder for downloaded profile videos and trailers. Choose one of the file
 msgstr ""
 
 msgctxt "#30057"
-msgid "Player for live streams. InputStream Adaptive is the default."
+msgid "Player for live streams. Automatic uses the Kodi player from Kodi 22 on and InputStream Adaptive on Kodi 21."
 msgstr ""
 
 msgctxt "#30058"
