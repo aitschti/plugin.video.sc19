@@ -1,5 +1,15 @@
 # plugin.video.sc19
 
+> **sc19 is no longer developed. Development continues in its successor SC: <https://github.com/aitschti/plugin.video.sc>**
+>
+> SC has everything from sc19 v26.12.12, plus an optional online account (your Stripchat favourites in Kodi, add and remove them from the context menu). SC has its own addon id, so it installs next to sc19.
+>
+> **Moving to SC:**
+>
+> - Set the keys (pkey & pdkey) again in SC, by hand or with "Import keys from file".
+> - Favourites: run "Backup Favourites" in sc19, then "Restore Favourites" in SC with the same backup path. Both addons use the same backup file name, so a later backup from either addon overwrites the other one's backup in that folder.
+> - SC uses proxy port 8098, sc19 uses 8099, so both can run side by side.
+
 A kodi addon for streaming cams from Stripchat. Requires Kodi 21 or newer, tested with Kodi 21 and the Kodi 22 release candidate.
 Integrates a proxy for decoding newly scrambled playlist segment URLs by Stripchat (see notes below).
 
